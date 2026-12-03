@@ -1,0 +1,275 @@
+{
+    "run1": {
+        "extended-fuzzing": {
+            "control-2018-11687": {
+                "fuzzing start time": "09:36:19",
+                "fuzzing time limit": "3600",
+                "bug find times": [
+                    "00:00:00:01"
+                ],
+                "bug trigger sequences": [
+                    [
+                        "constructor",
+                        "approve",
+                        "transferFrom",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "transferFrom"
+                    ]
+                ]
+            },
+            "orig-2018-11687": {},
+            "ext-control-2018-11687": {
+                "fuzzing start time": "10:40:21",
+                "fuzzing time limit": "3600",
+                "bug find times": [
+                    "00:00:00:01"
+                ],
+                "bug trigger sequences": [
+                    [
+                        "constructor",
+                        "approve",
+                        "transferFrom",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "transferFrom"
+                    ]
+                ]
+            },
+            "variant-2018-11687": {}
+        },
+        "no-extended-fuzzing": {
+            "control-2018-11687": {
+                "fuzzing start time": "07:28:14",
+                "fuzzing time limit": "3600",
+                "bug find times": [
+                    "00:00:00:02"
+                ],
+                "bug trigger sequences": [
+                    [
+                        "constructor",
+                        "approve",
+                        "transferFrom",
+                        "distributeBTR",
+                        "transfer",
+                        "distributeBTR"
+                    ]
+                ]
+            },
+            "orig-2018-11687": {},
+            "ext-control-2018-11687": {},
+            "variant-2018-11687": {}
+        }
+    },
+    "run2": {
+        "extended-fuzzing": {
+            "control-2018-11687": {
+                "fuzzing start time": "01:52:28",
+                "fuzzing time limit": "3600",
+                "bug find times": [
+                    "00:00:00:01"
+                ],
+                "bug trigger sequences": [
+                    [
+                        "constructor",
+                        "approve",
+                        "transferFrom",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "transferFrom"
+                    ]
+                ]
+            },
+            "orig-2018-11687": {},
+            "ext-control-2018-11687": {
+                "fuzzing start time": "02:56:30",
+                "fuzzing time limit": "3600",
+                "bug find times": [
+                    "00:00:00:01"
+                ],
+                "bug trigger sequences": [
+                    [
+                        "constructor",
+                        "approve",
+                        "transferFrom",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "transferFrom"
+                    ]
+                ]
+            },
+            "variant-2018-11687": {}
+        },
+        "no-extended-fuzzing": {
+            "control-2018-11687": {
+                "fuzzing start time": "11:44:24",
+                "fuzzing time limit": "3600",
+                "bug find times": [
+                    "00:00:00:01"
+                ],
+                "bug trigger sequences": [
+                    [
+                        "constructor",
+                        "approve",
+                        "transferFrom",
+                        "distributeBTR",
+                        "transfer",
+                        "distributeBTR"
+                    ]
+                ]
+            },
+            "orig-2018-11687": {},
+            "ext-control-2018-11687": {
+                "fuzzing start time": "12:48:26",
+                "fuzzing time limit": "3600",
+                "bug find times": [
+                    "00:00:19:12"
+                ],
+                "bug trigger sequences": [
+                    [
+                        "constructor",
+                        "name",
+                        "distributeBTR",
+                        "transfer",
+                        "transferFrom",
+                        "transferFrom",
+                        "transfer",
+                        "distributeBTR",
+                        "name"
+                    ]
+                ]
+            },
+            "variant-2018-11687": {}
+        }
+    },
+    "run3": {
+        "extended-fuzzing": {
+            "control-2018-11687": {
+                "fuzzing start time": "06:08:38",
+                "fuzzing time limit": "3600",
+                "bug find times": [
+                    "00:00:00:01"
+                ],
+                "bug trigger sequences": [
+                    [
+                        "constructor",
+                        "approve",
+                        "transferFrom",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "transferFrom"
+                    ]
+                ]
+            },
+            "orig-2018-11687": {},
+            "ext-control-2018-11687": {
+                "fuzzing start time": "07:12:40",
+                "fuzzing time limit": "3600",
+                "bug find times": [
+                    "00:00:00:01"
+                ],
+                "bug trigger sequences": [
+                    [
+                        "constructor",
+                        "approve",
+                        "transferFrom",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "distributeBTR",
+                        "transferFrom"
+                    ]
+                ]
+            },
+            "variant-2018-11687": {}
+        },
+        "no-extended-fuzzing": {
+            "control-2018-11687": {
+                "fuzzing start time": "04:00:33",
+                "fuzzing time limit": "3600",
+                "bug find times": [
+                    "00:00:00:02"
+                ],
+                "bug trigger sequences": [
+                    [
+                        "constructor",
+                        "approve",
+                        "transferFrom",
+                        "distributeBTR",
+                        "transfer",
+                        "distributeBTR"
+                    ]
+                ]
+            },
+            "orig-2018-11687": {},
+            "ext-control-2018-11687": {
+                "fuzzing start time": "05:04:36",
+                "fuzzing time limit": "3600",
+                "bug find times": [
+                    "00:00:00:33"
+                ],
+                "bug trigger sequences": [
+                    [
+                        "constructor",
+                        "totalSupply",
+                        "approve",
+                        "distributeBTR",
+                        "owner",
+                        "transfer",
+                        "distributeBTR",
+                        "transfer",
+                        "distributeBTR",
+                        "approve"
+                    ]
+                ]
+            },
+            "variant-2018-11687": {}
+        }
+    }
+}

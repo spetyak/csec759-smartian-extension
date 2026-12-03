@@ -1,0 +1,51 @@
+[00:00:00:00] Start replaying test cases in : /home/test/output/testcase
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00004_00001
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00000_00001
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00007_00001
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00003_00001
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00001_00001
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00002_00001
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00006_00001
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00005_00001
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00014_00002
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00026_00002
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00009_00002
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00013_00002
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00015_00002
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00011_00002
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00024_00002
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00012_00002
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00025_00002
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00019_00002
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00020_00002
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00022_00002
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00018_00002
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00017_00002
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00010_00002
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00008_00002
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00016_00002
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00023_00002
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00021_00002
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00028_00003
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00027_00003
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00029_00004
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00030_00005
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00031_00010
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00032_00018
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00033_00032
+[00:00:00:00] Tx#4 found IntegerBug at f7a
+[00:00:00:00] Tx#4 found IntegerBug at fcd
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00034_00037
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00035_00048
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00036_00050
+[00:00:00:00] Tx#2 found IntegerBug at cbd
+[00:00:00:00] Tx#2 found IntegerBug at d0a
+[00:00:00:00] Tx#2 found IntegerBug at d94
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00037_00138
+[00:00:00:00] Replaying test case: /home/test/output/testcase/id-00038_01021
+[00:00:00:00] Tx#11 found IntegerBug at 208
+[00:00:00:00] Tx#11 found IntegerBug at 214
+[00:00:00:00] Covered Edges : 193
+[00:00:00:00] Covered Instructions: 3031
+[00:00:00:00] Elapsed time (ms): 510.7335
+[00:00:00:00] *** MY NEW LINE teehee :] ***

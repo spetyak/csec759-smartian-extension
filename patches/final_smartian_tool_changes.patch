@@ -1,0 +1,595 @@
+diff --git a/EVMAnalysis/src/Analysis/AbstractInterpret.fs b/EVMAnalysis/src/Analysis/AbstractInterpret.fs
+index 6a4932a..fd32c9f 100644
+--- a/EVMAnalysis/src/Analysis/AbstractInterpret.fs
++++ b/EVMAnalysis/src/Analysis/AbstractInterpret.fs
+@@ -51,6 +51,17 @@ let private getNextWorks cfgs curCtx curCFG curBB transType =
+     |> List.map (fun bb -> (curCtx, curCFG, bb))
+   | Ret _ | Normal -> [] // Already added at the function entry.
+ 
++// if the basic block newly executed an SSTORE while being part of a loop, flag
++// the function as updating a state variable inside a loop
++let private markLoopStore cfg bb (prevInfo: FuncInfo) (newInfo: FuncInfo) =
++  let hasNewSStore = newInfo.SStoreCount > prevInfo.SStoreCount
++  if hasNewSStore && CFG.isInLoop cfg bb then
++    printfn "[LoopStore] %s updates a state variable inside a loop (block @ %x)"
++      (FuncSpec.getName newInfo.FuncSpec) (BasicBlock.getAddr bb)
++    FuncInfo.addLoopStore newInfo
++  else newInfo
++
++
+ let rec private fixpoint cfgs record (stateMap, fInfo) works =
+   let hasState ctx bb = StateMap.contains (ctx, BasicBlock.getAddr bb) stateMap
+   let hasRec cfg bb = List.contains cfg.Root (CFG.getSuccs bb cfg)
+@@ -68,7 +79,8 @@ let rec private fixpoint cfgs record (stateMap, fInfo) works =
+     let hasRec = hasRec cfg bb
+     let addr = BasicBlock.getAddr bb
+     let inState = StateMap.find (ctx, addr) stateMap
+-    let outState, fInfo, transType = execBB ctx hasCall hasRec bb inState fInfo
++    let outState, execInfo, transType = execBB ctx hasCall hasRec bb inState fInfo
++    let fInfo = markLoopStore cfg bb fInfo execInfo
+     recordCallRet record ctx outState transType
+     let finalState = postProcess record cfg outState transType
+     let stateMap = propagate cfg ctx bb addr stateMap finalState transType
+diff --git a/EVMAnalysis/src/Analysis/Evaluate.fs b/EVMAnalysis/src/Analysis/Evaluate.fs
+index 9e60fd3..5a11cc3 100644
+--- a/EVMAnalysis/src/Analysis/Evaluate.fs
++++ b/EVMAnalysis/src/Analysis/Evaluate.fs
+@@ -53,6 +53,34 @@ let private isSenderCheck v1 v2 funcInfo =
+   (AbsVal.hasTaint Taint.Caller v1 && isTaintedWithConstrVar v2) ||
+   (isTaintedWithConstrVar v1 && AbsVal.hasTaint Taint.Caller v2)
+ 
++/// Is an operation one that can overflow or underflow a balance?
++let isArithOp opType =
++  opType = BinOpType.ADD || opType = BinOpType.SUB || opType = BinOpType.MUL
++
++let private hasStorageTaint v =
++  AbsVal.getTaint v |> Set.exists (function Storage _ -> true | _ -> false)
++
++// Record a constant that an arithmetic operation applies to a value loaded from
++// storage, such as the '2000 * 10 ** 8' of 'balances[x] -= 2000 * 10 ** 8'. The
++// storage taint is what keeps loop counters and memory offsets out, since those
++// are computed from local values only.
++let private recordArithConst v1 v2 funcInfo =
++  let tryRecord vTainted vConst info =
++    if hasStorageTaint vTainted && not (hasStorageTaint vConst) then
++      match AbsVal.tryGetConst vConst with
++      | Some c when c > 0I -> FuncInfo.addArithConst c info
++      | Some _ | None -> info
++    else info
++  funcInfo |> tryRecord v1 v2 |> tryRecord v2 v1
++
++/// Evaluate an arithmetic operation, recording the constants that it applies to
++/// values loaded from storage.
++let evalArithOp opType e1 e2 state funcInfo =
++  let v1 = eval e1 state
++  let v2 = eval e2 state
++  let funcInfo = recordArithConst v1 v2 funcInfo
++  funcInfo, AbsVal.binOp opType v1 v2
++
+ let evalRelOp opType e1 e2 state funcInfo =
+   let v1 = eval e1 state
+   let v2 = eval e2 state
+diff --git a/EVMAnalysis/src/Analysis/Execute.fs b/EVMAnalysis/src/Analysis/Execute.fs
+index dcf1929..a537444 100644
+--- a/EVMAnalysis/src/Analysis/Execute.fs
++++ b/EVMAnalysis/src/Analysis/Execute.fs
+@@ -62,6 +62,21 @@ let private execStmt ctx hasCall hasRec addr (state, funcInfo, transType) stmt =
+     if isStackPtr addrExp
+     then (State.storeStack addr v state, funcInfo, transType)
+     else (State.storeMemory addr v state, funcInfo, transType)
++  // T_n = e1 arithOp e2
++  | Put ({ E = TempVar (_, tmpNo)},
++         { E = BinOp(opType, _, { E = e1 }, { E = e2 }, _) }
++        ) when isArithOp opType ->
++    let funcInfo, v = evalArithOp opType e1 e2 state funcInfo
++    (State.updateTmp tmpNo v state, funcInfo, transType)
++  // [...] = e1 arithOp e2
++  | Store (_, { E = addrExp },
++              { E = BinOp(opType, _, { E = e1 }, { E = e2 }, _) }
++          ) when isArithOp opType ->
++    let funcInfo, v = evalArithOp opType e1 e2 state funcInfo
++    let addr = eval addrExp state
++    if isStackPtr addrExp
++    then (State.storeStack addr v state, funcInfo, transType)
++    else (State.storeMemory addr v state, funcInfo, transType)
+   // For other cases, expression evaluation does not affect state or funcInfo.
+   | Put ({ E = Var (_, _, reg, _)}, { E = valExp }) ->
+     (State.update reg (eval valExp state) state, funcInfo, transType)
+diff --git a/EVMAnalysis/src/Analysis/FuncInfo.fs b/EVMAnalysis/src/Analysis/FuncInfo.fs
+index 83cc0ee..46d17fb 100644
+--- a/EVMAnalysis/src/Analysis/FuncInfo.fs
++++ b/EVMAnalysis/src/Analysis/FuncInfo.fs
+@@ -1,5 +1,6 @@
+ namespace EVMAnalysis
+ 
++open EVMAnalysis.Config
+ open EVMAnalysis.Domain.Taint
+ open EVMAnalysis.Domain.AbsVal
+ 
+@@ -12,22 +13,49 @@ type FuncInfo = {
+   Defs : Set<Variable>
+   // Variables used (i.e. SLOAD) by this function.
+   Uses : Set<Variable>
++  // Number of SStore executions seen so far (counted per occurrence, unlike Defs).
++  SStoreCount : int
++  // Constants stored into a map or an array entry (e.g. 'balances[x] = C'). Only
++  // collected for the constructor, where such a store is an initialization.
++  AggrConsts : Set<bigint>
++  // Constants store into a plain state variable (e.g. '_totalSupply = C'). Only
++  // collected for the constructor.
++  SingletonConsts : Set<bigint>
++  // Constants combined with a value loaded from storage by an arithmetic
++  // operation (e.g. the 2000 * 10 ** 8 of 'balances[x] -= 2000 * 10 ** 8').
++  // Each one is a candidate for the per-iteration delta of a loop.
++  ArithConsts : Set<bigint>
+ }
+ 
+ module FuncInfo =
+ 
++  /// Is a variable a map or an array entry, rather than a plain state variable?
++  let private isAggrVar = function
++    | MapVar _ | ArrayVar _ -> true
++    | Singleton _ -> false
++
+   let init func constrTainted =
+     { FuncSpec = func
+       ConstrTainted = constrTainted
+       Defs = Set.empty
+-      Uses = Set.empty }
++      Uses = Set.empty 
++      SStoreCount = 0 
++      AggrConsts = Set.empty
++      SingletonConsts = Set.empty
++      ArithConsts = Set.empty }
+ 
+   let print funcInfo =
+     let name = FuncSpec.getName funcInfo.FuncSpec
+     let ownerStr = if funcInfo.FuncSpec.OnlyOwner then " (onlyOwner)" else ""
++    let loopStr = if funcInfo.FuncSpec.HasLoopStore then " (loopStore)" else ""
+     let defStr = Set.map Variable.toString funcInfo.Defs |> String.concat ", "
+     let useStr = Set.map Variable.toString funcInfo.Uses |> String.concat ", "
+-    printfn "%s:%s Def = { %s }, Use = { %s }" name ownerStr defStr useStr
++    printfn "%s:%s%s Def = { %s }, Use = { %s }" name ownerStr loopStr defStr useStr
++    if not (Set.isEmpty funcInfo.AggrConsts) then
++      printfn "  Constants stored into state variables: %A"
++        funcInfo.SingletonConsts
++    if not (Set.isEmpty funcInfo.ArithConsts) then
++      printfn "  Constants applied to storage values: %A" funcInfo.ArithConsts
+ 
+   let addCheckSender funcInfo =
+     let newFuncSpec = { funcInfo.FuncSpec with OnlyOwner = true }
+@@ -42,8 +70,73 @@ module FuncInfo =
+                         then Set.union vars funcInfo.ConstrTainted
+                         else funcInfo.ConstrTainted
+     let defs = Set.union vars funcInfo.Defs
+-    { funcInfo with ConstrTainted = constrTainted; Defs = defs }
++    // Remember a constant written during the construction, which is a candidate
++    // for the initial value that a loop has to exhaust. Note that the key of a
++    // map entry is not modeled, so this tells us that *some* account starts with
++    // this balance, not which one.
++    let constOpt = if isConstr then AbsVal.tryGetConst v else None
++    let aggrConsts, singletonConsts =
++      match constOpt with
++      | Some c when c > 0I && Set.exists isAggrVar vars ->
++        (Set.add c funcInfo.AggrConsts, funcInfo.SingletonConsts)
++      | Some c when c > 0I ->
++        (funcInfo.AggrConsts, Set.add c funcInfo.SingletonConsts)
++      | Some _ | None -> (funcInfo.AggrConsts, funcInfo.SingletonConsts)
++    { funcInfo with ConstrTainted = constrTainted
++                    Defs = defs 
++                    SStoreCount = funcInfo.SStoreCount + 1 
++                    AggrConsts = aggrConsts
++                    SingletonConsts = singletonConsts }
++
++  /// Mark that this function updates a state variable inside a loop.
++  let addLoopStore funcInfo =
++    let newFuncSpec = { funcInfo.FuncSpec with HasLoopStore = true }
++    { funcInfo with FuncSpec = newFuncSpec }
+ 
+   let addSLoad k funcInfo =
+     let uses = Set.union funcInfo.Uses (AbsVal.toVariables k)
+     { funcInfo with Uses = uses }
++
++  /// Record a constant that an arithmetic operation applies to a value loaded
++  /// from storage.
++  let addArithConst c funcInfo =
++    { funcInfo with ArithConsts = Set.add c funcInfo.ArithConsts }
++
++  /// Pick the constant that is most likely to be the initial balance of an
++  /// account, out of the constants that the constructor stored. A constant
++  /// written to a map or an array entry ('balance[x] = C') is preffered. If
++  /// there is none, which happens when the value is copied from another state
++  /// variable, fall back to the constants written to plain state variables,
++  /// restricted to a range that a balance can plausibly fall in.
++  let pickInitConst constrInfo =
++    if not (Set.isEmpty constrInfo.AggrConsts)
++    then Some (Set.maxElement constrInfo.AggrConsts)
++    else
++      let isPlausible c = c >= MIN_INIT_BALANCE && c <= MAX_INIT_BALANCE
++      let consts = Set.filter isPlausible constrInfo.SingletonConsts
++      if Set.isEmpty consts then None else Some (Set.maxElement consts)
++
++  /// Estimate how many loop iterations are needed to exhaust the initial value
++  /// 'initConstOpt', and record it in the spec of a function that stores into a
++  /// state variable inside a loop. The largest per-iteration constant is used,
++  /// since a small one is more likely to be an offset or a counter that the
++  /// taint filter failed to exclude.
++  let estimateLoopDepth initConstOpt funcInfo =
++    if not funcInfo.FuncSpec.HasLoopStore then funcInfo
++    else
++      let name = FuncSpec.getName funcInfo.FuncSpec
++      let deltaOpt = if Set.isEmpty funcInfo.ArithConsts then None
++                     else Some (Set.maxElement funcInfo.ArithConsts)
++      match initConstOpt, deltaOpt with
++      | Some initConst, Some delta when initConst >= delta ->
++        let bound = bigint MAX_LOOP_ITERATIONS
++        let iterations = int (min (initConst / delta + 1I) bound)
++        let capStr = if iterations = MAX_LOOP_ITERATIONS then " (capped)" else ""
++        printfn "[LoopDepth] %s: initial = %A, delta = %A, %d iterations%s"
++          name initConst delta iterations capStr
++        let newFuncSpec = { funcInfo.FuncSpec with LoopIterations = iterations }
++        { funcInfo with FuncSpec = newFuncSpec }
++      | _ ->
++        printfn "[LoopDepth] %s: no estimate (initial = %A, delta = %A)"
++          name initConstOpt deltaOpt
++        funcInfo
+diff --git a/EVMAnalysis/src/Analysis/TopLevel.fs b/EVMAnalysis/src/Analysis/TopLevel.fs
+index 6de5214..2459d92 100644
+--- a/EVMAnalysis/src/Analysis/TopLevel.fs
++++ b/EVMAnalysis/src/Analysis/TopLevel.fs
+@@ -10,7 +10,7 @@ let private analyzeConstructor cfgs constrFunc =
+   let taintStr = Set.map Variable.toString constrTainted |> String.concat ", "
+   FuncInfo.print constrInfo // DEBUG
+   printfn "Constructor tainted: { %s }" taintStr // DEBUG
+-  constrTainted
++  (constrTainted, FuncInfo.pickInitConst constrInfo)
+ 
+ let private analyzeNormalFuncs cfgs constrTainted funcs =
+   let mapper func =
+@@ -94,8 +94,11 @@ let parseOnly binFile abiFile =
+ let parseAndAnalyze binFile abiFile =
+   // Parse and statically analyze bytecode.
+   let preCFGs, postCFGs, constrFunc, normalFuncs = Parse.run binFile abiFile
+-  let constrTainted = analyzeConstructor preCFGs constrFunc
++  let constrTainted, initConstOpt = analyzeConstructor preCFGs constrFunc
+   let funcInfos = analyzeNormalFuncs postCFGs constrTainted normalFuncs
++  // Estimate the loop depth of each function that stores into a state variable
++  // inside a loop, from the initial value found in the constructor.
++  let funcInfos = List.map (FuncInfo.estimateLoopDepth initConstOpt) funcInfos
+   // Next, generate ContractSpec to return. Should recompute 'normalFuncs' by
+   // extracting from 'funcInfos', to reflect the updates from static analysis.
+   let normalFuncs = List.map (fun info -> info.FuncSpec) funcInfos
+diff --git a/EVMAnalysis/src/Core/Config.fs b/EVMAnalysis/src/Core/Config.fs
+index 6731e9b..4d895db 100644
+--- a/EVMAnalysis/src/Core/Config.fs
++++ b/EVMAnalysis/src/Core/Config.fs
+@@ -1,3 +1,29 @@
+ module EVMAnalysis.Config
+ 
+ let UNFIXED_ARRAY_INIT_LEN = 4
++
++/// Maximum number of elements to use for a dynamically sized 1-D array, when
++/// the static analysis asks for a deeper loop. A loop iteration that updates two
++/// map entries and emits an event costs well below 50,000 gas, so 128 of them
++/// stay within TX_GASLIMIT (10,000,000) with a wide margin.
++let MAX_UNFIXED_ARRAY_LEN = 128
++
++/// Maximum number of times a single loop-store function is repeated within a
++/// transaction sequence.
++let MAX_LOOP_REPEATS = 128
++
++/// Upper bound of the estimated iteration count, i.e. the deepest loop that the
++/// two bounds above can cover.
++let MAX_LOOP_ITERATIONS = MAX_UNFIXED_ARRAY_LEN * MAX_LOOP_REPEATS
++
++/// Number of repetitions to use for a function that stores into a state
++/// variable inside a loop, when the needed depth could not be estimated.
++let FALLBACK_LOOP_REPEATS = 10
++
++/// Range of a constant that is accepted as the initial balance of an account
++/// when it is taken from a plain state variable instead of a map entry. The
++/// lower bound drops flags and decimals, and the upper bound drops short string
++/// literals, which Solidity packs into a single storage word.
++let MIN_INIT_BALANCE = 1000I
++let MAX_INIT_BALANCE = System.Numerics.BigInteger.Pow(2I, 128)
++
+diff --git a/EVMAnalysis/src/Core/FuncSpec.fs b/EVMAnalysis/src/Core/FuncSpec.fs
+index 52f5d5e..222ec59 100644
+--- a/EVMAnalysis/src/Core/FuncSpec.fs
++++ b/EVMAnalysis/src/Core/FuncSpec.fs
+@@ -54,6 +54,11 @@ type FuncSpec = {
+   Kind: FuncKind
+   Payable: bool
+   OnlyOwner: bool
++  // True if the function updates a state variable (SSTORE) inside a loop.
++  HasLoopStore: bool
++  // Number of loop iterations estimated to be needed to make an arithmetic
++  // operation in the loop overflow or underflow. Zero if unknown.
++  LoopIterations: int
+   Entry: uint64
+   ArgSpecs: ArgSpec array
+ }
+@@ -68,6 +73,8 @@ module FuncSpec =
+       Kind = Constructor
+       Payable = payable
+       OnlyOwner = false
++      HasLoopStore = false
++      LoopIterations = 0
+       Entry = 0UL
+       ArgSpecs = Array.append [| ArgSpec.UInt256 |] args }
+ 
+@@ -79,6 +86,8 @@ module FuncSpec =
+       Kind = Fallback
+       Payable = payable
+       OnlyOwner = false
++      HasLoopStore = false
++      LoopIterations = 0
+       Entry = 0UL
+       ArgSpecs = [| ArgSpec.UInt256 |] }
+ 
+@@ -90,6 +99,8 @@ module FuncSpec =
+       Kind = kind
+       Payable = payable
+       OnlyOwner = false
++      HasLoopStore = false
++      LoopIterations = 0
+       Entry = entry
+       ArgSpecs = Array.append [| ArgSpec.UInt256 |] args }
+ 
+@@ -99,6 +110,8 @@ module FuncSpec =
+       Kind = kind
+       Payable = false
+       OnlyOwner = false
++      HasLoopStore = false
++      LoopIterations = 0
+       Entry = entry
+       ArgSpecs = [| ArgSpec.UInt256; ArgSpec.UInt256 |] }
+ 
+@@ -108,6 +121,22 @@ module FuncSpec =
+     elif func.Name <> "" then sprintf "%s(%s)" func.Name signStr
+     else signStr
+ 
++  /// Decide how to cover the loop of a function that stores into a state
++  /// variable inside a loop: the number of elements to put in each of its
++  /// dynamically sized 1-D array arguments, and the number of times to call it
++  /// within a transaction sequence. A function with no such loop, or one whose
++  /// estimate was discarded, keeps the original behavior of SMARTIAN.
++  let decideLoopPlan (func: FuncSpec) =
++    if not func.HasLoopStore then (UNFIXED_ARRAY_INIT_LEN, 1)
++    elif func.LoopIterations <= 0
++    then (UNFIXED_ARRAY_INIT_LEN, FALLBACK_LOOP_REPEATS)
++    else
++      let iterations = min func.LoopIterations MAX_LOOP_ITERATIONS
++      let arrLen = max UNFIXED_ARRAY_INIT_LEN
++                       (min iterations MAX_UNFIXED_ARRAY_LEN)
++      let repeats = (iterations + arrLen - 1) / arrLen // Round up.
++      (arrLen, max 1 (min repeats MAX_LOOP_REPEATS))
++
+ type ContractSpec = {
+   Constructor : FuncSpec
+   NormalFunctions : FuncSpec array
+@@ -116,4 +145,4 @@ type ContractSpec = {
+ module ContractSpec =
+ 
+   let make constructor normalFuncs =
+-    { Constructor = constructor; NormalFunctions = normalFuncs }
+\ No newline at end of file
++    { Constructor = constructor; NormalFunctions = normalFuncs }
+diff --git a/EVMAnalysis/src/FrontEnd/CFG.fs b/EVMAnalysis/src/FrontEnd/CFG.fs
+index be468c9..fb3aa47 100644
+--- a/EVMAnalysis/src/FrontEnd/CFG.fs
++++ b/EVMAnalysis/src/FrontEnd/CFG.fs
+@@ -87,3 +87,25 @@ module CFG =
+     let root = cfg.Root
+     let succs = getSuccs root cfg
+     List.maxBy (countAncestor cfg) succs
++
++  // Can we reach the block at 'src' from 'startBB' without passing through the
++  // block at 'hdr'?
++  let private canReachAvoiding (cfg: CFG) src hdr (startBB: EVMAnalysis.BasicBlock) =
++    let rec search visited works =
++      match works with
++      | [] -> false
++      | (bb: EVMAnalysis.BasicBlock) :: tailWorks ->
++        let addr = BasicBlock.getAddr bb
++        // Check 'hdr' first, since 'src' and 'hdr' coincide for a self-loop.
++        if addr = hdr || Set.contains addr visited then search visited tailWorks
++        elif addr = src then true
++        else search (Set.add addr visited) (getSuccs bb cfg @ tailWorks)
++    search Set.empty [startBB]
++
++  /// Check if a basic block is part of a loop, i.e., the header or the body of
++  /// the natural loop formed by one of the back edges of the CFG. A back edge is
++  /// a (source, header) pair of block addresses.
++  let isInLoop (cfg: CFG) (bb: EVMAnalysis.BasicBlock) =
++    let addr = BasicBlock.getAddr bb
++    let inLoopOf (src, hdr) = addr = hdr || canReachAvoiding cfg src hdr bb
++    Set.exists inLoopOf cfg.BackEdges
+diff --git a/src/Fuzz/Fuzz.fs b/src/Fuzz/Fuzz.fs
+index 3a2ee0d..1d35a61 100644
+--- a/src/Fuzz/Fuzz.fs
++++ b/src/Fuzz/Fuzz.fs
+@@ -5,27 +5,65 @@ open Utils
+ open Config
+ open Options
+ 
+-let private makeSingletonSeeds contSpec =
++let private extendSpecs opt specs =
++  if opt.ExtendedFuzzing then
++    // 'decideLoopPlan' returns one repetition for a function with no loop store,
++    // so those are passed through as unchanged.
++    let expand spec =
++      let _, repeats = FuncSpec.decideLoopPlan spec
++      Array.replicate repeats spec
++    let newSpecs = specs |> Array.collect expand
++    log "Final funcSpecs length: %d" (newSpecs.Length)
++    newSpecs
++  else
++    log "Final funcSpecs length: %d" (specs.Length)
++    specs
++
++let private makeSingletonSeeds opt contSpec =
+   let constrSpec = contSpec.Constructor
+   let funcSpecs = contSpec.NormalFunctions |> Array.toList
+-  List.map (fun funcSpec -> Seed.init constrSpec [| funcSpec |]) funcSpecs
++  List.map (fun funcSpec -> Seed.init constrSpec (extendSpecs opt [| funcSpec |])) funcSpecs
+ 
+-let private sequenceToSeed contSpec seq =
++let private sequenceToSeed opt contSpec seq =
+   let constrSpec = contSpec.Constructor
+   let funcSpecs = contSpec.NormalFunctions
+   let findSpec s = Array.find (fun spec -> FuncSpec.getName spec = s) funcSpecs
+   let funcSpecs = List.map findSpec seq |> List.toArray
++  let funcSpecs = extendSpecs opt funcSpecs
+   Seed.init constrSpec funcSpecs
+ 
++let private logLoopStoreFuncs contSpec =
++  for funcSpec in contSpec.NormalFunctions do
++    if funcSpec.HasLoopStore then
++      let arrLen, repeats = FuncSpec.decideLoopPlan funcSpec
++      log "Loop with state update found in %s" (FuncSpec.getName funcSpec)
++      log "  %d iterations needed: %d-element array x %d calls"
++        funcSpec.LoopIterations arrLen repeats
++
++/// Discard the loop-store flags and the estimated depth. Array arguments are
++/// sized in 'Transaction.init', which has no access to the options, so the
++/// estimate has to be cleared here for the fuzzer to behave as it originally
++/// did.
++let private dropLoopStoreHints contSpec =
++  let clear funcSpec =
++    { funcSpec with HasLoopStore = false; LoopIterations = 0 }
++  { contSpec with NormalFunctions = Array.map clear contSpec.NormalFunctions }
++
+ let private initializeWithDFA opt =
+   let contSpec, seqs = TopLevel.parseAndAnalyze opt.ProgPath opt.ABIPath
++  logLoopStoreFuncs contSpec
++  let contSpec = if opt.ExtendedFuzzing then contSpec
++                 else dropLoopStoreHints contSpec
+   if List.isEmpty seqs // No DU chain at all.
+-  then (contSpec, makeSingletonSeeds contSpec)
+-  else (contSpec, List.map (sequenceToSeed contSpec) seqs)
++  then (contSpec, makeSingletonSeeds opt contSpec)
++  else (contSpec, List.map (sequenceToSeed opt contSpec) seqs)
+ 
+ let private initializeWithoutDFA opt =
+   let contSpec = TopLevel.parseOnly opt.ProgPath opt.ABIPath
+-  (contSpec, makeSingletonSeeds contSpec)
++  (contSpec, makeSingletonSeeds opt contSpec)
++
++let private extendDepthFuzzing opt =
++  log "*** Extended depth fuzz testing enabled ***"
+ 
+ /// Allocate testing resource for each strategy (grey-box concolic testing and
+ /// random fuzz testing). Resource is managed through 'the number of allowed
+@@ -143,6 +181,7 @@ let run args =
+   Executor.initialize opt.ProgPath
+   let contSpec, initSeeds = if opt.StaticDFA then initializeWithDFA opt
+                             else initializeWithoutDFA opt
++  let placeholder = if opt.ExtendedFuzzing then extendDepthFuzzing opt
+   let concQ = List.fold ConcolicQueue.enqueue ConcolicQueue.empty initSeeds
+   let randQ = List.fold RandFuzzQueue.enqueue (RandFuzzQueue.init ()) initSeeds
+   log "Start main fuzzing phase"
+diff --git a/src/Fuzz/Options.fs b/src/Fuzz/Options.fs
+index a079b8a..5b3d635 100644
+--- a/src/Fuzz/Options.fs
++++ b/src/Fuzz/Options.fs
+@@ -11,6 +11,7 @@ type FuzzerCLI =
+   | [<AltCommandLine("-a")>] [<Unique>] ABIFile of path: string
+   | [<Unique>] NoSDFA
+   | [<Unique>] NoDDFA
++  | [<Unique>] UseExtendedFuzzing
+   | [<Unique>] CheckOptionalBugs
+   | [<Unique>] UseOthersOracle
+ with
+@@ -24,6 +25,8 @@ with
+       | ABIFile _ -> "ABI JSON file."
+       | NoSDFA -> "Disable static data-flow analysis to guide fuzzing."
+       | NoDDFA -> "Disable dynamic data-flow analysis during the fuzzing."
++      | UseExtendedFuzzing -> 
++        "Perform extended fuzzing testing loop and tx call depth"
+       | CheckOptionalBugs ->
+         "Detect optional bugs (e.g. requirement violation) disabled by default."
+       | UseOthersOracle ->
+@@ -38,6 +41,7 @@ type FuzzOption = {
+   ABIPath           : string
+   StaticDFA         : bool
+   DynamicDFA        : bool
++  ExtendedFuzzing   : bool
+   CheckOptionalBugs : bool
+   UseOthersOracle   : bool
+ }
+@@ -54,5 +58,6 @@ let parseFuzzOption (args: string array) =
+     ABIPath = r.GetResult(<@ ABIFile @>, defaultValue = "")
+     StaticDFA = not (r.Contains(<@ NoSDFA @>))  // Enabled by default.
+     DynamicDFA = not (r.Contains(<@ NoDDFA @>)) // Enabled by default.
++    ExtendedFuzzing = r.Contains(<@ UseExtendedFuzzing @>)
+     CheckOptionalBugs = r.Contains(<@ CheckOptionalBugs @>)
+     UseOthersOracle = r.Contains(<@ UseOthersOracle @>) }
+diff --git a/src/Main/Replay.fs b/src/Main/Replay.fs
+index 65d9ba8..b909b93 100644
+--- a/src/Main/Replay.fs
++++ b/src/Main/Replay.fs
+@@ -110,6 +110,7 @@ let runDefaultMode opt =
+   log "Covered Edges : %d" accumEdges.Count
+   log "Covered Instructions: %d" accumInstrs.Count
+   log "Elapsed time (ms): %.4f" totalElapsed
++  log "*** MY NEW LINE teehee :] ***"
+ 
+ /// Replay test cases in the given directory on target program.
+ let run args =
+diff --git a/src/Seed/Arg.fs b/src/Seed/Arg.fs
+index fdcc9be..80667c3 100644
+--- a/src/Seed/Arg.fs
++++ b/src/Seed/Arg.fs
+@@ -14,7 +14,12 @@ type Arg = {
+ 
+ module Arg =
+ 
+-  let init (argSpec: ArgSpec) =
++  /// Initialize an argument. 'arrLen' is the number of elements to use for a
++  /// dynamically sized 1-D array of addresses or integers, which is the only
++  /// shape whose length is adjusted for a loop-store function. The length of a
++  /// multi-dimensional array is left alone, since it is also used to split the
++  /// packed bytes back into rows (see 'ArgData.relocArray').
++  let init arrLen (argSpec: ArgSpec) =
+     let elems =
+       match argSpec.Kind with
+       // Do not support dimension >= 4 for now.
+@@ -29,6 +34,9 @@ module Arg =
+       | Array (size1, Array (size2, elemTyp)) ->
+         let len = SizeType.decideLen size1 * SizeType.decideLen size2
+         Array.init len (fun _ -> Element.init elemTyp)
++      // 1-dimensional arrays of a dynamic size, holding addresses or integers.
++      | Array (UnfixedSize, ((Address | UInt _ | Int _) as elemTyp)) ->
++        Array.init arrLen (fun _ -> Element.init elemTyp)
+       // 1-dimensional arrays.
+       | Array (size, elemTyp) ->
+         Array.init (SizeType.decideLen size) (fun _ -> Element.init elemTyp)
+diff --git a/src/Seed/TestCase.fs b/src/Seed/TestCase.fs
+index a75281f..c66a6c5 100644
+--- a/src/Seed/TestCase.fs
++++ b/src/Seed/TestCase.fs
+@@ -151,6 +151,8 @@ module TXData =
+       Kind = Normal
+       Payable = true
+       OnlyOwner = false
++      HasLoopStore = false
++      LoopIterations = 0
+       // Belows are not used.
+       Entry = 0UL
+       ArgSpecs = [| |] }
+diff --git a/src/Seed/Transaction.fs b/src/Seed/Transaction.fs
+index 3160f59..707218c 100644
+--- a/src/Seed/Transaction.fs
++++ b/src/Seed/Transaction.fs
+@@ -26,8 +26,9 @@ module Transaction =
+ 
+   /// Initialize an input for the specified input source.
+   let init funcSpec =
++    let arrLen, _ = FuncSpec.decideLoopPlan funcSpec
+     { FuncSpec = funcSpec
+-      Args = Array.map Arg.init funcSpec.ArgSpecs
++      Args = Array.map (Arg.init arrLen) funcSpec.ArgSpecs
+       ArgCursor = 0
+       Sender = if funcSpec.OnlyOwner then Sender.TargetOwner else Sender.pick ()
+       UseAgent = random.Next(100) < TRY_REENTRANCY_PROB

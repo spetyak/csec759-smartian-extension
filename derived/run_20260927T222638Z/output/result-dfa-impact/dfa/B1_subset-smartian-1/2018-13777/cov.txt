@@ -1,0 +1,7 @@
+00m: 0 Edges, 0 Instrs
+01m: 128 Edges, 2098 Instrs
+02m: 128 Edges, 2098 Instrs
+03m: 128 Edges, 2098 Instrs
+04m: 128 Edges, 2098 Instrs
+05m: 128 Edges, 2098 Instrs
+06m: 130 Edges, 2113 Instrs

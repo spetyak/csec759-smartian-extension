@@ -1,0 +1,133 @@
+=== Date Captured ===
+2026-12-03T00:36:04+0000
+
+=== OS ===
+Linux smartian-server 5.4.0-144-generic #161-Ubuntu SMP Fri Feb 3 14:49:04 UTC 2023 x86_64 x86_64 x86_64 GNU/Linux
+NAME="Ubuntu"
+VERSION="20.04.6 LTS (Focal Fossa)"
+ID=ubuntu
+ID_LIKE=debian
+PRETTY_NAME="Ubuntu 20.04.6 LTS"
+VERSION_ID="20.04"
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+VERSION_CODENAME=focal
+UBUNTU_CODENAME=focal
+
+=== CPU ===
+Architecture:                    x86_64
+CPU op-mode(s):                  32-bit, 64-bit
+Byte Order:                      Little Endian
+Address sizes:                   46 bits physical, 48 bits virtual
+CPU(s):                          8
+On-line CPU(s) list:             0-7
+Thread(s) per core:              1
+Core(s) per socket:              8
+Socket(s):                       1
+NUMA node(s):                    1
+Vendor ID:                       GenuineIntel
+CPU family:                      6
+Model:                           79
+Model name:                      Intel(R) Xeon(R) CPU E5-2697 v4 @ 2.30GHz
+Stepping:                        1
+CPU MHz:                         2299.994
+BogoMIPS:                        4599.98
+Virtualization:                  VT-x
+Hypervisor vendor:               KVM
+Virtualization type:             full
+L1d cache:                       256 KiB
+L1i cache:                       256 KiB
+L2 cache:                        32 MiB
+L3 cache:                        16 MiB
+NUMA node0 CPU(s):               0-7
+Vulnerability Itlb multihit:     Not affected
+Vulnerability L1tf:              Mitigation; PTE Inversion; VMX flush not necessary, SMT disabled
+Vulnerability Mds:               Mitigation; Clear CPU buffers; SMT Host state unknown
+Vulnerability Meltdown:          Mitigation; PTI
+Vulnerability Mmio stale data:   Mitigation; Clear CPU buffers; SMT Host state unknown
+Vulnerability Retbleed:          Not affected
+Vulnerability Spec store bypass: Mitigation; Speculative Store Bypass disabled via prctl and seccomp
+Vulnerability Spectre v1:        Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:        Mitigation; Retpolines, IBPB conditional, IBRS_FW, STIBP disabled, RSB filling, PBRSB-eIBRS Not affected
+Vulnerability Srbds:             Not affected
+Vulnerability Tsx async abort:   Mitigation; Clear CPU buffers; SMT Host state unknown
+Flags:                           fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon rep_good nopl xtopology cpuid tsc_known_freq pni pclmulqdq vmx ssse3 fma cx16 pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch cpuid_fault invpcid_single pti ssbd ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm rdseed adx smap xsaveopt arat umip md_clear flush_l1d arch_capabilities
+
+=== Memory ===
+              total        used        free      shared  buff/cache   available
+Mem:           15Gi       408Mi       7.0Gi       1.0Mi       8.2Gi        14Gi
+Swap:         4.0Gi       1.0Mi       4.0Gi
+
+=== Kernel ===
+5.4.0-144-generic
+
+=== Compilers/Interpreters ===
+--- gcc ---
+--- clang ---
+--- ocaml ---
+--- opam ---
+--- python3 ---
+Python 3.8.10
+--- rustc ---
+--- llvm ---
+
+=== Disk/Filesystem ===
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv   31G   17G   13G  56% /
+\n=== Docker Version ===
+Client:
+ Version:           26.1.3
+ API version:       1.45
+ Go version:        go1.22.2
+ Git commit:        26.1.3-0ubuntu1~20.04.1
+ Built:             Mon Oct 14 22:06:01 2024
+ OS/Arch:           linux/amd64
+ Context:           default
+
+Server:
+ Engine:
+  Version:          26.1.3
+  API version:      1.45 (minimum version 1.24)
+  Go version:       go1.22.2
+  Git commit:       26.1.3-0ubuntu1~20.04.1
+  Built:            Mon Oct 14 22:06:01 2024
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          1.7.24
+  GitCommit:        
+ runc:
+  Version:          1.1.12-0ubuntu2~20.04.1
+  GitCommit:        
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        
+\n=== Smartian Artifact Base Commit ===
+commit 386085748bd9f365849c0600a225edd3309e6d93
+Author: CHO1HOJIN <kaler1234@u.sogang.ac.kr>
+Date:   Wed Jul 24 14:11:18 2024 +0900
+
+    Fix the requirements.txt for mythril
+\n=== Smartian Tool Base Commit ===
+commit badd4ffe9dd47270b6abbe27af84a6435263716c
+Author: Jaeseung Choi <jschoi.2022@gmail.com>
+Date:   Fri Mar 15 13:04:05 2024 +0900
+
+    Use net8.0 and fix build issues
+\n=== Smartian Tool Files Changed ===
+ M EVMAnalysis/src/Analysis/AbstractInterpret.fs
+ M EVMAnalysis/src/Analysis/Evaluate.fs
+ M EVMAnalysis/src/Analysis/Execute.fs
+ M EVMAnalysis/src/Analysis/FuncInfo.fs
+ M EVMAnalysis/src/Analysis/TopLevel.fs
+ M EVMAnalysis/src/Core/Config.fs
+ M EVMAnalysis/src/Core/FuncSpec.fs
+ M EVMAnalysis/src/FrontEnd/CFG.fs
+ M src/Fuzz/Fuzz.fs
+ M src/Fuzz/Options.fs
+ M src/Main/Replay.fs
+ M src/Seed/Arg.fs
+ M src/Seed/TestCase.fs
+ M src/Seed/Transaction.fs

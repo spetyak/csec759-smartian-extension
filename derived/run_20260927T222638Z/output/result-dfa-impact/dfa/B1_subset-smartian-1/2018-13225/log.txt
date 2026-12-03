@@ -1,0 +1,2403 @@
+[00:00:00:00] Fuzz target : /home/test/benchmarks/B1_subset/bin/2018-13225.bin
+[00:00:00:00] Fuzzing starts at 10:12:19
+[00:00:00:00] Time limit : 3600 s
+[*] EVM Code Copy Analysis started.
+[*] EVM Trampoline Analysis started.
+[*] All done in 0.482295 sec.
+[DEBUG] Analyzing constructor @ 0
+Found sload(<0x1, { }, { }>) @ 0x18f
+Found sstore(<0x1, { }, { }>, <0x13, { }, { }>) @ 0x1d7
+Found sstore(<T, { Sha(0x1) }, { }>, <0x546F6B656E20302E310000000000000000000000000000000000000000000000, { }, { }>) @ 0x1ef
+Found sstore(<0x1, { }, { }>, <0x546F6B656E20302E310000000000000000000000000000000000000000000012, { }, { }>) @ 0x1c9
+Found sstore(<T, { Sha(0x1) }, { }>, <0x0, { }, { }>) @ 0x22a
+Found codecopy(<0x0C0, { }, { }>, _, _), arg# = 4
+Found sload(<0x0, { }, { }>) @ 0xb0
+Found sstore(<0x0, { }, { }>, <T, { }, { CALLER, var_0 }>) @ 0xe5
+Found sstore(<T, { Sha(*, 0x6) }, { }>, <T, { }, { CONSTR_ARG }>) @ 0x129
+Found sstore(<0x5, { }, { }>, <T, { }, { CONSTR_ARG }>) @ 0x130
+Found sload(<0x2, { }, { }>) @ 0x18f
+Found sstore(<0x2, { }, { }>, <_, { }, { }>) @ 0x1d7
+Found sstore(<T, { Sha(0x2) }, { }>, <_, { }, { }>) @ 0x1ef
+Found sstore(<0x2, { }, { }>, <_, { }, { }>) @ 0x1c9
+Found sstore(<T, { Sha(0x2) }, { }>, <0x0, { }, { }>) @ 0x22a
+Found sload(<0x3, { }, { }>) @ 0x18f
+Found sstore(<0x3, { }, { }>, <_, { }, { }>) @ 0x1d7
+Found sstore(<T, { Sha(0x3) }, { }>, <_, { }, { }>) @ 0x1ef
+Found sstore(<0x3, { }, { }>, <_, { }, { }>) @ 0x1c9
+Found sstore(<T, { Sha(0x3) }, { }>, <0x0, { }, { }>) @ 0x22a
+Found sload(<0x4, { }, { }>) @ 0x16e
+Found sstore(<0x4, { }, { }>, <T, { }, { CONSTR_ARG, var_4 }>) @ 0x17d
+Found codecopy(<0x0, { }, { }>, _, _), arg# = 4
+constructor: Def = { arr_1, arr_2, arr_3, map_6, var_0, var_1, var_2, var_3, var_4, var_5 }, Use = { var_0, var_1, var_2, var_3, var_4 }
+Constructor tainted: { map_6, var_0, var_4, var_5 }
+[DEBUG] Analyzing setPrices(05fefda7) @ 141
+Found sload(<0x0, { }, { }>) @ 0x89c
+Found sstore(<0x08, { }, { }>, <T, { }, { }>) @ 0x8f5
+Found sstore(<0x09, { }, { }>, <T, { }, { }>) @ 0x8fc
+setPrices(05fefda7): (onlyOwner) Def = { var_8, var_9 }, Use = { var_0 }
+[DEBUG] Analyzing name(06fdde03) @ 178
+Found sload(<0x2, { }, { }>) @ 0x905
+Found sload(<0x2, { }, { }>) @ 0x939
+Found sload(<T, { Sha(0x2) }, { }>) @ 0x97c
+Found sload(<0x2, { }, { }>) @ 0x95e
+name(06fdde03): Def = {  }, Use = { arr_2, var_2 }
+[DEBUG] Analyzing approve(095ea7b3) @ 208
+Found sstore(<T, { Sha(... (Sha(*, 0x7)) ...) + ? }, { }>, <T, { }, { }>) @ 0xa21
+approve(095ea7b3): Def = { map_7 }, Use = {  }
+[DEBUG] Analyzing totalSupply(18160ddd) @ 26d
+Found sload(<0x5, { }, { }>) @ 0xa2f
+totalSupply(18160ddd): Def = {  }, Use = { var_5 }
+[DEBUG] Analyzing transferFrom(23b872dd) @ 298
+Found sload(<T, { Sha(*, 0x0A) }, { }>) @ 0xa77
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0xacb
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0xb15
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0xb56
+Found sload(<T, { Sha(... (Sha(*, 0x7)) ...) + ? }, { }>) @ 0xbde
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0xc2e
+Found sstore(<T, { Sha(*, 0x6) }, { }>, <T, { }, { map_6 }>) @ 0xc35
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0xc7b
+Found sstore(<T, { Sha(*, 0x6) }, { }>, <T, { }, { map_6 }>) @ 0xc82
+Found sload(<T, { Sha(... (Sha(*, 0x7)) ...) + ? }, { }>) @ 0xd05
+Found sstore(<T, { Sha(... (Sha(*, 0x7)) ...) + ? }, { }>, <T, { }, { map_7 }>) @ 0xd0c
+transferFrom(23b872dd): Def = { map_6, map_7 }, Use = { map_10, map_6, map_7 }
+[DEBUG] Analyzing decimals(313ce567) @ 31d
+Found sload(<0x4, { }, { }>) @ 0xd83
+decimals(313ce567): Def = {  }, Use = { var_4 }
+[DEBUG] Analyzing burn(42966c68) @ 34e
+Found sload(<0x0, { }, { }>) @ 0xd97
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0xe2b
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0xe7a
+Found sstore(<T, { Sha(*, 0x6) }, { }>, <T, { }, { map_6 }>) @ 0xe81
+Found sload(<0x5, { }, { }>) @ 0xe8a
+Found sstore(<0x5, { }, { }>, <T, { }, { var_5 }>) @ 0xe91
+burn(42966c68): (onlyOwner) Def = { map_6, var_5 }, Use = { map_6, var_0, var_5 }
+[DEBUG] Analyzing sellPrice(4b750334) @ 393
+Found sload(<0x08, { }, { }>) @ 0xeec
+sellPrice(4b750334): Def = {  }, Use = { var_8 }
+[DEBUG] Analyzing standard(5a3b7e42) @ 3be
+Found sload(<0x1, { }, { }>) @ 0xef3
+Found sload(<0x1, { }, { }>) @ 0xf27
+Found sload(<T, { Sha(0x1) }, { }>) @ 0xf6a
+Found sload(<0x1, { }, { }>) @ 0xf4c
+standard(5a3b7e42): Def = {  }, Use = { arr_1, var_1 }
+[DEBUG] Analyzing balanceOf(70a08231) @ 44e
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0xfa2
+balanceOf(70a08231): Def = {  }, Use = { map_6 }
+[DEBUG] Analyzing mintToken(79c65068) @ 4a5
+Found sload(<0x0, { }, { }>) @ 0xfaa
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0x1042
+Found sstore(<T, { Sha(*, 0x6) }, { }>, <T, { }, { map_6 }>) @ 0x1049
+Found sload(<0x5, { }, { }>) @ 0x1052
+Found sstore(<0x5, { }, { }>, <T, { }, { var_5 }>) @ 0x1059
+mintToken(79c65068): (onlyOwner) Def = { map_6, var_5 }, Use = { map_6, var_0, var_5 }
+[DEBUG] Analyzing buyPrice(8620410b) @ 4f2
+Found sload(<0x09, { }, { }>) @ 0x1116
+buyPrice(8620410b): Def = {  }, Use = { var_9 }
+[DEBUG] Analyzing owner(8da5cb5b) @ 51d
+Found sload(<0x0, { }, { }>) @ 0x111e
+owner(8da5cb5b): Def = {  }, Use = { var_0 }
+[DEBUG] Analyzing symbol(95d89b41) @ 574
+Found sload(<0x3, { }, { }>) @ 0x1142
+Found sload(<0x3, { }, { }>) @ 0x1176
+Found sload(<T, { Sha(0x3) }, { }>) @ 0x11b9
+Found sload(<0x3, { }, { }>) @ 0x119b
+symbol(95d89b41): Def = {  }, Use = { arr_3, var_3 }
+[DEBUG] Analyzing buy(a6f2ae3a) @ 604
+Found sload(<0x09, { }, { }>) @ 0x11e1
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0x122f
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0x127e
+Found sstore(<T, { Sha(*, 0x6) }, { }>, <T, { }, { map_6, var_9 }>) @ 0x1285
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0x12cb
+Found sstore(<T, { Sha(*, 0x6) }, { }>, <T, { }, { map_6, var_9 }>) @ 0x12d2
+buy(a6f2ae3a): Def = { map_6 }, Use = { map_6, var_9 }
+[DEBUG] Analyzing transfer(a9059cbb) @ 60e
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0x137c
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0x13c6
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0x1407
+Found sload(<T, { Sha(*, 0x0A) }, { }>) @ 0x1455
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0x14ad
+Found sstore(<T, { Sha(*, 0x6) }, { }>, <T, { }, { map_6 }>) @ 0x14b4
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0x14fa
+Found sstore(<T, { Sha(*, 0x6) }, { }>, <T, { }, { map_6 }>) @ 0x1501
+transfer(a9059cbb): Def = { map_6 }, Use = { map_10, map_6 }
+[DEBUG] Analyzing frozenAccount(b414d4b6) @ 65b
+Found sload(<T, { Sha(*, 0x0A) }, { }>) @ 0x157e
+frozenAccount(b414d4b6): Def = {  }, Use = { map_10 }
+[DEBUG] Analyzing approveAndCall(cae9ca51) @ 6b6
+Found sstore(<T, { Sha(... (Sha(*, 0x7)) ...) + ? }, { }>, <T, { }, { }>) @ 0xa21
+approveAndCall(cae9ca51): Def = { map_7 }, Use = {  }
+[DEBUG] Analyzing allowance(dd62ed3e) @ 761
+Found sload(<T, { Sha(... (Sha(*, 0x7)) ...) + ? }, { }>) @ 0x1730
+allowance(dd62ed3e): Def = {  }, Use = { map_7 }
+[DEBUG] Analyzing sell(e4849b32) @ 7d8
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0x1774
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0x17c3
+Found sstore(<T, { Sha(*, 0x6) }, { }>, <T, { }, { map_6 }>) @ 0x17ca
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0x1810
+Found sstore(<T, { Sha(*, 0x6) }, { }>, <T, { }, { map_6 }>) @ 0x1817
+Found sload(<0x08, { }, { }>) @ 0x1835
+sell(e4849b32): Def = { map_6 }, Use = { map_6, var_8 }
+[DEBUG] Analyzing freezeAccount(e724529c) @ 805
+Found sload(<0x0, { }, { }>) @ 0x18c6
+Found sload(<T, { Sha(*, 0x0A) }, { }>) @ 0x1961
+Found sstore(<T, { Sha(*, 0x0A) }, { }>, <T, { }, { map_10 }>) @ 0x196f
+freezeAccount(e724529c): (onlyOwner) Def = { map_10 }, Use = { map_10, var_0 }
+[DEBUG] Analyzing transferOwnership(f2fde38b) @ 854
+Found sload(<0x0, { }, { }>) @ 0x19e8
+Found sload(<0x0, { }, { }>) @ 0x1a45
+Found sstore(<0x0, { }, { }>, <T, { }, { var_0 }>) @ 0x1a7a
+transferOwnership(f2fde38b): (onlyOwner) Def = { var_0 }, Use = { var_0 }
+[DEBUG] Analyzing fallback @ 0
+fallback: Def = {  }, Use = {  }
+Pruning out ["transferFrom(23b872dd)"]
+Pruning out ["burn(42966c68)"]
+Pruning out ["buy(a6f2ae3a)"]
+Pruning out ["mintToken(79c65068)"]
+Pruning out ["sell(e4849b32)"]
+Pruning out ["transfer(a9059cbb)"]
+(57 candidate sequences)
+["transferOwnership(f2fde38b)"; "transferOwnership(f2fde38b)"]
+["transferOwnership(f2fde38b)"; "setPrices(05fefda7)"]
+["transferOwnership(f2fde38b)"; "owner(8da5cb5b)"]
+["transferOwnership(f2fde38b)"; "mintToken(79c65068)"]
+["transferOwnership(f2fde38b)"; "freezeAccount(e724529c)"]
+["transferOwnership(f2fde38b)"; "burn(42966c68)"]
+["freezeAccount(e724529c)"; "transferFrom(23b872dd)"]
+["freezeAccount(e724529c)"; "transfer(a9059cbb)"]
+["freezeAccount(e724529c)"; "frozenAccount(b414d4b6)"]
+["freezeAccount(e724529c)"; "freezeAccount(e724529c)"]
+["setPrices(05fefda7)"; "sellPrice(4b750334)"]
+["setPrices(05fefda7)"; "sell(e4849b32)"]
+["setPrices(05fefda7)"; "buyPrice(8620410b)"]
+["setPrices(05fefda7)"; "buy(a6f2ae3a)"]
+["approveAndCall(cae9ca51)"; "transferFrom(23b872dd)"]
+["approveAndCall(cae9ca51)"; "allowance(dd62ed3e)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "transferFrom(23b872dd)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "transfer(a9059cbb)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "sell(e4849b32)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "mintToken(79c65068)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "buy(a6f2ae3a)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "transferFrom(23b872dd)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "transfer(a9059cbb)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "totalSupply(18160ddd)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "sell(e4849b32)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "mintToken(79c65068)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "transferFrom(23b872dd)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "transfer(a9059cbb)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "sell(e4849b32)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "mintToken(79c65068)"; "transferFrom(23b872dd)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "mintToken(79c65068)"; "transfer(a9059cbb)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "mintToken(79c65068)"; "totalSupply(18160ddd)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "mintToken(79c65068)"; "sell(e4849b32)";
+ "transferFrom(23b872dd)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "mintToken(79c65068)"; "sell(e4849b32)"; "transfer(a9059cbb)";
+ "transferFrom(23b872dd)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "mintToken(79c65068)"; "sell(e4849b32)"; "transfer(a9059cbb)";
+ "transfer(a9059cbb)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "mintToken(79c65068)"; "sell(e4849b32)"; "transfer(a9059cbb)";
+ "sell(e4849b32)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "mintToken(79c65068)"; "sell(e4849b32)"; "transfer(a9059cbb)";
+ "mintToken(79c65068)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "mintToken(79c65068)"; "sell(e4849b32)"; "transfer(a9059cbb)";
+ "buy(a6f2ae3a)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "mintToken(79c65068)"; "sell(e4849b32)"; "transfer(a9059cbb)";
+ "burn(42966c68)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "mintToken(79c65068)"; "sell(e4849b32)"; "transfer(a9059cbb)";
+ "balanceOf(70a08231)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "mintToken(79c65068)"; "sell(e4849b32)"; "sell(e4849b32)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "mintToken(79c65068)"; "sell(e4849b32)"; "mintToken(79c65068)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "mintToken(79c65068)"; "sell(e4849b32)"; "buy(a6f2ae3a)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "mintToken(79c65068)"; "sell(e4849b32)"; "burn(42966c68)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "mintToken(79c65068)"; "sell(e4849b32)"; "balanceOf(70a08231)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "mintToken(79c65068)"; "mintToken(79c65068)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "mintToken(79c65068)"; "buy(a6f2ae3a)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "mintToken(79c65068)"; "burn(42966c68)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "mintToken(79c65068)"; "balanceOf(70a08231)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "buy(a6f2ae3a)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "burn(42966c68)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "buy(a6f2ae3a)"; "balanceOf(70a08231)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "burn(42966c68)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "burn(42966c68)";
+ "balanceOf(70a08231)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "balanceOf(70a08231)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "allowance(dd62ed3e)"]
+["approve(095ea7b3)"; "allowance(dd62ed3e)"]
+[00:00:00:01] Start main fuzzing phase
+[00:00:00:01] Tx#2 found AssertionFailure at 1a3a
+[00:00:00:01] [*] Save bug seed id-00000-AF_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:01] [*] Save new seed id-00000_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:01] Tx#2 found AssertionFailure at 8ee
+[00:00:00:01] [*] Save bug seed id-00001-AF_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: setPrices(05fefda7), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:01] [*] Save new seed id-00001_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: setPrices(05fefda7), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:01] [*] Save new seed id-00002_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: owner(8da5cb5b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:01] Tx#2 found AssertionFailure at ffc
+[00:00:00:01] [*] Save bug seed id-00002-AF_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: mintToken(79c65068), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:01] [*] Save new seed id-00003_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: mintToken(79c65068), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:01] Tx#2 found AssertionFailure at 1918
+[00:00:00:01] [*] Save bug seed id-00003-AF_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: freezeAccount(e724529c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : bool
+                 00
+
+[00:00:00:01] [*] Save new seed id-00004_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: freezeAccount(e724529c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : bool
+                 00
+
+[00:00:00:02] Tx#2 found AssertionFailure at de9
+[00:00:00:02] [*] Save bug seed id-00004-AF_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: burn(42966c68), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00005_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: burn(42966c68), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] Tx#2 found AssertionFailure at a89
+[00:00:00:02] [*] Save bug seed id-00005-AF_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: freezeAccount(e724529c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : bool
+                 00
+(    TX 2    ) Function: transferFrom(23b872dd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : address
+                 0000000000000000000000000000000000000000
+          Arg3 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00006_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: freezeAccount(e724529c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : bool
+                 00
+(    TX 2    ) Function: transferFrom(23b872dd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : address
+                 0000000000000000000000000000000000000000
+          Arg3 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00007_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: freezeAccount(e724529c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : bool
+                 00
+(    TX 2    ) Function: transfer(a9059cbb), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00008_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: freezeAccount(e724529c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : bool
+                 00
+(    TX 2    ) Function: frozenAccount(b414d4b6), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00009_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 9DFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+          Arg2 : string
+                 000000B9
+          Arg3 : uint8
+                 3D
+          Arg4 : string
+                 41424300
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 002300000000A800020000000000000000000000
+(    TX 2    ) Function: standard(5a3b7e42), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] Tx#3 found AssertionFailure at 177d
+[00:00:00:02] [*] Save bug seed id-00006-AF_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 8000000000000000000085000000000000000000000000000000000000000001
+          Arg2 : string
+                 41424100
+          Arg3 : uint8
+                 07
+          Arg4 : string
+                 00200200
+(    TX 1    ) Function: setPrices(05fefda7), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+(    TX 2    ) Function: name(06fdde03), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: sell(e4849b32), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000910000000000000000000000000200000000002200000C000000009C1000
+
+[00:00:00:02] [*] Save new seed id-00010_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 8000000000000000000085000000000000000000000000000000000000000001
+          Arg2 : string
+                 41424100
+          Arg3 : uint8
+                 07
+          Arg4 : string
+                 00200200
+(    TX 1    ) Function: setPrices(05fefda7), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+(    TX 2    ) Function: name(06fdde03), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: sell(e4849b32), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000910000000000000000000000000200000000002200000C000000009C1000
+
+[00:00:00:02] [*] Save new seed id-00011_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000006400000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 22
+          Arg4 : string
+                 00000000
+( => TX 1 <= ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000000000000400001C000000000000000000
+(    TX 2    ) Function: setPrices(05fefda7), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: totalSupply(18160ddd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: burn(42966c68), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000800000000000000000000000000000000000
+(    TX 5    ) Function: transferOwnership(f2fde38b), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 6B773032D99FB9AAD6FC263351C48BFA7F9301AF
+(    TX 6    ) Function: approveAndCall(cae9ca51), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 33B808A5AE24C410E8739B5CA2BAEF3931D3E09F
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg3 : bytes
+                 80
+                 00
+                 00
+                 00
+(    TX 7    ) Function: buyPrice(8620410b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] Tx#5 found AssertionFailure at 13e
+[00:00:00:02] [*] Save bug seed id-00007-AF_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 000000000000000000000000000000EE00000000000000000000000000000000
+          Arg2 : string
+                 1C0000E4
+          Arg3 : uint8
+                 E5
+          Arg4 : string
+                 00002001
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 226CC61B3EACE5CC2CC9D6CB8D61856670D50FAD
+(    TX 2    ) Function: transferOwnership(f2fde38b), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 3    ) Function: transferFrom(23b872dd), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0200000000000000000000000000000000000000
+          Arg2 : address
+                 0000000000000001000000000000000000000000
+          Arg3 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+(    TX 5    ) Function: fallback, From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 6 <= ) Function: freezeAccount(e724529c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : bool
+                 00
+(    TX 7    ) Function: approve(095ea7b3), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 33B808A5AE24C410E8739B5CA2D5EF3931D3E09F
+          Arg2 : uint256
+                 0000000000000000000000000000002000000000000000020000000000000000
+(    TX 8    ) Function: sell(e4849b32), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000FA0000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00012_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 000000000000000000000000000000EE00000000000000000000000000000000
+          Arg2 : string
+                 1C0000E4
+          Arg3 : uint8
+                 E5
+          Arg4 : string
+                 00002001
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 226CC61B3EACE5CC2CC9D6CB8D61856670D50FAD
+(    TX 2    ) Function: transferOwnership(f2fde38b), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 3    ) Function: transferFrom(23b872dd), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0200000000000000000000000000000000000000
+          Arg2 : address
+                 0000000000000001000000000000000000000000
+          Arg3 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+(    TX 5    ) Function: fallback, From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 6 <= ) Function: freezeAccount(e724529c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : bool
+                 00
+(    TX 7    ) Function: approve(095ea7b3), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 33B808A5AE24C410E8739B5CA2D5EF3931D3E09F
+          Arg2 : uint256
+                 0000000000000000000000000000002000000000000000020000000000000000
+(    TX 8    ) Function: sell(e4849b32), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000FA0000000000000000000000000000
+
+[00:00:00:02] Tx#3 found AssertionFailure at 11ea
+[00:00:00:02] [*] Save bug seed id-00008-AF_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000001000000000000000000400000000000000000000000000000000000
+          Arg2 : string
+                 00007480
+          Arg3 : uint8
+                 01
+          Arg4 : string
+                 01840000
+( => TX 1 <= ) Function: transferOwnership(f2fde38b), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 00000000000400000000DF000900000000000000
+(    TX 2    ) Function: freezeAccount(e724529c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : bool
+                 00
+(    TX 3    ) Function: buy(a6f2ae3a), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00013_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000001000000000000000000400000000000000000000000000000000000
+          Arg2 : string
+                 00007480
+          Arg3 : uint8
+                 01
+          Arg4 : string
+                 01840000
+( => TX 1 <= ) Function: transferOwnership(f2fde38b), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 00000000000400000000DF000900000000000000
+(    TX 2    ) Function: freezeAccount(e724529c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : bool
+                 00
+(    TX 3    ) Function: buy(a6f2ae3a), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00014_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000001E00000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 01
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: burn(42966c68), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000F60000000000000000000000
+(    TX 2    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 118A2C24808934116E6AB4C00FF48145D23B0901
+(    TX 3    ) Function: approve(095ea7b3), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00015_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: sellPrice(4b750334), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00016_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000480000000000000000000000000000000000
+          Arg2 : string
+                 41424300
+          Arg3 : uint8
+                 80
+          Arg4 : string
+                 41424300
+(    TX 1    ) Function: allowance(dd62ed3e), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 226CC41B3EAC93CC6CC9D6CB8D61856670D50FAD
+          Arg2 : address
+                 00000F0000000000000000000000000000000000
+( => TX 2 <= ) Function: setPrices(05fefda7), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000001000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000013000000000000
+(    TX 3    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00017_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 00000000000000000000000000000000000000000000000000EB110000000000
+          Arg2 : string
+                 00006F00
+          Arg3 : uint8
+                 4F
+          Arg4 : string
+                 00000100
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000100000000009000004000000000200000000
+( => TX 2 <= ) Function: fallback, From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: symbol(95d89b41), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] Tx#2 found AssertionFailure at ad4
+[00:00:00:02] [*] Save bug seed id-00009-AF_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 000000000000000000000000000000000000000000E700000000000000000000
+          Arg2 : string
+                 00800000
+          Arg3 : uint8
+                 1B
+          Arg4 : string
+                 00004000
+(    TX 1    ) Function: balanceOf(70a08231), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000000000000000000000FF00000000110000
+( => TX 2 <= ) Function: transferFrom(23b872dd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000000000000000000000800000FF00000000
+          Arg2 : address
+                 000000000000000000000000000000000000001E
+          Arg3 : uint256
+                 00000000000000000000000000000000EE000000000000000000410000000000
+(    TX 3    ) Function: transferFrom(23b872dd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : address
+                 0000000000000000000000F50000000000000000
+          Arg3 : uint256
+                 0000000000002100000000000000000000000000000000000000000000003F00
+(    TX 4    ) Function: totalSupply(18160ddd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: freezeAccount(e724529c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 003F000000000000000000000000000000000000
+          Arg2 : bool
+                 00
+(    TX 6    ) Function: transferOwnership(f2fde38b), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 7F800008000000000000003700DE000000000000
+
+[00:00:00:02] [*] Save new seed id-00018_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 000000000000000000000000000000000000000000E700000000000000000000
+          Arg2 : string
+                 00800000
+          Arg3 : uint8
+                 1B
+          Arg4 : string
+                 00004000
+(    TX 1    ) Function: balanceOf(70a08231), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000000000000000000000FF00000000110000
+( => TX 2 <= ) Function: transferFrom(23b872dd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000000000000000000000800000FF00000000
+          Arg2 : address
+                 000000000000000000000000000000000000001E
+          Arg3 : uint256
+                 00000000000000000000000000000000EE000000000000000000410000000000
+(    TX 3    ) Function: transferFrom(23b872dd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : address
+                 0000000000000000000000F50000000000000000
+          Arg3 : uint256
+                 0000000000002100000000000000000000000000000000000000000000003F00
+(    TX 4    ) Function: totalSupply(18160ddd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: freezeAccount(e724529c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 003F000000000000000000000000000000000000
+          Arg2 : bool
+                 00
+(    TX 6    ) Function: transferOwnership(f2fde38b), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 7F800008000000000000003700DE000000000000
+
+[00:00:00:02] [*] Save new seed id-00019_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 41424300
+          Arg3 : uint8
+                 E7
+          Arg4 : string
+                 00802000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: decimals(313ce567), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 3 <= ) Function: balanceOf(70a08231), From: NormalUser1, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+(    TX 4    ) Function: totalSupply(18160ddd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00020_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 7FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 31
+          Arg4 : string
+                 4142C300
+(    TX 1    ) Function: buy(a6f2ae3a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 00000000FF000000000000000000410000000000000084000081000000000000
+(    TX 2    ) Function: approve(095ea7b3), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000B30000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000004000000000
+(    TX 3    ) Function: balanceOf(70a08231), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+( => TX 4 <= ) Function: frozenAccount(b414d4b6), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 5    ) Function: mintToken(79c65068), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000B00000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: allowance(dd62ed3e), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : address
+                 0000000000000000000000000000000040000000
+
+[00:00:00:03] Tx#4 found AssertionFailure at 1385
+[00:00:00:03] Tx#5 found AssertionFailure at 1858
+[00:00:00:03] [*] Save bug seed id-00010-AF_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000400000000000
+          Arg2 : string
+                 40DD97FA
+          Arg3 : uint8
+                 F5
+          Arg4 : string
+                 483F6300
+(    TX 1    ) Function: fallback, From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: transferOwnership(f2fde38b), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0800000000000000000000000000000000CB0000
+(    TX 3    ) Function: allowance(dd62ed3e), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : address
+                 0000000000000000000000000000000000000000
+( => TX 4 <= ) Function: transfer(a9059cbb), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000007F00000000000000000000000000
+          Arg2 : uint256
+                 800000000000003F000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: sell(e4849b32), From: NormalUser1, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: mintToken(79c65068), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00021_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000400000000000
+          Arg2 : string
+                 40DD97FA
+          Arg3 : uint8
+                 F5
+          Arg4 : string
+                 483F6300
+(    TX 1    ) Function: fallback, From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: transferOwnership(f2fde38b), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0800000000000000000000000000000000CB0000
+(    TX 3    ) Function: allowance(dd62ed3e), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : address
+                 0000000000000000000000000000000000000000
+( => TX 4 <= ) Function: transfer(a9059cbb), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000007F00000000000000000000000000
+          Arg2 : uint256
+                 800000000000003F000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: sell(e4849b32), From: NormalUser1, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: mintToken(79c65068), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:05] Tx#4 found IntegerBug at 1053
+[00:00:00:05] Tx#4 found IntegerBugSFuzz at 1053
+[00:00:00:05] Tx#4 found IntegerBugMythril at 1053
+[00:00:00:05] Tx#4 found IntegerBugManticore at 1053
+[00:00:00:05] [*] Save bug seed id-00011-IB-IB_mant-IB_myth-IB_sfuzz_00005: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 8000000000000000000000000000000000000000000000000000000000000001
+          Arg2 : string
+                 00E8E10C
+          Arg3 : uint8
+                 10
+          Arg4 : string
+                 003F0000
+(    TX 1    ) Function: approveAndCall(cae9ca51), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 00000000000000000000000000E5000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000005900000000000000000000
+          Arg3 : bytes
+                 00
+                 00
+                 41
+                 07
+( => TX 2 <= ) Function: buy(a6f2ae3a), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 4000000000001000000035000000000000000000000000000000000000000001
+(    TX 3    ) Function: sellPrice(4b750334), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: mintToken(79c65068), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+
+[00:00:00:06] Tx#1 found AssertionFailure at e34
+[00:00:00:06] [*] Save bug seed id-00012-AF_00006: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 E2000000
+          Arg3 : uint8
+                 7F
+          Arg4 : string
+                 33000000
+(    TX 1    ) Function: burn(42966c68), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000003F000000000000000000000000000000000000F3
+(    TX 2    ) Function: name(06fdde03), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: owner(8da5cb5b), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: symbol(95d89b41), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 5 <= ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000082000
+(    TX 6    ) Function: transferFrom(23b872dd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : address
+                 0000000000000000000000000000000000000000
+          Arg3 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:06] [*] Save new seed id-00022_00006: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 E2000000
+          Arg3 : uint8
+                 7F
+          Arg4 : string
+                 33000000
+(    TX 1    ) Function: burn(42966c68), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000003F000000000000000000000000000000000000F3
+(    TX 2    ) Function: name(06fdde03), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: owner(8da5cb5b), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: symbol(95d89b41), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 5 <= ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000082000
+(    TX 6    ) Function: transferFrom(23b872dd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : address
+                 0000000000000000000000000000000000000000
+          Arg3 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:16] [*] Save new seed id-00023_00016: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 003F0000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+( => TX 1 <= ) Function: setPrices(05fefda7), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000008000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000004000000000000000
+(    TX 2    ) Function: balanceOf(70a08231), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000070000000000000000000000001C00
+(    TX 3    ) Function: buy(a6f2ae3a), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:16] Tx#3 found AssertionFailure at 1238
+[00:00:00:16] [*] Save bug seed id-00013-AF_00016: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 000000000000000000000000000000F200000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: owner(8da5cb5b), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: setPrices(05fefda7), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000080000
+(    TX 3    ) Function: buy(a6f2ae3a), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000003F00000000
+
+[00:00:00:16] [*] Save new seed id-00024_00016: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 000000000000000000000000000000F200000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: owner(8da5cb5b), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: setPrices(05fefda7), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000080000
+(    TX 3    ) Function: buy(a6f2ae3a), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000003F00000000
+
+[00:00:00:17] Tx#1 found ReentrancyMythril at 16e7
+[00:00:00:17] [*] Save bug seed id-00014-RE_myth_00017: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 000000C300000000000000000000000000007F00000000000000000000000000
+          Arg2 : string
+                 41425700
+          Arg3 : uint8
+                 10
+          Arg4 : string
+                 4142B300
+(    TX 1    ) Function: approveAndCall(cae9ca51), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 118A2C24808934116E6AB4C00FF48145D23B09E1
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg3 : bytes
+                 00
+                 9D
+                 00
+                 00
+(    TX 2    ) Function: buyPrice(8620410b), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: balanceOf(70a08231), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBE056B7C654A50E8201B619D4F624FDDA
+(    TX 4    ) Function: transferFrom(23b872dd), From: NormalUser1, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 118A2C24808934116E6AB4C00FF48145D23B09E1
+          Arg2 : address
+                 0700000000000000000000000000000000000000
+          Arg3 : uint256
+                 006500003F00DF0000000000000000000020000000000000E500000000000000
+(    TX 5    ) Function: burn(42966c68), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 3FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF41FFFFFFFFFFFFFFFFFFFFFFFF
+
+[00:00:00:17] [*] Save new seed id-00025_00017: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 000000C300000000000000000000000000007F00000000000000000000000000
+          Arg2 : string
+                 41425700
+          Arg3 : uint8
+                 10
+          Arg4 : string
+                 4142B300
+(    TX 1    ) Function: approveAndCall(cae9ca51), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 118A2C24808934116E6AB4C00FF48145D23B09E1
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg3 : bytes
+                 00
+                 9D
+                 00
+                 00
+(    TX 2    ) Function: buyPrice(8620410b), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: balanceOf(70a08231), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBE056B7C654A50E8201B619D4F624FDDA
+(    TX 4    ) Function: transferFrom(23b872dd), From: NormalUser1, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 118A2C24808934116E6AB4C00FF48145D23B09E1
+          Arg2 : address
+                 0700000000000000000000000000000000000000
+          Arg3 : uint256
+                 006500003F00DF0000000000000000000020000000000000E500000000000000
+(    TX 5    ) Function: burn(42966c68), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 3FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF41FFFFFFFFFFFFFFFFFFFFFFFF
+
+[00:00:00:18] [*] Save new seed id-00026_00018: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 00000000000000000000000000F9000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 11
+          Arg4 : string
+                 0000002D
+(    TX 1    ) Function: mintToken(79c65068), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000FF00000000000000000000000300000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: allowance(dd62ed3e), From: NormalUser1, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : address
+                 0010000000000000000000000000000002000000
+(    TX 3    ) Function: frozenAccount(b414d4b6), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0008FF0000000000020000000000000000000000
+( => TX 4 <= ) Function: approveAndCall(cae9ca51), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 6B773032D99FB9AAD6FC267651C446FA7F9301AF
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg3 : bytes
+                 00
+                 00
+                 00
+                 00
+(    TX 5    ) Function: transferFrom(23b872dd), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : address
+                 0000010000000000000000000000000000000000
+          Arg3 : uint256
+                 8000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:18] Tx#1 found ReentrancyManticore at a21
+[00:00:00:18] [*] Save bug seed id-00015-RE_mant_00018: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000FF0000000000A50000000000000000
+          Arg2 : string
+                 94424323
+          Arg3 : uint8
+                 B6
+          Arg4 : string
+                 0100007F
+(    TX 1    ) Function: approveAndCall(cae9ca51), From: NormalUser2, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 226CC61B3EAC93CC2CC9D6CB8D61856670D50FAD
+          Arg2 : uint256
+                 8000000000000000000000000000000000000000000000000000000000000000
+          Arg3 : bytes
+                 00
+                 00
+                 00
+                 00
+
+[00:00:00:18] Tx#3 found AssertionFailure at be8
+[00:00:00:18] [*] Save bug seed id-00016-AF_00018: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 00000000000000FF000000000000000000400000000000000000000080000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 83
+          Arg4 : string
+                 00008440
+(    TX 1    ) Function: approve(095ea7b3), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA0B5B7C674A50E8201B619D4F624FDDA
+          Arg2 : uint256
+                 0000000000000000000000001E00200000000000000000000000000000000000
+(    TX 2    ) Function: fallback, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 3 <= ) Function: transferFrom(23b872dd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+          Arg2 : address
+                 004100030000000000E000000000000000000000
+          Arg3 : uint256
+                 0000000000000000000000000000000081007F00000000000000000000000000
+
+[00:00:00:18] [*] Save new seed id-00027_00018: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 00000000000000FF000000000000000000400000000000000000000080000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 83
+          Arg4 : string
+                 00008440
+(    TX 1    ) Function: approve(095ea7b3), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA0B5B7C674A50E8201B619D4F624FDDA
+          Arg2 : uint256
+                 0000000000000000000000001E00200000000000000000000000000000000000
+(    TX 2    ) Function: fallback, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 3 <= ) Function: transferFrom(23b872dd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+          Arg2 : address
+                 004100030000000000E000000000000000000000
+          Arg3 : uint256
+                 0000000000000000000000000000000081007F00000000000000000000000000
+
+[00:00:00:28] Tx#3 found IntegerBug at 1043
+[00:00:00:28] Tx#3 found IntegerBugSFuzz at 1043
+[00:00:00:28] Tx#3 found IntegerBugMythril at 1043
+[00:00:00:28] Tx#3 found IntegerBugManticore at 1043
+[00:00:00:28] [*] Save bug seed id-00017-IB-IB_mant-IB_myth-IB_sfuzz_00028: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 FFFFEFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+          Arg2 : string
+                 41000000
+          Arg3 : uint8
+                 01
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: buy(a6f2ae3a), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF2F8EFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+(    TX 2    ) Function: transfer(a9059cbb), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 226CC61B3EAC93CC2CC9D64B8D61856670D50FAD
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: mintToken(79c65068), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+          Arg2 : uint256
+                 00FF000000000000000000000000000000000000000000000000000400000000
+(    TX 4    ) Function: freezeAccount(e724529c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : bool
+                 00
+(    TX 5    ) Function: sell(e4849b32), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 000000000001000000001B00000000000000000000B500000000000000004101
+(    TX 6    ) Function: owner(8da5cb5b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 7 <= ) Function: transferFrom(23b872dd), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24402EDBA056B7C654A50E8201B619D40124FDDA
+          Arg2 : address
+                 226C811B3EAC93CC2CC9D6CB8D61856670D50FAD
+          Arg3 : uint256
+                 0000000000000000000000000000000000000000000000000000000000040000
+
+[00:00:00:50] Tx#6 found AssertionFailure at 1467
+[00:00:00:50] [*] Save bug seed id-00018-AF_00050: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 00000000000000001A0000000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 FF
+          Arg4 : string
+                 0000FE00
+(    TX 1    ) Function: standard(5a3b7e42), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: totalSupply(18160ddd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: transferOwnership(f2fde38b), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 006F0000001A00000000000000000000D0000000
+(    TX 4    ) Function: freezeAccount(e724529c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 33B808A5AE24C410E8739B5CA2D5EF3931D3E09F
+          Arg2 : bool
+                 00
+( => TX 5 <= ) Function: transfer(a9059cbb), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000000000E300000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: transfer(a9059cbb), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 7    ) Function: transfer(a9059cbb), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 7FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF14FFFFFFFF
+(    TX 8    ) Function: name(06fdde03), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 9    ) Function: fallback, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 10    ) Function: transferFrom(23b872dd), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000006
+          Arg2 : address
+                 0000000000000000000000000000008000000000
+          Arg3 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:50] [*] Save new seed id-00028_00050: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 00000000000000001A0000000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 FF
+          Arg4 : string
+                 0000FE00
+(    TX 1    ) Function: standard(5a3b7e42), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: totalSupply(18160ddd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: transferOwnership(f2fde38b), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 006F0000001A00000000000000000000D0000000
+(    TX 4    ) Function: freezeAccount(e724529c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 33B808A5AE24C410E8739B5CA2D5EF3931D3E09F
+          Arg2 : bool
+                 00
+( => TX 5 <= ) Function: transfer(a9059cbb), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000000000E300000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: transfer(a9059cbb), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 7    ) Function: transfer(a9059cbb), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 7FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF14FFFFFFFF
+(    TX 8    ) Function: name(06fdde03), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 9    ) Function: fallback, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 10    ) Function: transferFrom(23b872dd), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000006
+          Arg2 : address
+                 0000000000000000000000000000008000000000
+          Arg3 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:01:01] Tx#2 found AssertionFailure at 1411
+[00:00:01:01] Tx#2 found IntegerBugSFuzz at 1408
+[00:00:01:01] Tx#2 found IntegerBugMythril at 1408
+[00:00:01:01] [*] Save bug seed id-00019-AF-IB_myth-IB_sfuzz_00061: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+          Arg2 : string
+                 00001700
+          Arg3 : uint8
+                 7F
+          Arg4 : string
+                 00009C00
+(    TX 1    ) Function: transferFrom(23b872dd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000080000000000080000000000000
+          Arg2 : address
+                 0000000000000000000000000000000000000000
+          Arg3 : uint256
+                 0000000081000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: transfer(a9059cbb), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+          Arg2 : uint256
+                 0000000000000000000000000000000000000005000000000000000000000000
+(    TX 3    ) Function: transfer(a9059cbb), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+          Arg2 : uint256
+                 0000000000000000000000000008000000000000000000000000000000000000
+(    TX 4    ) Function: allowance(dd62ed3e), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : address
+                 0000000000000000000000000000000000000000
+(    TX 5    ) Function: standard(5a3b7e42), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: freezeAccount(e724529c), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : bool
+                 3F
+
+[00:00:01:01] [*] Save new seed id-00029_00061: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+          Arg2 : string
+                 00001700
+          Arg3 : uint8
+                 7F
+          Arg4 : string
+                 00009C00
+(    TX 1    ) Function: transferFrom(23b872dd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000080000000000080000000000000
+          Arg2 : address
+                 0000000000000000000000000000000000000000
+          Arg3 : uint256
+                 0000000081000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: transfer(a9059cbb), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+          Arg2 : uint256
+                 0000000000000000000000000000000000000005000000000000000000000000
+(    TX 3    ) Function: transfer(a9059cbb), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+          Arg2 : uint256
+                 0000000000000000000000000008000000000000000000000000000000000000
+(    TX 4    ) Function: allowance(dd62ed3e), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : address
+                 0000000000000000000000000000000000000000
+(    TX 5    ) Function: standard(5a3b7e42), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: freezeAccount(e724529c), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : bool
+                 3F
+
+[00:00:01:05] Tx#3 found IntegerBug at e8b
+[00:00:01:05] Tx#3 found IntegerBugSFuzz at e8b
+[00:00:01:05] Tx#3 found IntegerBugMythril at e8b
+[00:00:01:05] Tx#3 found IntegerBugManticore at e8b
+[00:00:01:05] [*] Save bug seed id-00020-IB-IB_mant-IB_myth-IB_sfuzz_00065: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 41424300
+(    TX 1    ) Function: mintToken(79c65068), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 00000000003F0000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: standard(5a3b7e42), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: burn(42966c68), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 2300000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: sellPrice(4b750334), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:01:16] Tx#6 found IntegerBug at 1837
+[00:00:01:16] Tx#6 found IntegerBugMythril at 1837
+[00:00:01:16] [*] Save bug seed id-00021-IB-IB_myth_00076: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 8000000000000000000000000000000000000000000000000000000000000001
+          Arg2 : string
+                 9B424300
+          Arg3 : uint8
+                 80
+          Arg4 : string
+                 41424300
+(    TX 1    ) Function: transfer(a9059cbb), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 00000084000000000000000000000000000000E7
+          Arg2 : uint256
+                 0000800000000000000001000000000000000000000000000000340000000000
+(    TX 2    ) Function: approveAndCall(cae9ca51), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg3 : bytes
+                 00
+                 00
+                 00
+                 00
+(    TX 3    ) Function: transfer(a9059cbb), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000F000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: setPrices(05fefda7), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 8000000000000000000000000000000000000000910000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000001000000000000000000000000000000000000
+(    TX 5    ) Function: sell(e4849b32), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 040000000000000000F70000000000000000000000220000000000ED00000000
+(    TX 6    ) Function: sell(e4849b32), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000008100000100000000004100000000000000000000000000
+(    TX 7    ) Function: mintToken(79c65068), From: NormalUser1, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 00000000000002007F00CB1000000000000000FD
+          Arg2 : uint256
+                 0000000000C80000000000000000000000000000000000000000000000000000
+
+[00:00:10:20] Tx#7 found AssertionFailure at b60
+[00:00:10:20] Tx#7 found IntegerBugSFuzz at b57
+[00:00:10:20] Tx#7 found IntegerBugMythril at b57
+[00:00:10:20] [*] Save bug seed id-00022-AF-IB_myth-IB_sfuzz_00620: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: approve(095ea7b3), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000400000000000000000000000000000
+          Arg2 : uint256
+                 3FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+(    TX 2    ) Function: sell(e4849b32), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: burn(42966c68), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000064000000000000000000000000
+(    TX 4    ) Function: mintToken(79c65068), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+(    TX 5    ) Function: buy(a6f2ae3a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: mintToken(79c65068), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 226CC61B3EAC93CC2CC9D6CB8D61856670D50FAD
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 7    ) Function: transferFrom(23b872dd), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : address
+                 0000000000000000000000000000000000000000
+          Arg3 : uint256
+                 000000000000000000000000000000000000FF00000000000000000000000001
+( => TX 8 <= ) Function: buy(a6f2ae3a), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0001010000000000000000000000000000000000000000000000000000000000
+
+[00:00:10:20] [*] Save new seed id-00030_00620: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : string
+                 00000000
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 00000000
+(    TX 1    ) Function: approve(095ea7b3), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000400000000000000000000000000000
+          Arg2 : uint256
+                 3FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+(    TX 2    ) Function: sell(e4849b32), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: burn(42966c68), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000064000000000000000000000000
+(    TX 4    ) Function: mintToken(79c65068), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+(    TX 5    ) Function: buy(a6f2ae3a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: mintToken(79c65068), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 226CC61B3EAC93CC2CC9D6CB8D61856670D50FAD
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 7    ) Function: transferFrom(23b872dd), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : address
+                 0000000000000000000000000000000000000000
+          Arg3 : uint256
+                 000000000000000000000000000000000000FF00000000000000000000000001
+( => TX 8 <= ) Function: buy(a6f2ae3a), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0001010000000000000000000000000000000000000000000000000000000000
+
+[00:00:18:38] Tx#8 found IntegerBug at 17c4
+[00:00:18:38] Tx#8 found IntegerBugSFuzz at 17c4
+[00:00:18:38] Tx#8 found IntegerBugMythril at 17c4
+[00:00:18:38] Tx#8 found IntegerBugManticore at 17c4
+[00:00:18:38] [*] Save bug seed id-00023-IB-IB_mant-IB_myth-IB_sfuzz_01118: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 7FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+          Arg2 : string
+                 83680080
+          Arg3 : uint8
+                 00
+          Arg4 : string
+                 41424300
+(    TX 1    ) Function: mintToken(79c65068), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 6B773032D99FB9AAD6FC267651C446FA7F9301AF
+          Arg2 : uint256
+                 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+(    TX 2    ) Function: mintToken(79c65068), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: transfer(a9059cbb), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000000000000000000000EA00000000EC0000
+          Arg2 : uint256
+                 4000000000000000000004000000000000000000000000000000000000000001
+(    TX 4    ) Function: burn(42966c68), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000E30000000000000000
+(    TX 5    ) Function: sellPrice(4b750334), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: approve(095ea7b3), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 7    ) Function: transfer(a9059cbb), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 00000B00000000000000000000000000000E0010
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 8    ) Function: sell(e4849b32), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000008000000000000000001800000000000000000000000000000000
+(    TX 9    ) Function: burn(42966c68), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000008000000000000000000052000000C8000000000F000000000000000000
+(    TX 10    ) Function: approve(095ea7b3), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 33B808A5AE24C498E8739B5CA2D5EF3931D3E09F
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 11    ) Function: sell(e4849b32), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 00000000000000000000000000000000000027E9000000000000000000000000
+
+Fuzzing timeout expired.
+[00:01:00:00] ===== Statistics =====
+[00:01:00:00] Total Executions: 992518
+[00:01:00:00] Deployment failures: 3240
+[00:01:00:00] Test Cases: 31
+[00:01:00:00] Covered Edges: 194
+[00:01:00:00] Covered Instructions: 3372
+[00:01:00:00] Covered Def-Use Chains: 808
+[00:01:00:00] Found Bugs:
+[00:01:00:00]   Assertion Failure: 18
+[00:01:00:00]   Arbitrary Write: 0
+[00:01:00:00]   Block state Dependency: 0
+[00:01:00:00]   Control Hijack: 0
+[00:01:00:00]   Ether Leak: 0
+[00:01:00:00]   Integer Bug: 5
+[00:01:00:00]   Mishandled Exception: 0
+[00:01:00:00]   Multiple Send: 0
+[00:01:00:00]   Reentrancy: 0
+[00:01:00:00]   Suicidal Contract: 0
+[00:01:00:00]   Transaction Origin Use: 0
+[00:01:00:00]   Freezing Ether: 0
+[00:01:00:00]   Requirement Violation: 0
+[00:01:00:00] Done, clean up and exit...

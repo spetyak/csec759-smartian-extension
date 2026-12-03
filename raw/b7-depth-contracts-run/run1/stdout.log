@@ -1,0 +1,102 @@
+[*] Executing command 'nproc'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name BatchRefundEscrow smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name GuildTreasuryGame smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B7/sol/BatchRefundEscrow.sol /home/test/benchmarks/B7/bin/BatchRefundEscrow.bin /home/test/benchmarks/B7/abi/BatchRefundEscrow.abi BatchRefundEscrow ''' in container BatchRefundEscrow
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B7/sol/GuildTreasuryGame.sol /home/test/benchmarks/B7/bin/GuildTreasuryGame.bin /home/test/benchmarks/B7/abi/GuildTreasuryGame.abi GuildTreasuryGame ''' in container GuildTreasuryGame
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B7/bin/BatchRefundEscrow.bin /home/test/benchmarks/B7/abi/BatchRefundEscrow.abi BatchRefundEscrow 1' in container BatchRefundEscrow
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B7/bin/GuildTreasuryGame.bin /home/test/benchmarks/B7/abi/GuildTreasuryGame.abi GuildTreasuryGame 1' in container GuildTreasuryGame
+[*] Executing command 'docker cp BatchRefundEscrow:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B7-smartian-1/BatchRefundEscrow'
+[*] Executing command 'docker cp GuildTreasuryGame:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B7-smartian-1/GuildTreasuryGame'
+[*] Executing command 'docker kill BatchRefundEscrow'
+[*] Executing command 'docker kill GuildTreasuryGame'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name LoyaltyPointsLedger smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name StakingRewardPool smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B7/sol/LoyaltyPointsLedger.sol /home/test/benchmarks/B7/bin/LoyaltyPointsLedger.bin /home/test/benchmarks/B7/abi/LoyaltyPointsLedger.abi LoyaltyPointsLedger ''' in container LoyaltyPointsLedger
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B7/sol/StakingRewardPool.sol /home/test/benchmarks/B7/bin/StakingRewardPool.bin /home/test/benchmarks/B7/abi/StakingRewardPool.abi StakingRewardPool ''' in container StakingRewardPool
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B7/bin/LoyaltyPointsLedger.bin /home/test/benchmarks/B7/abi/LoyaltyPointsLedger.abi LoyaltyPointsLedger 1' in container LoyaltyPointsLedger
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B7/bin/StakingRewardPool.bin /home/test/benchmarks/B7/abi/StakingRewardPool.abi StakingRewardPool 1' in container StakingRewardPool
+[*] Executing command 'docker cp LoyaltyPointsLedger:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B7-smartian-1/LoyaltyPointsLedger'
+[*] Executing command 'docker cp StakingRewardPool:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B7-smartian-1/StakingRewardPool'
+[*] Executing command 'docker kill LoyaltyPointsLedger'
+[*] Executing command 'docker kill StakingRewardPool'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name TreasuryAirdrop smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name BitcoinRed smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B7/sol/TreasuryAirdrop.sol /home/test/benchmarks/B7/bin/TreasuryAirdrop.bin /home/test/benchmarks/B7/abi/TreasuryAirdrop.abi TreasuryAirdrop ''' in container TreasuryAirdrop
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B7/sol/BitcoinRed.sol /home/test/benchmarks/B7/bin/BitcoinRed.bin /home/test/benchmarks/B7/abi/BitcoinRed.abi BitcoinRed ''' in container BitcoinRed
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B7/bin/TreasuryAirdrop.bin /home/test/benchmarks/B7/abi/TreasuryAirdrop.abi TreasuryAirdrop 1' in container TreasuryAirdrop
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B7/bin/BitcoinRed.bin /home/test/benchmarks/B7/abi/BitcoinRed.abi BitcoinRed 1' in container BitcoinRed
+[*] Executing command 'docker cp TreasuryAirdrop:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B7-smartian-1/TreasuryAirdrop'
+[*] Executing command 'docker cp BitcoinRed:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B7-smartian-1/BitcoinRed'
+[*] Executing command 'docker kill TreasuryAirdrop'
+[*] Executing command 'docker kill BitcoinRed'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name LiquidityMiningPool smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name PayrollDisbursement smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B7/sol/LiquidityMiningPool.sol /home/test/benchmarks/B7/bin/LiquidityMiningPool.bin /home/test/benchmarks/B7/abi/LiquidityMiningPool.abi LiquidityMiningPool ''' in container LiquidityMiningPool
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B7/sol/PayrollDisbursement.sol /home/test/benchmarks/B7/bin/PayrollDisbursement.bin /home/test/benchmarks/B7/abi/PayrollDisbursement.abi PayrollDisbursement ''' in container PayrollDisbursement
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B7/bin/LiquidityMiningPool.bin /home/test/benchmarks/B7/abi/LiquidityMiningPool.abi LiquidityMiningPool 1' in container LiquidityMiningPool
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B7/bin/PayrollDisbursement.bin /home/test/benchmarks/B7/abi/PayrollDisbursement.abi PayrollDisbursement 1' in container PayrollDisbursement
+[*] Executing command 'docker cp LiquidityMiningPool:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B7-smartian-1/LiquidityMiningPool'
+[*] Executing command 'docker cp PayrollDisbursement:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B7-smartian-1/PayrollDisbursement'
+[*] Executing command 'docker kill LiquidityMiningPool'
+[*] Executing command 'docker kill PayrollDisbursement'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name SubscriptionBilling smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name VestingReleaseSchedule smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B7/sol/SubscriptionBilling.sol /home/test/benchmarks/B7/bin/SubscriptionBilling.bin /home/test/benchmarks/B7/abi/SubscriptionBilling.abi SubscriptionBilling ''' in container SubscriptionBilling
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B7/sol/VestingReleaseSchedule.sol /home/test/benchmarks/B7/bin/VestingReleaseSchedule.bin /home/test/benchmarks/B7/abi/VestingReleaseSchedule.abi VestingReleaseSchedule ''' in container VestingReleaseSchedule
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B7/bin/SubscriptionBilling.bin /home/test/benchmarks/B7/abi/SubscriptionBilling.abi SubscriptionBilling 1' in container SubscriptionBilling
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B7/bin/VestingReleaseSchedule.bin /home/test/benchmarks/B7/abi/VestingReleaseSchedule.abi VestingReleaseSchedule 1' in container VestingReleaseSchedule
+[*] Executing command 'docker cp SubscriptionBilling:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B7-smartian-1/SubscriptionBilling'
+[*] Executing command 'docker cp VestingReleaseSchedule:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B7-smartian-1/VestingReleaseSchedule'
+[*] Executing command 'docker kill SubscriptionBilling'
+[*] Executing command 'docker kill VestingReleaseSchedule'
+[*] Executing command 'nproc'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name BatchRefundEscrow smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name GuildTreasuryGame smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B7/sol/BatchRefundEscrow.sol /home/test/benchmarks/B7/bin/BatchRefundEscrow.bin /home/test/benchmarks/B7/abi/BatchRefundEscrow.abi BatchRefundEscrow '--useextendedfuzzing'' in container BatchRefundEscrow
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B7/sol/GuildTreasuryGame.sol /home/test/benchmarks/B7/bin/GuildTreasuryGame.bin /home/test/benchmarks/B7/abi/GuildTreasuryGame.abi GuildTreasuryGame '--useextendedfuzzing'' in container GuildTreasuryGame
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B7/bin/BatchRefundEscrow.bin /home/test/benchmarks/B7/abi/BatchRefundEscrow.abi BatchRefundEscrow 1' in container BatchRefundEscrow
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B7/bin/GuildTreasuryGame.bin /home/test/benchmarks/B7/abi/GuildTreasuryGame.abi GuildTreasuryGame 1' in container GuildTreasuryGame
+[*] Executing command 'docker cp BatchRefundEscrow:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B7-smartian-1/BatchRefundEscrow'
+[*] Executing command 'docker cp GuildTreasuryGame:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B7-smartian-1/GuildTreasuryGame'
+[*] Executing command 'docker kill BatchRefundEscrow'
+[*] Executing command 'docker kill GuildTreasuryGame'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name LoyaltyPointsLedger smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name StakingRewardPool smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B7/sol/LoyaltyPointsLedger.sol /home/test/benchmarks/B7/bin/LoyaltyPointsLedger.bin /home/test/benchmarks/B7/abi/LoyaltyPointsLedger.abi LoyaltyPointsLedger '--useextendedfuzzing'' in container LoyaltyPointsLedger
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B7/sol/StakingRewardPool.sol /home/test/benchmarks/B7/bin/StakingRewardPool.bin /home/test/benchmarks/B7/abi/StakingRewardPool.abi StakingRewardPool '--useextendedfuzzing'' in container StakingRewardPool
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B7/bin/LoyaltyPointsLedger.bin /home/test/benchmarks/B7/abi/LoyaltyPointsLedger.abi LoyaltyPointsLedger 1' in container LoyaltyPointsLedger
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B7/bin/StakingRewardPool.bin /home/test/benchmarks/B7/abi/StakingRewardPool.abi StakingRewardPool 1' in container StakingRewardPool
+[*] Executing command 'docker cp LoyaltyPointsLedger:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B7-smartian-1/LoyaltyPointsLedger'
+[*] Executing command 'docker cp StakingRewardPool:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B7-smartian-1/StakingRewardPool'
+[*] Executing command 'docker kill LoyaltyPointsLedger'
+[*] Executing command 'docker kill StakingRewardPool'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name TreasuryAirdrop smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name BitcoinRed smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B7/sol/TreasuryAirdrop.sol /home/test/benchmarks/B7/bin/TreasuryAirdrop.bin /home/test/benchmarks/B7/abi/TreasuryAirdrop.abi TreasuryAirdrop '--useextendedfuzzing'' in container TreasuryAirdrop
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B7/sol/BitcoinRed.sol /home/test/benchmarks/B7/bin/BitcoinRed.bin /home/test/benchmarks/B7/abi/BitcoinRed.abi BitcoinRed '--useextendedfuzzing'' in container BitcoinRed
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B7/bin/TreasuryAirdrop.bin /home/test/benchmarks/B7/abi/TreasuryAirdrop.abi TreasuryAirdrop 1' in container TreasuryAirdrop
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B7/bin/BitcoinRed.bin /home/test/benchmarks/B7/abi/BitcoinRed.abi BitcoinRed 1' in container BitcoinRed
+[*] Executing command 'docker cp TreasuryAirdrop:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B7-smartian-1/TreasuryAirdrop'
+[*] Executing command 'docker cp BitcoinRed:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B7-smartian-1/BitcoinRed'
+[*] Executing command 'docker kill TreasuryAirdrop'
+[*] Executing command 'docker kill BitcoinRed'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name LiquidityMiningPool smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name PayrollDisbursement smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B7/sol/LiquidityMiningPool.sol /home/test/benchmarks/B7/bin/LiquidityMiningPool.bin /home/test/benchmarks/B7/abi/LiquidityMiningPool.abi LiquidityMiningPool '--useextendedfuzzing'' in container LiquidityMiningPool
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B7/sol/PayrollDisbursement.sol /home/test/benchmarks/B7/bin/PayrollDisbursement.bin /home/test/benchmarks/B7/abi/PayrollDisbursement.abi PayrollDisbursement '--useextendedfuzzing'' in container PayrollDisbursement
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B7/bin/LiquidityMiningPool.bin /home/test/benchmarks/B7/abi/LiquidityMiningPool.abi LiquidityMiningPool 1' in container LiquidityMiningPool
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B7/bin/PayrollDisbursement.bin /home/test/benchmarks/B7/abi/PayrollDisbursement.abi PayrollDisbursement 1' in container PayrollDisbursement
+[*] Executing command 'docker cp LiquidityMiningPool:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B7-smartian-1/LiquidityMiningPool'
+[*] Executing command 'docker cp PayrollDisbursement:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B7-smartian-1/PayrollDisbursement'
+[*] Executing command 'docker kill LiquidityMiningPool'
+[*] Executing command 'docker kill PayrollDisbursement'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name SubscriptionBilling smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name VestingReleaseSchedule smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B7/sol/SubscriptionBilling.sol /home/test/benchmarks/B7/bin/SubscriptionBilling.bin /home/test/benchmarks/B7/abi/SubscriptionBilling.abi SubscriptionBilling '--useextendedfuzzing'' in container SubscriptionBilling
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B7/sol/VestingReleaseSchedule.sol /home/test/benchmarks/B7/bin/VestingReleaseSchedule.bin /home/test/benchmarks/B7/abi/VestingReleaseSchedule.abi VestingReleaseSchedule '--useextendedfuzzing'' in container VestingReleaseSchedule
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B7/bin/SubscriptionBilling.bin /home/test/benchmarks/B7/abi/SubscriptionBilling.abi SubscriptionBilling 1' in container SubscriptionBilling
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B7/bin/VestingReleaseSchedule.bin /home/test/benchmarks/B7/abi/VestingReleaseSchedule.abi VestingReleaseSchedule 1' in container VestingReleaseSchedule
+[*] Executing command 'docker cp SubscriptionBilling:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B7-smartian-1/SubscriptionBilling'
+[*] Executing command 'docker cp VestingReleaseSchedule:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B7-smartian-1/VestingReleaseSchedule'
+[*] Executing command 'docker kill SubscriptionBilling'
+[*] Executing command 'docker kill VestingReleaseSchedule'

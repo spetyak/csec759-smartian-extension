@@ -1,0 +1,1243 @@
+[00:00:00:00] Fuzz target : /home/test/benchmarks/B7/bin/StakingRewardPool.bin
+[00:00:00:00] Fuzzing starts at 09:16:00
+[00:00:00:00] Time limit : 3600 s
+[*] EVM Code Copy Analysis started.
+[*] EVM Trampoline Analysis started.
+[*] All done in 0.556779 sec.
+[DEBUG] Analyzing constructor @ 0
+Found sload(<0x0, { }, { }>) @ 0x1c
+Found sstore(<0x0, { }, { }>, <T, { }, { CALLER, var_0 }>) @ 0x51
+Found sstore(<0x1, { }, { }>, <0x34F086F3B33B68400000, { }, { }>) @ 0x62
+Found sload(<T, { Sha(*, 0x0A) }, { }>) @ 0xd0
+Found sload(<0x6, { }, { }>) @ 0x154
+Found sstore(<T, { Sha(*, 0x7) }, { }>, <T, { }, { var_6 }>) @ 0x198
+Found sload(<0x6, { }, { }>) @ 0x1dc
+Found sstore(<0x6, { }, { }>, <T, { }, { var_6 }>) @ 0x1e0
+Found sload(<T, { Sha(0x6) }, { var_6 }>) @ 0x212
+Found sstore(<T, { Sha(0x6) }, { var_6 }>, <T, { }, { CALLER, arr_6 }>) @ 0x247
+Found sstore(<T, { Sha(0x6) + 0x1 }, { var_6 }>, <0x1BC16D674EC800000, { }, { }>) @ 0x252
+Found sstore(<T, { Sha(0x6) + 0x2 }, { var_6 }>, <T, { }, { }>) @ 0x25c
+Found sload(<T, { Sha(0x6) + 0x3 }, { var_6 }>) @ 0x26d
+Found sstore(<T, { Sha(0x6) + 0x3 }, { var_6 }>, <T, { }, { arr_6.off_3 }>) @ 0x27b
+Found sload(<T, { Sha(*, 0x0A) }, { }>) @ 0x2c8
+Found sstore(<T, { Sha(*, 0x0A) }, { }>, <T, { }, { map_10 }>) @ 0x2d6
+Found sload(<0x4, { }, { }>) @ 0x2df
+Found sstore(<0x4, { }, { }>, <T, { }, { var_4 }>) @ 0x301
+Found codecopy(<0x0, { }, { }>, _, _), arg# = 0
+constructor: Def = { arr_6, arr_6.off_1, arr_6.off_2, arr_6.off_3, map_10, map_7, var_0, var_1, var_4, var_6 }, Use = { arr_6, arr_6.off_3, map_10, var_0, var_4, var_6 }
+  Constants stored into state variables: set [250000000000000000000000]
+  Constants applied to storage values: set [1; 2; 3; 4; 32000000000000000000]
+Constructor tainted: { arr_6, var_0 }
+[DEBUG] Analyzing exitValidator(03d444d0) @ 17a
+Found sload(<0x0, { }, { }>) @ 0x8a2
+Found sload(<T, { Sha(*, 0x0A) }, { }>) @ 0x9a4
+Found sload(<T, { Sha(*, 0x7) }, { }>) @ 0xa62
+Found sload(<0x6, { }, { }>) @ 0xa69
+Found sload(<T, { Sha(0x6) + 0x3 }, { map_7 }>) @ 0xa88
+Found sload(<0x6, { }, { }>) @ 0xb0d
+Found sload(<T, { Sha(0x6) + 0x3 }, { map_7 }>) @ 0xb30
+Found sstore(<T, { Sha(0x6) + 0x3 }, { map_7 }>, <T, { }, { arr_6.off_3 }>) @ 0xb3e
+Found sload(<0x6, { }, { }>) @ 0xb47
+Found sload(<T, { Sha(0x6) + 0x1 }, { map_7 }>) @ 0xb63
+Found sload(<0x4, { }, { }>) @ 0xb66
+Found sstore(<0x4, { }, { }>, <T, { }, { arr_6.off_1, var_4 }>) @ 0xb79
+Found sload(<T, { Sha(*, 0x0A) }, { }>) @ 0xbc3
+Found sstore(<T, { Sha(*, 0x0A) }, { }>, <T, { }, { map_10 }>) @ 0xbd1
+Found sload(<0x6, { }, { }>) @ 0xc0f
+Found sload(<T, { Sha(0x6) + 0x1 }, { map_7 }>) @ 0xc2b
+exitValidator(03d444d0): (onlyOwner) Def = { arr_6.off_3, map_10, var_4 }, Use = { arr_6.off_1, arr_6.off_3, map_10, map_7, var_0, var_4, var_6 }
+  Constants applied to storage values: set [1; 3; 4]
+[DEBUG] Analyzing name(06fdde03) @ 1bd
+name(06fdde03): Def = {  }, Use = {  }
+[DEBUG] Analyzing validatorCount(0f43a677) @ 24d
+Found sload(<0x6, { }, { }>) @ 0xc83
+validatorCount(0f43a677): Def = {  }, Use = { var_6 }
+[DEBUG] Analyzing accruedRewards(128fced1) @ 278
+Found sload(<T, { Sha(*, 0x08) }, { }>) @ 0xc9f
+accruedRewards(128fced1): Def = {  }, Use = { map_8 }
+[DEBUG] Analyzing REWARD_PER_VALIDATOR(12e3939a) @ 2cf
+REWARD_PER_VALIDATOR(12e3939a): Def = {  }, Use = {  }
+[DEBUG] Analyzing topUpPool(1db34be8) @ 2fa
+Found sload(<0x0, { }, { }>) @ 0xcb4
+Found sload(<0x1, { }, { }>) @ 0xdf2
+Found sstore(<0x1, { }, { }>, <T, { }, { var_1 }>) @ 0xe05
+Found sload(<0x1, { }, { }>) @ 0xe2b
+topUpPool(1db34be8): (onlyOwner) Def = { var_1 }, Use = { var_0, var_1 }
+[DEBUG] Analyzing activeValidatorCount(2340e8d3) @ 327
+Found sload(<0x6, { }, { }>) @ 0xe5b
+Found sload(<0x6, { }, { }>) @ 0xe69
+Found sload(<T, { Sha(0x6) + 0x3 }, { }>) @ 0xe88
+activeValidatorCount(2340e8d3): Def = {  }, Use = { arr_6.off_3, var_6 }
+[DEBUG] Analyzing decimals(313ce567) @ 352
+decimals(313ce567): Def = {  }, Use = {  }
+[DEBUG] Analyzing validators(35aa2e44) @ 383
+Found sload(<0x6, { }, { }>) @ 0xebf
+Found sload(<T, { Sha(0x6) }, { }>) @ 0xee5
+Found sload(<T, { Sha(0x6) + 0x1 }, { }>) @ 0xf08
+Found sload(<T, { Sha(0x6) + 0x2 }, { }>) @ 0xf0e
+Found sload(<T, { Sha(0x6) + 0x3 }, { }>) @ 0xf17
+validators(35aa2e44): Def = {  }, Use = { arr_6, arr_6.off_1, arr_6.off_2, arr_6.off_3, var_6 }
+[DEBUG] Analyzing cursor(36a0b9ef) @ 409
+Found sload(<0x2, { }, { }>) @ 0xf29
+cursor(36a0b9ef): Def = {  }, Use = { var_2 }
+[DEBUG] Analyzing claimRewards(372500ab) @ 434
+Found sload(<T, { Sha(*, 0x08) }, { }>) @ 0xf6f
+Found sstore(<T, { Sha(*, 0x08) }, { }>, <0x0, { }, { }>) @ 0x102d
+Found sload(<T, { Sha(*, 0x09) }, { }>) @ 0x1072
+Found sstore(<T, { Sha(*, 0x09) }, { }>, <T, { }, { map_8, map_9 }>) @ 0x10c2
+claimRewards(372500ab): Def = { map_8, map_9 }, Use = { map_8, map_9 }
+[DEBUG] Analyzing stakeOf(42623360) @ 45f
+Found sload(<T, { Sha(*, 0x0A) }, { }>) @ 0x115d
+Found sload(<T, { Sha(*, 0x7) }, { }>) @ 0x11b8
+Found sload(<0x6, { }, { }>) @ 0x11ba
+Found sload(<T, { Sha(0x6) + 0x1 }, { map_7 }>) @ 0x11d6
+stakeOf(42623360): Def = {  }, Use = { arr_6.off_1, map_10, map_7, var_6 }
+  Constants applied to storage values: set [1; 4]
+[DEBUG] Analyzing operator(570ca735) @ 4b6
+Found sload(<0x0, { }, { }>) @ 0x11e3
+operator(570ca735): Def = {  }, Use = { var_0 }
+[DEBUG] Analyzing distributionHalted(61f13885) @ 50d
+Found sload(<0x5, { }, { }>) @ 0x1209
+distributionHalted(61f13885): Def = {  }, Use = { var_5 }
+[DEBUG] Analyzing rewardPool(66666aa9) @ 53c
+Found sload(<0x1, { }, { }>) @ 0x1219
+rewardPool(66666aa9): Def = {  }, Use = { var_1 }
+[DEBUG] Analyzing totalStaked(817b1cd2) @ 567
+Found sload(<0x4, { }, { }>) @ 0x121f
+totalStaked(817b1cd2): Def = {  }, Use = { var_4 }
+[DEBUG] Analyzing haltDistribution(877502ed) @ 592
+Found sload(<0x0, { }, { }>) @ 0x1227
+Found sload(<0x5, { }, { }>) @ 0x12f1
+Found sstore(<0x5, { }, { }>, <T, { }, { var_5 }>) @ 0x12ff
+haltDistribution(877502ed): (onlyOwner) Def = { var_5 }, Use = { var_0, var_5 }
+[DEBUG] Analyzing epoch(900cf0cf) @ 5c1
+Found sload(<0x3, { }, { }>) @ 0x1341
+epoch(900cf0cf): Def = {  }, Use = { var_3 }
+[DEBUG] Analyzing validatorIndex(9601ddf9) @ 5ec
+Found sload(<T, { Sha(*, 0x7) }, { }>) @ 0x1359
+validatorIndex(9601ddf9): Def = {  }, Use = { map_7 }
+[DEBUG] Analyzing poolBalance(96365d44) @ 643
+Found sload(<0x1, { }, { }>) @ 0x1361
+poolBalance(96365d44): Def = {  }, Use = { var_1 }
+[DEBUG] Analyzing registerValidator(9abee7d0) @ 66e
+Found sload(<0x0, { }, { }>) @ 0x136b
+Found sload(<T, { Sha(*, 0x0A) }, { }>) @ 0x1af8
+Found sload(<0x6, { }, { }>) @ 0x1b7b
+Found sstore(<T, { Sha(*, 0x7) }, { }>, <T, { }, { var_6 }>) @ 0x1bbf
+Found sload(<0x6, { }, { }>) @ 0x1c03
+Found sstore(<0x6, { }, { }>, <T, { }, { var_6 }>) @ 0x1c07
+Found sload(<T, { Sha(0x6) }, { var_6 }>) @ 0x1c39
+Found sstore(<T, { Sha(0x6) }, { var_6 }>, <_, { }, { arr_6 }>) @ 0x1c6e
+Found sstore(<T, { Sha(0x6) + 0x1 }, { var_6 }>, <_, { }, { }>) @ 0x1c79
+Found sstore(<T, { Sha(0x6) + 0x2 }, { var_6 }>, <_, { }, { }>) @ 0x1c83
+Found sload(<T, { Sha(0x6) + 0x3 }, { var_6 }>) @ 0x1c94
+Found sstore(<T, { Sha(0x6) + 0x3 }, { var_6 }>, <T, { }, { arr_6.off_3 }>) @ 0x1ca2
+Found sload(<T, { Sha(*, 0x0A) }, { }>) @ 0x1cef
+Found sstore(<T, { Sha(*, 0x0A) }, { }>, <T, { }, { map_10 }>) @ 0x1cfd
+Found sload(<0x4, { }, { }>) @ 0x1d05
+Found sstore(<0x4, { }, { }>, <T, { }, { var_4 }>) @ 0x1d18
+registerValidator(9abee7d0): (onlyOwner) Def = { arr_6, arr_6.off_1, arr_6.off_2, arr_6.off_3, map_10, map_7, var_4, var_6 }, Use = { arr_6, arr_6.off_3, map_10, var_0, var_4, var_6 }
+  Constants applied to storage values: set [1; 2; 3; 4]
+[DEBUG] Analyzing INITIAL_REWARD_POOL(a995500b) @ 6bb
+INITIAL_REWARD_POOL(a995500b): Def = {  }, Use = {  }
+[DEBUG] Analyzing SETTLEMENT_BATCH(ad79a04e) @ 6e6
+SETTLEMENT_BATCH(ad79a04e): Def = {  }, Use = {  }
+[DEBUG] Analyzing distributeEpochRewards(c1c7d04f) @ 711
+Found sload(<0x0, { }, { }>) @ 0x157c
+Found sload(<0x5, { }, { }>) @ 0x1641
+Found sload(<0x6, { }, { }>) @ 0x16c6
+Found sload(<0x3, { }, { }>) @ 0x18e0
+Found sstore(<0x3, { }, { }>, <T, { }, { var_3 }>) @ 0x18eb
+Found sload(<0x1, { }, { }>) @ 0x18ef
+Found sload(<0x6, { }, { }>) @ 0x174f
+Found sload(<0x2, { }, { }>) @ 0x1754
+Found sload(<0x6, { }, { }>) @ 0x1765
+Found sload(<T, { Sha(0x6) }, { var_2, var_6 }>) @ 0x1784
+Found sload(<0x1, { }, { }>) @ 0x17b4
+Found sstore(<0x1, { }, { }>, <T, { }, { var_1 }>) @ 0x17bb
+Found sload(<T, { Sha(*, 0x08) }, { }>) @ 0x1809
+[LoopStore] distributeEpochRewards(c1c7d04f) updates a state variable inside a loop (block @ 176f)
+Found sstore(<T, { Sha(*, 0x08) }, { }>, <T, { }, { map_8 }>) @ 0x1859
+Found sload(<0x2, { }, { }>) @ 0x1860
+Found sstore(<0x2, { }, { }>, <T, { }, { var_2 }>) @ 0x186b
+Found sload(<0x3, { }, { }>) @ 0x18b1
+[LoopStore] distributeEpochRewards(c1c7d04f) updates a state variable inside a loop (block @ 1817)
+distributeEpochRewards(c1c7d04f): (onlyOwner) (loopStore) Def = { map_8, var_1, var_2, var_3 }, Use = { arr_6, map_8, var_0, var_1, var_2, var_3, var_5, var_6 }
+  Constants applied to storage values: set [1; 4; 500000000000000000000]
+[DEBUG] Analyzing MIN_STAKE(cb1c2b5c) @ 73c
+MIN_STAKE(cb1c2b5c): Def = {  }, Use = {  }
+[DEBUG] Analyzing epochsRemaining(dcf4724a) @ 767
+Found sload(<0x1, { }, { }>) @ 0x1916
+epochsRemaining(dcf4724a): Def = {  }, Use = { var_1 }
+[DEBUG] Analyzing withdrawnRewards(dd6624e4) @ 792
+Found sload(<T, { Sha(*, 0x09) }, { }>) @ 0x193a
+withdrawnRewards(dd6624e4): Def = {  }, Use = { map_9 }
+[DEBUG] Analyzing pendingOf(f44136a1) @ 7e9
+Found sload(<T, { Sha(*, 0x08) }, { }>) @ 0x197f
+pendingOf(f44136a1): Def = {  }, Use = { map_8 }
+[DEBUG] Analyzing isValidator(facd743b) @ 840
+Found sload(<T, { Sha(*, 0x0A) }, { }>) @ 0x1999
+isValidator(facd743b): Def = {  }, Use = { map_10 }
+[LoopDepth] distributeEpochRewards(c1c7d04f): no estimate (initial = Some 32000000000000000000, delta = Some 500000000000000000000)
+Pruning out ["registerValidator(9abee7d0)"]
+Pruning out ["distributeEpochRewards(c1c7d04f)"]
+Pruning out ["claimRewards(372500ab)"]
+Pruning out ["topUpPool(1db34be8)"]
+(36 candidate sequences)
+["haltDistribution(877502ed)"; "haltDistribution(877502ed)"]
+["haltDistribution(877502ed)"; "distributionHalted(61f13885)"]
+["haltDistribution(877502ed)"; "distributeEpochRewards(c1c7d04f)"]
+["exitValidator(03d444d0)"; "validators(35aa2e44)"]
+["exitValidator(03d444d0)"; "totalStaked(817b1cd2)"]
+["exitValidator(03d444d0)"; "stakeOf(42623360)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "validators(35aa2e44)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "validatorIndex(9601ddf9)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "validatorCount(0f43a677)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "totalStaked(817b1cd2)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)"; "stakeOf(42623360)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "registerValidator(9abee7d0)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "isValidator(facd743b)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "exitValidator(03d444d0)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "distributeEpochRewards(c1c7d04f)"; "topUpPool(1db34be8)";
+ "topUpPool(1db34be8)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "distributeEpochRewards(c1c7d04f)"; "topUpPool(1db34be8)";
+ "rewardPool(66666aa9)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "distributeEpochRewards(c1c7d04f)"; "topUpPool(1db34be8)";
+ "poolBalance(96365d44)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "distributeEpochRewards(c1c7d04f)"; "topUpPool(1db34be8)";
+ "epochsRemaining(dcf4724a)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "distributeEpochRewards(c1c7d04f)"; "topUpPool(1db34be8)";
+ "distributeEpochRewards(c1c7d04f)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "distributeEpochRewards(c1c7d04f)"; "rewardPool(66666aa9)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "distributeEpochRewards(c1c7d04f)"; "poolBalance(96365d44)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "distributeEpochRewards(c1c7d04f)"; "pendingOf(f44136a1)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "distributeEpochRewards(c1c7d04f)"; "epochsRemaining(dcf4724a)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "distributeEpochRewards(c1c7d04f)"; "epoch(900cf0cf)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "distributeEpochRewards(c1c7d04f)"; "distributeEpochRewards(c1c7d04f)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "distributeEpochRewards(c1c7d04f)"; "cursor(36a0b9ef)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "distributeEpochRewards(c1c7d04f)"; "claimRewards(372500ab)";
+ "withdrawnRewards(dd6624e4)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "distributeEpochRewards(c1c7d04f)"; "claimRewards(372500ab)";
+ "pendingOf(f44136a1)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "distributeEpochRewards(c1c7d04f)"; "claimRewards(372500ab)";
+ "distributeEpochRewards(c1c7d04f)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "distributeEpochRewards(c1c7d04f)"; "claimRewards(372500ab)";
+ "claimRewards(372500ab)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "distributeEpochRewards(c1c7d04f)"; "claimRewards(372500ab)";
+ "accruedRewards(128fced1)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "distributeEpochRewards(c1c7d04f)"; "accruedRewards(128fced1)"]
+["exitValidator(03d444d0)"; "registerValidator(9abee7d0)";
+ "activeValidatorCount(2340e8d3)"]
+["exitValidator(03d444d0)"; "isValidator(facd743b)"]
+["exitValidator(03d444d0)"; "exitValidator(03d444d0)"]
+["exitValidator(03d444d0)"; "activeValidatorCount(2340e8d3)"]
+[00:00:00:01] Loop with state update found in distributeEpochRewards(c1c7d04f)
+[00:00:00:01]   0 iterations needed: 4-element array x 10 calls
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 11
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 14
+[00:00:00:01] Final funcSpecs length: 14
+[00:00:00:01] Final funcSpecs length: 14
+[00:00:00:01] Final funcSpecs length: 14
+[00:00:00:01] Final funcSpecs length: 23
+[00:00:00:01] Final funcSpecs length: 13
+[00:00:00:01] Final funcSpecs length: 13
+[00:00:00:01] Final funcSpecs length: 13
+[00:00:00:01] Final funcSpecs length: 13
+[00:00:00:01] Final funcSpecs length: 13
+[00:00:00:01] Final funcSpecs length: 22
+[00:00:00:01] Final funcSpecs length: 13
+[00:00:00:01] Final funcSpecs length: 14
+[00:00:00:01] Final funcSpecs length: 14
+[00:00:00:01] Final funcSpecs length: 23
+[00:00:00:01] Final funcSpecs length: 14
+[00:00:00:01] Final funcSpecs length: 14
+[00:00:00:01] Final funcSpecs length: 13
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] *** Extended depth fuzz testing enabled ***
+[00:00:00:01] Start main fuzzing phase
+[00:00:00:01] Tx#1 found BlockstateDependencyManticore at 1ca
+[00:00:00:01] [*] Save bug seed id-00000-BD_mant_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: haltDistribution(877502ed), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 2    ) Function: haltDistribution(877502ed), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+
+[00:00:00:01] [*] Save new seed id-00000_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: haltDistribution(877502ed), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 2    ) Function: haltDistribution(877502ed), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+
+[00:00:00:01] [*] Save new seed id-00001_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: haltDistribution(877502ed), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 2    ) Function: distributionHalted(61f13885), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:01] [*] Save new seed id-00002_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: haltDistribution(877502ed), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 2    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 7    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 8    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 9    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 10    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 11    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:01] [*] Save new seed id-00003_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: exitValidator(03d444d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: validators(35aa2e44), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00004_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: exitValidator(03d444d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: totalStaked(817b1cd2), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00005_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: exitValidator(03d444d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: stakeOf(42623360), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00006_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: exitValidator(03d444d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: registerValidator(9abee7d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: validators(35aa2e44), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00007_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: exitValidator(03d444d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: registerValidator(9abee7d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: validatorIndex(9601ddf9), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00008_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: exitValidator(03d444d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: registerValidator(9abee7d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: validatorCount(0f43a677), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00009_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: haltDistribution(877502ed), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 2    ) Function: validatorIndex(9601ddf9), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000001000000000000000000000000
+(    TX 3    ) Function: name(06fdde03), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: distributionHalted(61f13885), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 5 <= ) Function: MIN_STAKE(cb1c2b5c), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00010_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: name(06fdde03), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: REWARD_PER_VALIDATOR(12e3939a), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00011_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: haltDistribution(877502ed), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 2    ) Function: haltDistribution(877502ed), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+
+[00:00:00:02] [*] Save new seed id-00012_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: exitValidator(03d444d0), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0004000000000000000000000000000000000000
+( => TX 2 <= ) Function: haltDistribution(877502ed), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 40
+
+[00:00:00:02] [*] Save new seed id-00013_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: haltDistribution(877502ed), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 13
+(    TX 2    ) Function: haltDistribution(877502ed), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 3C
+(    TX 3    ) Function: topUpPool(1db34be8), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 00000000000000000000000010000000B000000000000000000000000000A400
+
+[00:00:00:02] [*] Save new seed id-00014_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: haltDistribution(877502ed), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 2    ) Function: epoch(900cf0cf), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: topUpPool(1db34be8), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000001
+
+[00:00:00:02] [*] Save new seed id-00015_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: epochsRemaining(dcf4724a), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: haltDistribution(877502ed), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+
+[00:00:00:02] [*] Save new seed id-00016_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: totalStaked(817b1cd2), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: MIN_STAKE(cb1c2b5c), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: isValidator(facd743b), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000000000000000000000FA00000000000000
+
+[00:00:00:02] [*] Save new seed id-00017_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: accruedRewards(128fced1), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000100000
+(    TX 2    ) Function: haltDistribution(877502ed), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 DC
+
+[00:00:00:02] [*] Save new seed id-00018_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: MIN_STAKE(cb1c2b5c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: claimRewards(372500ab), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: operator(570ca735), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: claimRewards(372500ab), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 5 <= ) Function: haltDistribution(877502ed), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 6    ) Function: haltDistribution(877502ed), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 75
+
+[00:00:00:03] [*] Save new seed id-00019_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: withdrawnRewards(dd6624e4), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: MIN_STAKE(cb1c2b5c), From: NormalUser3, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: poolBalance(96365d44), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: haltDistribution(877502ed), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+
+[00:00:00:03] [*] Save new seed id-00020_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: haltDistribution(877502ed), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+( => TX 2 <= ) Function: rewardPool(66666aa9), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: exitValidator(03d444d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00021_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: cursor(36a0b9ef), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: exitValidator(03d444d0), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 118A2C24808934406E6AB4C00FF48145D23B09E1
+(    TX 3    ) Function: pendingOf(f44136a1), From: NormalUser1, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 9B000000000000F30000000000000A0000000000
+(    TX 4    ) Function: stakeOf(42623360), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000400000000000000000
+(    TX 5    ) Function: INITIAL_REWARD_POOL(a995500b), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: SETTLEMENT_BATCH(ad79a04e), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 7    ) Function: cursor(36a0b9ef), From: NormalUser1, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00022_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: haltDistribution(877502ed), From: NormalUser2, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 C8
+(    TX 2    ) Function: exitValidator(03d444d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 118A2C24808934116E6AB4C00FF48145D23B09E1
+(    TX 3    ) Function: SETTLEMENT_BATCH(ad79a04e), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: claimRewards(372500ab), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 5 <= ) Function: epoch(900cf0cf), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: distributionHalted(61f13885), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 7    ) Function: decimals(313ce567), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 8    ) Function: cursor(36a0b9ef), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 9    ) Function: stakeOf(42623360), From: NormalUser3, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:03] Tx#1 found AssertionFailure at ec8
+[00:00:00:03] [*] Save bug seed id-00001-AF_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: validators(35aa2e44), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 8000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00023_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: validators(35aa2e44), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 8000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00024_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: distributionHalted(61f13885), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: stakeOf(42623360), From: NormalUser1, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000004B0000000000F0000000000000000000
+(    TX 3    ) Function: topUpPool(1db34be8), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: haltDistribution(877502ed), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+
+[00:00:00:03] [*] Save new seed id-00025_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: haltDistribution(877502ed), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 48
+(    TX 2    ) Function: distributionHalted(61f13885), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 3 <= ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00026_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: activeValidatorCount(2340e8d3), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: MIN_STAKE(cb1c2b5c), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: operator(570ca735), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 4 <= ) Function: isValidator(facd743b), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 226CC61B3EAC93CC2CC9D6CB8D61856670D50FAD
+
+[00:00:00:03] Tx#2 found BlockstateDependencyManticore at 1bf1
+[00:00:00:03] [*] Save bug seed id-00002-BD_mant_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: haltDistribution(877502ed), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 DA
+(    TX 2    ) Function: registerValidator(9abee7d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000082000000000000000000
+          Arg2 : uint256
+                 000000020000F300000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00027_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: haltDistribution(877502ed), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 DA
+(    TX 2    ) Function: registerValidator(9abee7d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000082000000000000000000
+          Arg2 : uint256
+                 000000020000F300000000000000000000000000000000000000000000000000
+
+[00:00:00:06] [*] Save new seed id-00028_00006: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: topUpPool(1db34be8), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000025000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 7    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 8 <= ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 9    ) Function: distributeEpochRewards(c1c7d04f), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 10    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:08] [*] Save new seed id-00029_00008: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 2 <= ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: rewardPool(66666aa9), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: epochsRemaining(dcf4724a), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 7    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 8    ) Function: claimRewards(372500ab), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 9    ) Function: distributeEpochRewards(c1c7d04f), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 10    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 11    ) Function: distributionHalted(61f13885), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 12    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 13    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:09] [*] Save new seed id-00030_00009: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: exitValidator(03d444d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+(    TX 2    ) Function: validators(35aa2e44), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:09] [*] Save new seed id-00031_00009: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: registerValidator(9abee7d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000800000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: distributionHalted(61f13885), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: exitValidator(03d444d0), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 118A6C24808934116E23B4C00FF48145D23B09E1
+
+[00:00:00:15] [*] Save new seed id-00032_00015: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stakeOf(42623360), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+(    TX 2    ) Function: exitValidator(03d444d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 33B808A5AE3FC410E8739B50A2D5EF3931D3E09F
+( => TX 3 <= ) Function: claimRewards(372500ab), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: isValidator(facd743b), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0100000000000000800000800000000000000000
+
+[00:00:00:15] [*] Save new seed id-00033_00015: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: exitValidator(03d444d0), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 6B773032D99FB9AAD6FC267651C446FA8F9301AF
+(    TX 2    ) Function: validators(35aa2e44), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 3 <= ) Function: registerValidator(9abee7d0), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: stakeOf(42623360), From: NormalUser1, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 5    ) Function: rewardPool(66666aa9), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: stakeOf(42623360), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 09772E32D900B9AAD6FC267651C446FA7F9301AF
+
+[00:00:00:19] [*] Save new seed id-00034_00019: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: claimRewards(372500ab), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: accruedRewards(128fced1), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+(    TX 3    ) Function: registerValidator(9abee7d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+          Arg2 : uint256
+                 0000000000000000810000000000000000000000000000000000000000000000
+
+[00:00:00:21] Tx#14 found IntegerBugSFuzz at 1a31
+[00:00:00:21] Tx#14 found IntegerBugMythril at 1a31
+[00:00:00:21] [*] Save bug seed id-00003-IB_myth-IB_sfuzz_00021: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: totalStaked(817b1cd2), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: REWARD_PER_VALIDATOR(12e3939a), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: distributeEpochRewards(c1c7d04f), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: distributeEpochRewards(c1c7d04f), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 7    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 8    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 9    ) Function: SETTLEMENT_BATCH(ad79a04e), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 10    ) Function: exitValidator(03d444d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A54E8281B619C4F624EBDA
+(    TX 11    ) Function: MIN_STAKE(cb1c2b5c), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 12    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 13    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 14    ) Function: topUpPool(1db34be8), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+(    TX 15    ) Function: haltDistribution(877502ed), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 01
+(    TX 16    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:21] [*] Save new seed id-00035_00021: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: totalStaked(817b1cd2), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: REWARD_PER_VALIDATOR(12e3939a), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: distributeEpochRewards(c1c7d04f), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: distributeEpochRewards(c1c7d04f), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 7    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 8    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 9    ) Function: SETTLEMENT_BATCH(ad79a04e), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 10    ) Function: exitValidator(03d444d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A54E8281B619C4F624EBDA
+(    TX 11    ) Function: MIN_STAKE(cb1c2b5c), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 12    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 13    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 14    ) Function: topUpPool(1db34be8), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+(    TX 15    ) Function: haltDistribution(877502ed), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 01
+(    TX 16    ) Function: distributeEpochRewards(c1c7d04f), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:47] [*] Save new seed id-00036_00047: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: exitValidator(03d444d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+(    TX 2    ) Function: registerValidator(9abee7d0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: activeValidatorCount(2340e8d3), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+Fuzzing timeout expired.
+[00:01:00:00] ===== Statistics =====
+[00:01:00:00] Total Executions: 383627
+[00:01:00:00] Deployment failures: 0
+[00:01:00:00] Test Cases: 37
+[00:01:00:00] Covered Edges: 220
+[00:01:00:00] Covered Instructions: 3654
+[00:01:00:00] Covered Def-Use Chains: 20957
+[00:01:00:00] Found Bugs:
+[00:01:00:00]   Assertion Failure: 1
+[00:01:00:00]   Arbitrary Write: 0
+[00:01:00:00]   Block state Dependency: 0
+[00:01:00:00]   Control Hijack: 0
+[00:01:00:00]   Ether Leak: 0
+[00:01:00:00]   Integer Bug: 0
+[00:01:00:00]   Mishandled Exception: 0
+[00:01:00:00]   Multiple Send: 0
+[00:01:00:00]   Reentrancy: 0
+[00:01:00:00]   Suicidal Contract: 0
+[00:01:00:00]   Transaction Origin Use: 0
+[00:01:00:00]   Freezing Ether: 0
+[00:01:00:00]   Requirement Violation: 0
+[00:01:00:00] Done, clean up and exit...

@@ -1,0 +1,17 @@
+00m: 0 Edges, 0 Instrs
+01m: 136 Edges, 2435 Instrs
+02m: 137 Edges, 2438 Instrs
+03m: 138 Edges, 2441 Instrs
+04m: 138 Edges, 2441 Instrs
+05m: 138 Edges, 2441 Instrs
+06m: 138 Edges, 2441 Instrs
+07m: 138 Edges, 2441 Instrs
+08m: 138 Edges, 2441 Instrs
+09m: 138 Edges, 2441 Instrs
+10m: 138 Edges, 2441 Instrs
+11m: 138 Edges, 2441 Instrs
+12m: 138 Edges, 2441 Instrs
+13m: 138 Edges, 2441 Instrs
+14m: 138 Edges, 2441 Instrs
+15m: 138 Edges, 2441 Instrs
+16m: 139 Edges, 2444 Instrs

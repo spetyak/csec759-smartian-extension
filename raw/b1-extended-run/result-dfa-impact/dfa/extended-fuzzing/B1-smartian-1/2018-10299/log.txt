@@ -1,0 +1,888 @@
+[00:00:00:00] Fuzz target : /home/test/benchmarks/B1/bin/2018-10299.bin
+[00:00:00:00] Fuzzing starts at 01:38:26
+[00:00:00:00] Time limit : 3600 s
+[*] EVM Code Copy Analysis started.
+[*] EVM Trampoline Analysis started.
+[*] All done in 0.421889 sec.
+[DEBUG] Analyzing constructor @ 0
+Found sload(<0x3, { }, { }>) @ 0x10
+Found sstore(<0x3, { }, { }>, <T, { }, { var_3 }>) @ 0x1e
+Found sload(<0x4, { }, { }>) @ 0x1e6
+Found sstore(<0x4, { }, { }>, <0x17, { }, { }>) @ 0x22e
+Found sstore(<T, { Sha(0x4) }, { }>, <0x426561757479436861696E000000000000000000000000000000000000000000, { }, { }>) @ 0x246
+[LoopStore] constructor updates a state variable inside a loop (block @ 243)
+Found sstore(<0x4, { }, { }>, <0x426561757479436861696E000000000000000000000000000000000000000016, { }, { }>) @ 0x220
+Found sstore(<T, { Sha(0x4) }, { }>, <0x0, { }, { }>) @ 0x281
+[LoopStore] constructor updates a state variable inside a loop (block @ 27b)
+Found sload(<0x5, { }, { }>) @ 0x1e6
+Found sstore(<0x5, { }, { }>, <0x7, { }, { }>) @ 0x22e
+Found sstore(<T, { Sha(0x5) }, { }>, <0x4245430000000000000000000000000000000000000000000000000000000000, { }, { }>) @ 0x246
+[LoopStore] constructor updates a state variable inside a loop (block @ 243)
+Found sstore(<0x5, { }, { }>, <0x4245430000000000000000000000000000000000000000000000000000000006, { }, { }>) @ 0x220
+Found sstore(<T, { Sha(0x5) }, { }>, <0x0, { }, { }>) @ 0x281
+[LoopStore] constructor updates a state variable inside a loop (block @ 27b)
+Found sload(<0x6, { }, { }>) @ 0x1e6
+Found sstore(<0x6, { }, { }>, <0x0B, { }, { }>) @ 0x22e
+Found sstore(<T, { Sha(0x6) }, { }>, <0x312E302E30000000000000000000000000000000000000000000000000000000, { }, { }>) @ 0x246
+[LoopStore] constructor updates a state variable inside a loop (block @ 243)
+Found sstore(<0x6, { }, { }>, <0x312E302E3000000000000000000000000000000000000000000000000000000A, { }, { }>) @ 0x220
+Found sstore(<T, { Sha(0x6) }, { }>, <0x0, { }, { }>) @ 0x281
+[LoopStore] constructor updates a state variable inside a loop (block @ 27b)
+Found sload(<0x7, { }, { }>) @ 0x115
+Found sstore(<0x7, { }, { }>, <T, { }, { var_7 }>) @ 0x124
+Found sload(<0x3, { }, { }>) @ 0x13e
+Found sstore(<0x3, { }, { }>, <T, { }, { CALLER, var_3 }>) @ 0x173
+Found sload(<0x7, { }, { }>) @ 0x17a
+Found sstore(<0x0, { }, { }>, <T, { }, { var_7 }>) @ 0x196
+Found sload(<0x0, { }, { }>) @ 0x19a
+Found sstore(<T, { Sha(*, 0x1) }, { }>, <T, { }, { var_0 }>) @ 0x1dc
+Found codecopy(<0x0, { }, { }>, _, _), arg# = 0
+constructor: (loopStore) Def = { arr_4, arr_5, arr_6, map_1, var_0, var_3, var_4, var_5, var_6, var_7 }, Use = { var_0, var_3, var_4, var_5, var_6, var_7 }
+  Constants stored into state variables: set
+  [7; 11; 23;
+   22244937074597041345535687918817492743208931653510314877398361346409823731722;
+   29975022870970525119154400228746385181718578534796011040432245094052289052678;
+   30031772196013707857707221977080630987777145095838171532104048629267380043798]
+  Constants applied to storage values: set [1; 31; 256; 7000000000]
+Constructor tainted: { var_3 }
+[DEBUG] Analyzing name(06fdde03) @ f8
+Found sload(<0x4, { }, { }>) @ 0x6a4
+Found sload(<0x4, { }, { }>) @ 0x6d8
+Found sload(<T, { Sha(0x4) }, { }>) @ 0x71b
+Found sload(<0x4, { }, { }>) @ 0x6fd
+name(06fdde03): Def = {  }, Use = { arr_4, var_4 }
+  Constants applied to storage values: set [1; 31; 32; 256]
+[DEBUG] Analyzing approve(095ea7b3) @ 188
+Found sload(<0x3, { }, { }>) @ 0x746
+Found sstore(<T, { Sha(... (Sha(*, 0x2)) ...) + ? }, { }>, <T, { }, { }>) @ 0x1025
+approve(095ea7b3): Def = { map_2 }, Use = { var_3 }
+[DEBUG] Analyzing totalSupply(18160ddd) @ 1ed
+Found sload(<0x0, { }, { }>) @ 0x771
+totalSupply(18160ddd): Def = {  }, Use = { var_0 }
+[DEBUG] Analyzing transferFrom(23b872dd) @ 218
+Found sload(<0x3, { }, { }>) @ 0x77c
+Found sload(<T, { Sha(*, 0x1) }, { }>) @ 0x111d
+Found sload(<T, { Sha(... (Sha(*, 0x2)) ...) + ? }, { }>) @ 0x11a9
+Found sload(<T, { Sha(*, 0x1) }, { }>) @ 0x11fb
+Found sstore(<T, { Sha(*, 0x1) }, { }>, <T, { }, { map_1 }>) @ 0x124b
+Found sload(<T, { Sha(*, 0x1) }, { }>) @ 0x1290
+Found sstore(<T, { Sha(*, 0x1) }, { }>, <T, { }, { map_1 }>) @ 0x12e0
+Found sload(<T, { Sha(... (Sha(*, 0x2)) ...) + ? }, { }>) @ 0x1362
+Found sstore(<T, { Sha(... (Sha(*, 0x2)) ...) + ? }, { }>, <T, { }, { map_2 }>) @ 0x13ef
+transferFrom(23b872dd): Def = { map_1, map_2 }, Use = { map_1, map_2, var_3 }
+[DEBUG] Analyzing decimals(313ce567) @ 29d
+Found sload(<0x7, { }, { }>) @ 0x7ac
+decimals(313ce567): Def = {  }, Use = { var_7 }
+[DEBUG] Analyzing unpause(3f4ba83a) @ 2ce
+Found sload(<0x3, { }, { }>) @ 0x7bf
+Found sload(<0x3, { }, { }>) @ 0x81b
+Found sload(<0x3, { }, { }>) @ 0x83c
+Found sstore(<0x3, { }, { }>, <T, { }, { var_3 }>) @ 0x84a
+unpause(3f4ba83a): (onlyOwner) Def = { var_3 }, Use = { var_3 }
+[DEBUG] Analyzing version(54fd4d50) @ 2e5
+Found sload(<0x6, { }, { }>) @ 0x87d
+Found sload(<0x6, { }, { }>) @ 0x8b1
+Found sload(<T, { Sha(0x6) }, { }>) @ 0x8f4
+Found sload(<0x6, { }, { }>) @ 0x8d6
+version(54fd4d50): Def = {  }, Use = { arr_6, var_6 }
+  Constants applied to storage values: set [1; 31; 32; 256]
+[DEBUG] Analyzing paused(5c975abb) @ 375
+Found sload(<0x3, { }, { }>) @ 0x91d
+paused(5c975abb): Def = {  }, Use = { var_3 }
+[DEBUG] Analyzing balanceOf(70a08231) @ 3a4
+Found sload(<T, { Sha(*, 0x1) }, { }>) @ 0x96c
+balanceOf(70a08231): Def = {  }, Use = { map_1 }
+[DEBUG] Analyzing batchTransfer(83f12fec) @ 3fb
+Found sload(<0x3, { }, { }>) @ 0x97f
+Found sload(<T, { Sha(*, 0x1) }, { }>) @ 0xa06
+Found sload(<T, { Sha(*, 0x1) }, { }>) @ 0xa58
+Found sstore(<T, { Sha(*, 0x1) }, { }>, <_, { }, { map_1 }>) @ 0xaa8
+Found sload(<T, { Sha(*, 0x1) }, { }>) @ 0xb11
+Found sstore(<T, { Sha(*, 0x1) }, { }>, <T, { }, { map_1 }>) @ 0xb78
+[LoopStore] batchTransfer(83f12fec) updates a state variable inside a loop (block @ b31)
+batchTransfer(83f12fec): (loopStore) Def = { map_1 }, Use = { map_1, var_3 }
+[DEBUG] Analyzing pause(8456cb59) @ 483
+Found sload(<0x3, { }, { }>) @ 0xc15
+Found sload(<0x3, { }, { }>) @ 0xc71
+Found sload(<0x3, { }, { }>) @ 0xc93
+Found sstore(<0x3, { }, { }>, <T, { }, { var_3 }>) @ 0xca1
+pause(8456cb59): (onlyOwner) Def = { var_3 }, Use = { var_3 }
+[DEBUG] Analyzing owner(8da5cb5b) @ 49a
+Found sload(<0x3, { }, { }>) @ 0xcd6
+owner(8da5cb5b): Def = {  }, Use = { var_3 }
+[DEBUG] Analyzing symbol(95d89b41) @ 4f1
+Found sload(<0x5, { }, { }>) @ 0xcfa
+Found sload(<0x5, { }, { }>) @ 0xd2e
+Found sload(<T, { Sha(0x5) }, { }>) @ 0xd71
+Found sload(<0x5, { }, { }>) @ 0xd53
+symbol(95d89b41): Def = {  }, Use = { arr_5, var_5 }
+  Constants applied to storage values: set [1; 31; 32; 256]
+[DEBUG] Analyzing transfer(a9059cbb) @ 581
+Found sload(<0x3, { }, { }>) @ 0xd9c
+Found sload(<T, { Sha(*, 0x1) }, { }>) @ 0x151f
+Found sload(<T, { Sha(*, 0x1) }, { }>) @ 0x1572
+Found sstore(<T, { Sha(*, 0x1) }, { }>, <T, { }, { map_1 }>) @ 0x15c2
+Found sload(<T, { Sha(*, 0x1) }, { }>) @ 0x1607
+Found sstore(<T, { Sha(*, 0x1) }, { }>, <T, { }, { map_1 }>) @ 0x1657
+transfer(a9059cbb): Def = { map_1 }, Use = { map_1, var_3 }
+[DEBUG] Analyzing allowance(dd62ed3e) @ 5e6
+Found sload(<T, { Sha(... (Sha(*, 0x2)) ...) + ? }, { }>) @ 0xe43
+allowance(dd62ed3e): Def = {  }, Use = { map_2 }
+[DEBUG] Analyzing transferOwnership(f2fde38b) @ 65d
+Found sload(<0x3, { }, { }>) @ 0xe51
+Found sload(<0x3, { }, { }>) @ 0xf00
+Found sload(<0x3, { }, { }>) @ 0xf6a
+Found sstore(<0x3, { }, { }>, <T, { }, { var_3 }>) @ 0xf9f
+transferOwnership(f2fde38b): (onlyOwner) Def = { var_3 }, Use = { var_3 }
+[DEBUG] Analyzing fallback @ 0
+fallback: Def = {  }, Use = {  }
+[LoopDepth] batchTransfer(83f12fec): no estimate (initial = Some
+  30031772196013707857707221977080630987777145095838171532104048629267380043776, delta = None)
+Pruning out ["transferFrom(23b872dd)"]
+Pruning out ["batchTransfer(83f12fec)"]
+Pruning out ["transfer(a9059cbb)"]
+Pruning out ["pause(8456cb59)"]
+Pruning out ["transferOwnership(f2fde38b)"]
+(37 candidate sequences)
+["unpause(3f4ba83a)"; "unpause(3f4ba83a)"]
+["unpause(3f4ba83a)"; "transferOwnership(f2fde38b)"]
+["unpause(3f4ba83a)"; "transferFrom(23b872dd)"]
+["unpause(3f4ba83a)"; "transfer(a9059cbb)"]
+["unpause(3f4ba83a)"; "paused(5c975abb)"]
+["unpause(3f4ba83a)"; "pause(8456cb59)"; "unpause(3f4ba83a)"]
+["unpause(3f4ba83a)"; "pause(8456cb59)"; "transferOwnership(f2fde38b)";
+ "unpause(3f4ba83a)"]
+["unpause(3f4ba83a)"; "pause(8456cb59)"; "transferOwnership(f2fde38b)";
+ "transferOwnership(f2fde38b)"]
+["unpause(3f4ba83a)"; "pause(8456cb59)"; "transferOwnership(f2fde38b)";
+ "transferFrom(23b872dd)"]
+["unpause(3f4ba83a)"; "pause(8456cb59)"; "transferOwnership(f2fde38b)";
+ "transfer(a9059cbb)"]
+["unpause(3f4ba83a)"; "pause(8456cb59)"; "transferOwnership(f2fde38b)";
+ "paused(5c975abb)"]
+["unpause(3f4ba83a)"; "pause(8456cb59)"; "transferOwnership(f2fde38b)";
+ "pause(8456cb59)"]
+["unpause(3f4ba83a)"; "pause(8456cb59)"; "transferOwnership(f2fde38b)";
+ "owner(8da5cb5b)"]
+["unpause(3f4ba83a)"; "pause(8456cb59)"; "transferOwnership(f2fde38b)";
+ "batchTransfer(83f12fec)"]
+["unpause(3f4ba83a)"; "pause(8456cb59)"; "transferOwnership(f2fde38b)";
+ "approve(095ea7b3)"]
+["unpause(3f4ba83a)"; "pause(8456cb59)"; "transferFrom(23b872dd)"]
+["unpause(3f4ba83a)"; "pause(8456cb59)"; "transfer(a9059cbb)"]
+["unpause(3f4ba83a)"; "pause(8456cb59)"; "paused(5c975abb)"]
+["unpause(3f4ba83a)"; "pause(8456cb59)"; "pause(8456cb59)"]
+["unpause(3f4ba83a)"; "pause(8456cb59)"; "owner(8da5cb5b)"]
+["unpause(3f4ba83a)"; "pause(8456cb59)"; "batchTransfer(83f12fec)"]
+["unpause(3f4ba83a)"; "pause(8456cb59)"; "approve(095ea7b3)"]
+["unpause(3f4ba83a)"; "owner(8da5cb5b)"]
+["unpause(3f4ba83a)"; "batchTransfer(83f12fec)"]
+["unpause(3f4ba83a)"; "approve(095ea7b3)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "transferFrom(23b872dd)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "transfer(a9059cbb)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "batchTransfer(83f12fec)";
+ "transferFrom(23b872dd)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "batchTransfer(83f12fec)";
+ "transfer(a9059cbb)"; "transferFrom(23b872dd)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "batchTransfer(83f12fec)";
+ "transfer(a9059cbb)"; "transfer(a9059cbb)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "batchTransfer(83f12fec)";
+ "transfer(a9059cbb)"; "batchTransfer(83f12fec)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "batchTransfer(83f12fec)";
+ "transfer(a9059cbb)"; "balanceOf(70a08231)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "batchTransfer(83f12fec)";
+ "batchTransfer(83f12fec)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "batchTransfer(83f12fec)";
+ "balanceOf(70a08231)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "balanceOf(70a08231)"]
+["approve(095ea7b3)"; "transferFrom(23b872dd)"; "allowance(dd62ed3e)"]
+["approve(095ea7b3)"; "allowance(dd62ed3e)"]
+[00:00:00:01] Loop with state update found in batchTransfer(83f12fec)
+[00:00:00:01]   0 iterations needed: 4-element array x 10 calls
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 13
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 12
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 11
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 13
+[00:00:00:01] Final funcSpecs length: 14
+[00:00:00:01] Final funcSpecs length: 14
+[00:00:00:01] Final funcSpecs length: 23
+[00:00:00:01] Final funcSpecs length: 14
+[00:00:00:01] Final funcSpecs length: 22
+[00:00:00:01] Final funcSpecs length: 13
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] *** Extended depth fuzz testing enabled ***
+[00:00:00:01] Start main fuzzing phase
+[00:00:00:01] [*] Save new seed id-00000_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:01] [*] Save new seed id-00001_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:01] [*] Save new seed id-00002_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: transferFrom(23b872dd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : address
+                 0000000000000000000000000000000000000000
+          Arg3 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:01] [*] Save new seed id-00003_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: transfer(a9059cbb), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:01] [*] Save new seed id-00004_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: paused(5c975abb), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:01] [*] Save new seed id-00005_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: pause(8456cb59), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00006_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: pause(8456cb59), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 4    ) Function: transferFrom(23b872dd), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : address
+                 0000000000000000000000000000000000000000
+          Arg3 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00007_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: pause(8456cb59), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 4    ) Function: transfer(a9059cbb), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00008_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: paused(5c975abb), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 2 <= ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 80000000000000E70000000000003F0000000000
+(    TX 3    ) Function: approve(095ea7b3), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 33B808A5AE24C410E8739B5CA2D5EF3931D3E09F
+          Arg2 : uint256
+                 0000000000000000000000100000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00009_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: NormalUser3, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00010_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unpause(3f4ba83a), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: unpause(3f4ba83a), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00011_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: version(54fd4d50), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00012_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: approve(095ea7b3), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000910000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: totalSupply(18160ddd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00013_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: balanceOf(70a08231), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 3    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00014_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: decimals(313ce567), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: paused(5c975abb), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: transferFrom(23b872dd), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : address
+                 000000000000000008000000000000000000E700
+          Arg3 : uint256
+                 080000000000000000EA00000000000000000000007F00000000000000000000
+(    TX 4    ) Function: transferFrom(23b872dd), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 00000000000000008B0000000000000000001A00
+          Arg2 : address
+                 226CD51B3EAC93CC2CC9D6CB8D61796670D50FAD
+          Arg3 : uint256
+                 00000000F1000041000000000000000000000000000000000000000000080000
+(    TX 5    ) Function: fallback, From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 6 <= ) Function: unpause(3f4ba83a), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00015_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: totalSupply(18160ddd), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: unpause(3f4ba83a), From: NormalUser3, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: batchTransfer(83f12fec), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address[]
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00016_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: totalSupply(18160ddd), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: batchTransfer(83f12fec), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address[]
+                 0000000000000000000000000000000000000000
+                 226CC61B3EAC93CC2CC9D6CB8D61856670D50FAD
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000046000000000000000000
+(    TX 4    ) Function: batchTransfer(83f12fec), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address[]
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000100000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00017_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: symbol(95d89b41), From: NormalUser3, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00018_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: allowance(dd62ed3e), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 00000000000000000000000000FF160000000000
+          Arg2 : address
+                 0000000000000100000000000000000000000000
+(    TX 2    ) Function: pause(8456cb59), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: fallback, From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00019_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: version(54fd4d50), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: version(54fd4d50), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 3 <= ) Function: unpause(3f4ba83a), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: owner(8da5cb5b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: symbol(95d89b41), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: batchTransfer(83f12fec), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address[]
+                 000000000000000D000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 6B773032D99FB9AAD6FC267651C446FA7F9301AF
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00020_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: owner(8da5cb5b), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: unpause(3f4ba83a), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: transfer(a9059cbb), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000DB000000000000C7000000000000002100
+          Arg2 : uint256
+                 1400000000200000140000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00021_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: name(06fdde03), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: owner(8da5cb5b), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] Tx#2 found AssertionFailure at 148c
+[00:00:00:02] Tx#2 found IntegerBug at 99c
+[00:00:00:02] Tx#2 found IntegerBugSFuzz at 147f
+[00:00:00:02] Tx#2 found IntegerBugMythril at 99c
+[00:00:00:02] Tx#2 found IntegerBugMythril at 147f
+[00:00:00:02] Tx#2 found IntegerBugManticore at 99c
+[00:00:00:02] [*] Save bug seed id-00000-AF-IB-IB_mant-IB_myth-IB_sfuzz_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: batchTransfer(83f12fec), From: NormalUser3, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address[]
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 00000000F7000000000000000000000000000000
+          Arg2 : uint256
+                 8000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: symbol(95d89b41), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00022_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: batchTransfer(83f12fec), From: NormalUser3, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address[]
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 00000000F7000000000000000000000000000000
+          Arg2 : uint256
+                 8000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: symbol(95d89b41), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00023_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: pause(8456cb59), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00024_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transfer(a9059cbb), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000003000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: pause(8456cb59), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: batchTransfer(83f12fec), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address[]
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: transferFrom(23b872dd), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 00000000000000000000000000C3000040000000
+          Arg2 : address
+                 0000000000000000000000000000000000000000
+          Arg3 : uint256
+                 0000000000000040000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00025_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: pause(8456cb59), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 4    ) Function: pause(8456cb59), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:04] [*] Save new seed id-00026_00004: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: pause(8456cb59), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 4    ) Function: approve(095ea7b3), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:04] [*] Save new seed id-00027_00004: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferFrom(23b872dd), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000800000000000000
+          Arg2 : address
+                 000B000000000080000000000000000000000000
+          Arg3 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 3    ) Function: approve(095ea7b3), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000F00000000000
+(    TX 4    ) Function: fallback, From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: unpause(3f4ba83a), From: NormalUser1, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:04] [*] Save new seed id-00028_00004: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: transferFrom(23b872dd), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+          Arg2 : address
+                 0000000000000000000000000081000000000000
+          Arg3 : uint256
+                 00000000000000000000000000000000000000000000000000000000F1000000
+
+[00:00:00:17] [*] Save new seed id-00029_00017: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unpause(3f4ba83a), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: transferFrom(23b872dd), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : address
+                 0000000000000000000000000000000000000000
+          Arg3 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: transfer(a9059cbb), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 226CC61B3EAC99CC2CC9D6CB8D61856670D50FAD
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000B50000000000
+(    TX 4    ) Function: transfer(a9059cbb), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 2900230000004000000000008000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000020000000000
+(    TX 5    ) Function: name(06fdde03), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: owner(8da5cb5b), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 7 <= ) Function: name(06fdde03), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+Fuzzing timeout expired.
+[00:01:00:00] ===== Statistics =====
+[00:01:00:00] Total Executions: 623820
+[00:01:00:00] Deployment failures: 0
+[00:01:00:00] Test Cases: 30
+[00:01:00:00] Covered Edges: 177
+[00:01:00:00] Covered Instructions: 2641
+[00:01:00:00] Covered Def-Use Chains: 217
+[00:01:00:00] Found Bugs:
+[00:01:00:00]   Assertion Failure: 1
+[00:01:00:00]   Arbitrary Write: 0
+[00:01:00:00]   Block state Dependency: 0
+[00:01:00:00]   Control Hijack: 0
+[00:01:00:00]   Ether Leak: 0
+[00:01:00:00]   Integer Bug: 1
+[00:01:00:00]   Mishandled Exception: 0
+[00:01:00:00]   Multiple Send: 0
+[00:01:00:00]   Reentrancy: 0
+[00:01:00:00]   Suicidal Contract: 0
+[00:01:00:00]   Transaction Origin Use: 0
+[00:01:00:00]   Freezing Ether: 0
+[00:01:00:00]   Requirement Violation: 0
+[00:01:00:00] Done, clean up and exit...

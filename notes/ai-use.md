@@ -53,7 +53,7 @@ the flag controls the new behavior, and that detection flags distributeBTR and n
 function on BitcoinRed. For the final phase I applied and
 built the depth-estimation patch myself and confirmed on BitcoinRed that the extended
 build reaches and reports the underflow the baseline does not. All experimental results,
-on both the generated contracts (benchmark B8) and the B1 benchmark, come from my own runs and raw
+on both the generated contracts (benchmark B7) and the B1 benchmark, come from my own runs and raw
 outputs. Claude compiled the nine generated contracts with solc 0.4.25 in its own
 environment to confirm they build and are deployable, but I deployed and fuzzed them
 myself. Claude still could not compile the F# project in its environment (package access

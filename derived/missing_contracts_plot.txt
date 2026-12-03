@@ -1,0 +1,23 @@
+Fully found IntegerBug from 2018-10706: [21] sec
+Fully found IntegerBug from 2018-11446: [298] sec
+Fully found IntegerBug from 2018-13625: [211] sec
+Fully found IntegerBug from 2018-13836: [25] sec
+===================================
+00m: 0.0
+05m: 4.0
+10m: 4.0
+15m: 4.0
+20m: 4.0
+25m: 4.0
+30m: 4.0
+35m: 4.0
+40m: 4.0
+45m: 4.0
+50m: 4.0
+55m: 4.0
+60m: 4.0
+===================================
+4 bugs were found all the time
+4 bugs were found at least once
+At least 4 bugs were found in each run
+At most 4 bugs were found in each run

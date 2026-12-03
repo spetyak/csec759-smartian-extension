@@ -1,0 +1,1564 @@
+[00:00:00:00] Fuzz target : /home/test/benchmarks/B7/bin/PayrollDisbursement.bin
+[00:00:00:00] Fuzzing starts at 06:03:53
+[00:00:00:00] Time limit : 3600 s
+[*] EVM Code Copy Analysis started.
+[*] EVM Trampoline Analysis started.
+[*] All done in 0.639187 sec.
+[DEBUG] Analyzing constructor @ 0
+Found sload(<0x0, { }, { }>) @ 0x1b
+Found sstore(<0x0, { }, { }>, <T, { }, { CALLER, var_0 }>) @ 0x50
+Found sstore(<0x1, { }, { }>, <0x1176592E000, { }, { }>) @ 0x5d
+Found sload(<0x5, { }, { }>) @ 0x69
+Found sstore(<0x5, { }, { }>, <T, { }, { CALLER, var_5 }>) @ 0x9e
+Found codecopy(<0x0, { }, { }>, _, _), arg# = 0
+constructor: Def = { var_0, var_1, var_5 }, Use = { var_0, var_5 }
+Constructor tainted: { var_0, var_5 }
+[DEBUG] Analyzing frozen(054f7d9c) @ 16f
+Found sload(<0x5, { }, { }>) @ 0x8d9
+frozen(054f7d9c): Def = {  }, Use = { var_5 }
+[DEBUG] Analyzing name(06fdde03) @ 19e
+name(06fdde03): Def = {  }, Use = {  }
+[DEBUG] Analyzing runsRemaining(0c510f82) @ 22e
+Found sload(<0x1, { }, { }>) @ 0x92c
+runsRemaining(0c510f82): Def = {  }, Use = { var_1 }
+[DEBUG] Analyzing headcount(0d4ac0f9) @ 259
+Found sload(<0x4, { }, { }>) @ 0x93e
+headcount(0d4ac0f9): Def = {  }, Use = { var_4 }
+[DEBUG] Analyzing setFinanceController(107d4505) @ 284
+Found sload(<0x0, { }, { }>) @ 0x946
+Found sload(<0x5, { }, { }>) @ 0xab5
+Found sstore(<0x5, { }, { }>, <T, { }, { var_5 }>) @ 0xaea
+setFinanceController(107d4505): (onlyOwner) Def = { var_5 }, Use = { var_0, var_5 }
+[DEBUG] Analyzing departmentSpend(1c3ece6b) @ 2c7
+Found sload(<T, { Sha(*, 0x08) }, { }>) @ 0xb03
+departmentSpend(1c3ece6b): Def = {  }, Use = { map_8 }
+[DEBUG] Analyzing financeController(22fe988d) @ 30c
+Found sload(<0x5, { }, { }>) @ 0xb0c
+financeController(22fe988d): Def = {  }, Use = { var_5 }
+[DEBUG] Analyzing decimals(313ce567) @ 363
+decimals(313ce567): Def = {  }, Use = {  }
+[DEBUG] Analyzing netPaid(3cf2d572) @ 394
+Found sload(<T, { Sha(*, 0x7) }, { }>) @ 0xb46
+netPaid(3cf2d572): Def = {  }, Use = { map_7 }
+[DEBUG] Analyzing payCycle(4070a24e) @ 3eb
+Found sload(<0x0, { }, { }>) @ 0xb53
+Found sload(<0x5, { }, { }>) @ 0xbaa
+Found sload(<0x5, { }, { }>) @ 0xc70
+Found sload(<0x2, { }, { }>) @ 0x10a5
+Found sstore(<0x2, { }, { }>, <T, { }, { var_2 }>) @ 0x10b0
+Found sload(<0x2, { }, { }>) @ 0x10b4
+Found sload(<0x1, { }, { }>) @ 0x10da
+Found sload(<0x1, { }, { }>) @ 0x10f9
+Found sload(<0x1, { }, { }>) @ 0xe16
+Found sstore(<0x1, { }, { }>, <T, { }, { var_1 }>) @ 0xe1d
+Found sload(<T, { Sha(*, 0x7) }, { }>) @ 0xe66
+[LoopStore] payCycle(4070a24e) updates a state variable inside a loop (block @ dfe)
+Found sstore(<T, { Sha(*, 0x7) }, { }>, <T, { }, { map_7 }>) @ 0xeb6
+Found sload(<T, { Sha(*, 0x6) + 0x2 }, { }>) @ 0xf02
+[LoopStore] payCycle(4070a24e) updates a state variable inside a loop (block @ e74)
+Found sstore(<T, { Sha(*, 0x6) + 0x2 }, { }>, <T, { }, { map_6.off_2 }>) @ 0xf55
+Found sload(<T, { Sha(*, 0x6) + 0x3 }, { }>) @ 0xf9c
+Found sstore(<T, { Sha(*, 0x6) + 0x3 }, { }>, <T, { }, { map_6.off_3 }>) @ 0xfa7
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0xff4
+Found sload(<T, { Sha(*, 0x08) }, { }>) @ 0x100f
+Found sstore(<T, { Sha(*, 0x08) }, { }>, <T, { }, { map_8 }>) @ 0x1016
+Found sload(<0x3, { }, { }>) @ 0x1022
+[LoopStore] payCycle(4070a24e) updates a state variable inside a loop (block @ f10)
+Found sstore(<0x3, { }, { }>, <T, { }, { var_3 }>) @ 0x1035
+Found sload(<0x2, { }, { }>) @ 0x1076
+[LoopStore] payCycle(4070a24e) updates a state variable inside a loop (block @ 1030)
+payCycle(4070a24e): (onlyOwner) (loopStore) Def = { map_6.off_2, map_6.off_3, map_7, map_8, var_1, var_2, var_3 }, Use = { map_6, map_6.off_2, map_6.off_3, map_7, map_8, var_0, var_1, var_2, var_3, var_5 }
+  Constants applied to storage values: set [1; 4000000000]
+[DEBUG] Analyzing increaseBudget(49c26fcb) @ 465
+Found sload(<0x0, { }, { }>) @ 0x1107
+Found sload(<0x1, { }, { }>) @ 0x1245
+Found sstore(<0x1, { }, { }>, <T, { }, { var_1 }>) @ 0x1258
+Found sload(<0x1, { }, { }>) @ 0x127e
+increaseBudget(49c26fcb): (onlyOwner) Def = { var_1 }, Use = { var_0, var_1 }
+[DEBUG] Analyzing payOne(4b54cda4) @ 492
+Found sload(<0x0, { }, { }>) @ 0x12a4
+Found sload(<0x5, { }, { }>) @ 0x12fb
+Found sload(<0x5, { }, { }>) @ 0x13c1
+Found sload(<T, { Sha(*, 0x6) + 0x4 }, { }>) @ 0x1486
+Found sload(<0x1, { }, { }>) @ 0x150c
+Found sload(<0x1, { }, { }>) @ 0x158d
+Found sstore(<0x1, { }, { }>, <T, { }, { var_1 }>) @ 0x15a0
+Found sload(<T, { Sha(*, 0x7) }, { }>) @ 0x15e9
+Found sstore(<T, { Sha(*, 0x7) }, { }>, <T, { }, { map_7 }>) @ 0x1639
+Found sload(<T, { Sha(*, 0x6) + 0x2 }, { }>) @ 0x1685
+Found sstore(<T, { Sha(*, 0x6) + 0x2 }, { }>, <T, { }, { map_6.off_2 }>) @ 0x16d8
+Found sload(<T, { Sha(*, 0x6) + 0x3 }, { }>) @ 0x171f
+Found sstore(<T, { Sha(*, 0x6) + 0x3 }, { }>, <T, { }, { map_6.off_3 }>) @ 0x172a
+Found sload(<0x3, { }, { }>) @ 0x1736
+Found sstore(<0x3, { }, { }>, <T, { }, { var_3 }>) @ 0x1749
+Found sload(<0x2, { }, { }>) @ 0x178a
+payOne(4b54cda4): (onlyOwner) Def = { map_6.off_2, map_6.off_3, map_7, var_1, var_3 }, Use = { map_6.off_2, map_6.off_3, map_6.off_4, map_7, var_0, var_1, var_2, var_3, var_5 }
+  Constants applied to storage values: set [1; 4000000000]
+[DEBUG] Analyzing salariesRemaining(61df5d1e) @ 4ed
+Found sload(<0x1, { }, { }>) @ 0x17b9
+salariesRemaining(61df5d1e): Def = {  }, Use = { var_1 }
+[DEBUG] Analyzing addEmployee(63bf0274) @ 518
+Found sload(<0x0, { }, { }>) @ 0x17cd
+Found sload(<T, { Sha(*, 0x6) + 0x4 }, { }>) @ 0x1977
+Found sstore(<T, { Sha(*, 0x6) }, { }>, <_, { }, { }>) @ 0x1a76
+Found sstore(<T, { Sha(*, 0x6) + 0x1 }, { }>, <_, { }, { }>) @ 0x1a80
+Found sstore(<T, { Sha(*, 0x6) + 0x2 }, { }>, <_, { }, { }>) @ 0x1a8a
+Found sstore(<T, { Sha(*, 0x6) + 0x3 }, { }>, <_, { }, { }>) @ 0x1a94
+Found sload(<T, { Sha(*, 0x6) + 0x4 }, { }>) @ 0x1aa5
+Found sstore(<T, { Sha(*, 0x6) + 0x4 }, { }>, <T, { }, { map_6.off_4 }>) @ 0x1ab3
+Found sload(<0x4, { }, { }>) @ 0x1abd
+Found sstore(<0x4, { }, { }>, <T, { }, { var_4 }>) @ 0x1ac8
+addEmployee(63bf0274): (onlyOwner) Def = { map_6, map_6.off_1, map_6.off_2, map_6.off_3, map_6.off_4, var_4 }, Use = { map_6.off_4, var_0, var_4 }
+  Constants applied to storage values: set [1]
+[DEBUG] Analyzing isEmployed(8456b05d) @ 569
+Found sload(<T, { Sha(*, 0x6) + 0x4 }, { }>) @ 0x1b6b
+isEmployed(8456b05d): Def = {  }, Use = { map_6.off_4 }
+[DEBUG] Analyzing owner(8da5cb5b) @ 5c4
+Found sload(<0x0, { }, { }>) @ 0x1b81
+owner(8da5cb5b): Def = {  }, Use = { var_0 }
+[DEBUG] Analyzing MAX_BATCH(950bff9f) @ 61b
+MAX_BATCH(950bff9f): Def = {  }, Use = {  }
+[DEBUG] Analyzing STANDARD_SALARY(9e63c1b4) @ 646
+STANDARD_SALARY(9e63c1b4): Def = {  }, Use = {  }
+[DEBUG] Analyzing freeze(b5bf15e5) @ 671
+Found sload(<0x0, { }, { }>) @ 0x1bb3
+Found sload(<0x5, { }, { }>) @ 0x1c7d
+Found sstore(<0x5, { }, { }>, <T, { }, { var_5 }>) @ 0x1c8b
+freeze(b5bf15e5): (onlyOwner) Def = { var_5 }, Use = { var_0, var_5 }
+[DEBUG] Analyzing totalDisbursed(bf95c78d) @ 6a0
+Found sload(<0x3, { }, { }>) @ 0x1ccd
+totalDisbursed(bf95c78d): Def = {  }, Use = { var_3 }
+[DEBUG] Analyzing INITIAL_BUDGET(cad09b17) @ 6cb
+INITIAL_BUDGET(cad09b17): Def = {  }, Use = {  }
+[DEBUG] Analyzing employees(d0678947) @ 6f6
+Found sload(<T, { Sha(*, 0x6) }, { }>) @ 0x1cf3
+Found sload(<T, { Sha(*, 0x6) + 0x1 }, { }>) @ 0x1cf9
+Found sload(<T, { Sha(*, 0x6) + 0x2 }, { }>) @ 0x1cff
+Found sload(<T, { Sha(*, 0x6) + 0x3 }, { }>) @ 0x1d05
+Found sload(<T, { Sha(*, 0x6) + 0x4 }, { }>) @ 0x1d0e
+employees(d0678947): Def = {  }, Use = { map_6, map_6.off_1, map_6.off_2, map_6.off_3, map_6.off_4 }
+[DEBUG] Analyzing removeEmployee(d108177a) @ 775
+Found sload(<0x0, { }, { }>) @ 0x1d22
+Found sload(<T, { Sha(*, 0x6) + 0x4 }, { }>) @ 0x1e27
+Found sload(<T, { Sha(*, 0x6) + 0x4 }, { }>) @ 0x1ef1
+Found sstore(<T, { Sha(*, 0x6) + 0x4 }, { }>, <T, { }, { map_6.off_4 }>) @ 0x1eff
+Found sload(<0x4, { }, { }>) @ 0x1f06
+Found sstore(<0x4, { }, { }>, <T, { }, { var_4 }>) @ 0x1f12
+removeEmployee(d108177a): (onlyOwner) Def = { map_6.off_4, var_4 }, Use = { map_6.off_4, var_0, var_4 }
+  Constants applied to storage values: set [1]
+[DEBUG] Analyzing payRunCount(db798092) @ 7b8
+Found sload(<0x2, { }, { }>) @ 0x1f5c
+payRunCount(db798092): Def = {  }, Use = { var_2 }
+[DEBUG] Analyzing payrollBudget(df123fab) @ 7e3
+Found sload(<0x1, { }, { }>) @ 0x1f62
+payrollBudget(df123fab): Def = {  }, Use = { var_1 }
+[DEBUG] Analyzing budget(ed01bf29) @ 80e
+Found sload(<0x1, { }, { }>) @ 0x1f6a
+budget(ed01bf29): Def = {  }, Use = { var_1 }
+[DEBUG] Analyzing transferOwnership(f2fde38b) @ 839
+Found sload(<0x0, { }, { }>) @ 0x1f74
+Found sload(<0x0, { }, { }>) @ 0x20f4
+Found sload(<0x0, { }, { }>) @ 0x215d
+Found sstore(<0x0, { }, { }>, <T, { }, { var_0 }>) @ 0x2192
+transferOwnership(f2fde38b): (onlyOwner) Def = { var_0 }, Use = { var_0 }
+[DEBUG] Analyzing paidToDate(f4eace40) @ 87c
+Found sload(<T, { Sha(*, 0x6) + 0x2 }, { }>) @ 0x21db
+paidToDate(f4eace40): Def = {  }, Use = { map_6.off_2 }
+[LoopDepth] payCycle(4070a24e): initial = 1200000000000, delta = 4000000000, 301 iterations
+Pruning out ["freeze(b5bf15e5)"]
+Pruning out ["payCycle(4070a24e)"]
+Pruning out ["payOne(4b54cda4)"]
+Pruning out ["increaseBudget(49c26fcb)"]
+Pruning out ["removeEmployee(d108177a)"]
+(61 candidate sequences)
+["transferOwnership(f2fde38b)"; "transferOwnership(f2fde38b)"]
+["transferOwnership(f2fde38b)"; "setFinanceController(107d4505)"]
+["transferOwnership(f2fde38b)"; "removeEmployee(d108177a)"]
+["transferOwnership(f2fde38b)"; "payOne(4b54cda4)"]
+["transferOwnership(f2fde38b)"; "payCycle(4070a24e)"]
+["transferOwnership(f2fde38b)"; "owner(8da5cb5b)"]
+["transferOwnership(f2fde38b)"; "increaseBudget(49c26fcb)"]
+["transferOwnership(f2fde38b)"; "freeze(b5bf15e5)"]
+["transferOwnership(f2fde38b)"; "addEmployee(63bf0274)"]
+["addEmployee(63bf0274)"; "removeEmployee(d108177a)"; "removeEmployee(d108177a)"]
+["addEmployee(63bf0274)"; "removeEmployee(d108177a)"; "payOne(4b54cda4)"]
+["addEmployee(63bf0274)"; "removeEmployee(d108177a)"; "isEmployed(8456b05d)"]
+["addEmployee(63bf0274)"; "removeEmployee(d108177a)"; "headcount(0d4ac0f9)"]
+["addEmployee(63bf0274)"; "removeEmployee(d108177a)"; "employees(d0678947)"]
+["addEmployee(63bf0274)"; "removeEmployee(d108177a)"; "addEmployee(63bf0274)"]
+["addEmployee(63bf0274)"; "payOne(4b54cda4)"]
+["addEmployee(63bf0274)"; "payCycle(4070a24e)"]
+["addEmployee(63bf0274)"; "paidToDate(f4eace40)"]
+["addEmployee(63bf0274)"; "isEmployed(8456b05d)"]
+["addEmployee(63bf0274)"; "headcount(0d4ac0f9)"]
+["addEmployee(63bf0274)"; "employees(d0678947)"]
+["addEmployee(63bf0274)"; "addEmployee(63bf0274)"]
+["setFinanceController(107d4505)"; "setFinanceController(107d4505)"]
+["setFinanceController(107d4505)"; "payOne(4b54cda4)"]
+["setFinanceController(107d4505)"; "payCycle(4070a24e)"]
+["setFinanceController(107d4505)"; "frozen(054f7d9c)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)";
+ "setFinanceController(107d4505)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payOne(4b54cda4)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "totalDisbursed(bf95c78d)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "salariesRemaining(61df5d1e)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "runsRemaining(0c510f82)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "payrollBudget(df123fab)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "payRunCount(db798092)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "payOne(4b54cda4)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "payCycle(4070a24e)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "paidToDate(f4eace40)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "netPaid(3cf2d572)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "increaseBudget(49c26fcb)"; "salariesRemaining(61df5d1e)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "increaseBudget(49c26fcb)"; "runsRemaining(0c510f82)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "increaseBudget(49c26fcb)"; "payrollBudget(df123fab)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "increaseBudget(49c26fcb)"; "payOne(4b54cda4)"; "totalDisbursed(bf95c78d)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "increaseBudget(49c26fcb)"; "payOne(4b54cda4)"; "salariesRemaining(61df5d1e)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "increaseBudget(49c26fcb)"; "payOne(4b54cda4)"; "runsRemaining(0c510f82)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "increaseBudget(49c26fcb)"; "payOne(4b54cda4)"; "payrollBudget(df123fab)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "increaseBudget(49c26fcb)"; "payOne(4b54cda4)"; "payOne(4b54cda4)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "increaseBudget(49c26fcb)"; "payOne(4b54cda4)"; "payCycle(4070a24e)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "increaseBudget(49c26fcb)"; "payOne(4b54cda4)"; "paidToDate(f4eace40)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "increaseBudget(49c26fcb)"; "payOne(4b54cda4)"; "netPaid(3cf2d572)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "increaseBudget(49c26fcb)"; "payOne(4b54cda4)"; "increaseBudget(49c26fcb)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "increaseBudget(49c26fcb)"; "payOne(4b54cda4)"; "employees(d0678947)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "increaseBudget(49c26fcb)"; "payOne(4b54cda4)"; "budget(ed01bf29)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "increaseBudget(49c26fcb)"; "payCycle(4070a24e)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "increaseBudget(49c26fcb)"; "increaseBudget(49c26fcb)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "increaseBudget(49c26fcb)"; "budget(ed01bf29)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "employees(d0678947)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "departmentSpend(1c3ece6b)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "payCycle(4070a24e)";
+ "budget(ed01bf29)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "frozen(054f7d9c)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)"; "freeze(b5bf15e5)"]
+["setFinanceController(107d4505)"; "freeze(b5bf15e5)";
+ "financeController(22fe988d)"]
+["setFinanceController(107d4505)"; "financeController(22fe988d)"]
+[00:00:00:01] Loop with state update found in payCycle(4070a24e)
+[00:00:00:01]   301 iterations needed: 128-element array x 3 calls
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 5
+[00:00:00:01] Final funcSpecs length: 5
+[00:00:00:01] Final funcSpecs length: 5
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 5
+[00:00:00:01] Final funcSpecs length: 5
+[00:00:00:01] Final funcSpecs length: 5
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Start main fuzzing phase
+[00:00:00:01] [*] Save new seed id-00000_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:01] [*] Save new seed id-00001_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: setFinanceController(107d4505), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:01] [*] Save new seed id-00002_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: removeEmployee(d108177a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:01] [*] Save new seed id-00003_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: payOne(4b54cda4), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00004_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: payCycle(4070a24e), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address[]
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00005_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: owner(8da5cb5b), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00006_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: increaseBudget(49c26fcb), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00007_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: freeze(b5bf15e5), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+
+[00:00:00:02] [*] Save new seed id-00008_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: addEmployee(63bf0274), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : bytes32
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+
+[00:00:00:02] [*] Save new seed id-00009_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+( => TX 3 <= ) Function: frozen(054f7d9c), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: freeze(b5bf15e5), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+
+[00:00:00:02] [*] Save new seed id-00010_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 00080000DB000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00011_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000040000000002009A000000000000000000
+(    TX 2    ) Function: payRunCount(db798092), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00012_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000004000000000000000000000
+( => TX 2 <= ) Function: freeze(b5bf15e5), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 3    ) Function: transferOwnership(f2fde38b), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 4    ) Function: name(06fdde03), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00013_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: MAX_BATCH(950bff9f), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: increaseBudget(49c26fcb), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 3 <= ) Function: departmentSpend(1c3ece6b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bytes32
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 5F
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+(    TX 4    ) Function: owner(8da5cb5b), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00014_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 80640000002D0000007700000000000000000000
+(    TX 2    ) Function: runsRemaining(0c510f82), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00015_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000004040001C00000000003F007F41FDF500
+(    TX 2    ) Function: STANDARD_SALARY(9e63c1b4), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00016_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 DD00000000000000000000004000000000000000
+(    TX 3    ) Function: netPaid(3cf2d572), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+( => TX 4 <= ) Function: paidToDate(f4eace40), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000E20000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00017_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 226CC61B3EAC93CC2CC9D6CB8D61856670D50FAD
+(    TX 2    ) Function: INITIAL_BUDGET(cad09b17), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: payOne(4b54cda4), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 4    ) Function: totalDisbursed(bf95c78d), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00018_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 3    ) Function: payrollBudget(df123fab), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00019_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+(    TX 2    ) Function: paidToDate(f4eace40), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+( => TX 3 <= ) Function: STANDARD_SALARY(9e63c1b4), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: payrollBudget(df123fab), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: decimals(313ce567), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: STANDARD_SALARY(9e63c1b4), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 7    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000004A0000020000FF0006000000000000A800
+
+[00:00:00:02] [*] Save new seed id-00020_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: isEmployed(8456b05d), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 33B808A5AE24C410E8739B5CA2D5EF3931D3E09F
+
+[00:00:00:02] [*] Save new seed id-00021_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: budget(ed01bf29), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: financeController(22fe988d), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 3 <= ) Function: transferOwnership(f2fde38b), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 00B60C0000000000000000000000FFFF00000048
+(    TX 4    ) Function: employees(d0678947), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 6B773032D99FB9AAD6FC267651C446FA7F9301AF
+(    TX 5    ) Function: frozen(054f7d9c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: addEmployee(63bf0274), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 400000000000000000000000008900003F000002
+          Arg2 : bytes32
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+
+[00:00:00:02] Tx#1 found BlockstateDependencyManticore at 1a0d
+[00:00:00:02] [*] Save bug seed id-00000-BD_mant_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: addEmployee(63bf0274), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000C8003A000000000000000000000000000000
+          Arg2 : bytes32
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 01
+                 00
+                 00
+                 00
+                 01
+(    TX 2    ) Function: transferOwnership(f2fde38b), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 73B808A5AE24C410E8739B5CA2D5EF3931D3E09F
+(    TX 3    ) Function: netPaid(3cf2d572), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 4    ) Function: frozen(054f7d9c), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00022_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: addEmployee(63bf0274), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000C8003A000000000000000000000000000000
+          Arg2 : bytes32
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 01
+                 00
+                 00
+                 00
+                 01
+(    TX 2    ) Function: transferOwnership(f2fde38b), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 73B808A5AE24C410E8739B5CA2D5EF3931D3E09F
+(    TX 3    ) Function: netPaid(3cf2d572), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 4    ) Function: frozen(054f7d9c), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00023_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 11773032409FB9AED6FC268151C446FA7F8201AF
+(    TX 2    ) Function: setFinanceController(107d4505), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000001000000000000000000000000000000
+(    TX 3    ) Function: payOne(4b54cda4), From: NormalUser3, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000000000E800000000000D00000000000000
+(    TX 4    ) Function: budget(ed01bf29), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: addEmployee(63bf0274), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : bytes32
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+(    TX 6    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 118A2C2480FF1511A88FB4C00FF48145D23B09E9
+(    TX 7    ) Function: payOne(4b54cda4), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0081000000000000000000040000000000000000
+(    TX 8    ) Function: STANDARD_SALARY(9e63c1b4), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 9    ) Function: headcount(0d4ac0f9), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00024_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: salariesRemaining(61df5d1e), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA05E9FC654A50E8201B619D4F624FDDA
+(    TX 3    ) Function: payrollBudget(df123fab), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00025_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: setFinanceController(107d4505), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000DE00000000005500F4000000000000000000
+(    TX 2    ) Function: transferOwnership(f2fde38b), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000003F000002000000000000000000000000
+
+[00:00:00:04] [*] Save new seed id-00026_00004: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: transferOwnership(f2fde38b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 4000000000000000000000000000000000000000
+(    TX 2    ) Function: removeEmployee(d108177a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+( => TX 3 <= ) Function: INITIAL_BUDGET(cad09b17), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:04] [*] Save new seed id-00027_00004: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: totalDisbursed(bf95c78d), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: payCycle(4070a24e), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address[]
+                 00000000000000FF000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000FA0000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+(    TX 3    ) Function: paidToDate(f4eace40), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 226CC61B3EAC93CC2CC9D6CB8D61856670D50FAD
+(    TX 4    ) Function: payOne(4b54cda4), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 6B773032D99FB9AAD6FC237651C446FA7F9301AF
+
+[00:00:00:04] [*] Save new seed id-00028_00004: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: removeEmployee(d108177a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624DDDA
+( => TX 2 <= ) Function: increaseBudget(49c26fcb), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0800FA0000000000000000000000000000000000000000000000800000000000
+
+[00:00:00:06] [*] Save new seed id-00029_00006: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: freeze(b5bf15e5), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 2    ) Function: frozen(054f7d9c), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: payCycle(4070a24e), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address[]
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000040000000
+                 000000F600000000000000000000000000000000
+
+[00:00:00:10] [*] Save new seed id-00030_00010: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: setFinanceController(107d4505), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: freeze(b5bf15e5), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 3    ) Function: payOne(4b54cda4), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:18] Tx#1 found IntegerBugSFuzz at 21e8
+[00:00:00:18] Tx#1 found IntegerBugMythril at 21e8
+[00:00:00:18] [*] Save bug seed id-00001-IB_myth-IB_sfuzz_00018: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: increaseBudget(49c26fcb), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+(    TX 2    ) Function: addEmployee(63bf0274), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000001100000000000000000000
+          Arg2 : bytes32
+                 00
+                 00
+                 00
+                 3F
+                 00
+                 00
+                 00
+                 00
+                 00
+                 08
+                 00
+                 00
+                 01
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 02
+                 00
+                 00
+                 00
+                 00
+                 00
+(    TX 3    ) Function: transferOwnership(f2fde38b), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 6B7730329F9FB9AAD6FC269951C446FA7F9341AF
+
+[00:00:00:18] [*] Save new seed id-00031_00018: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: increaseBudget(49c26fcb), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+(    TX 2    ) Function: addEmployee(63bf0274), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000001100000000000000000000
+          Arg2 : bytes32
+                 00
+                 00
+                 00
+                 3F
+                 00
+                 00
+                 00
+                 00
+                 00
+                 08
+                 00
+                 00
+                 01
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 02
+                 00
+                 00
+                 00
+                 00
+                 00
+(    TX 3    ) Function: transferOwnership(f2fde38b), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 6B7730329F9FB9AAD6FC269951C446FA7F9341AF
+
+[00:00:02:03] [*] Save new seed id-00032_00123: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: employees(d0678947), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 33B808A5BA24C410E8739B5CA2D5EF3931D3E09F
+(    TX 2    ) Function: STANDARD_SALARY(9e63c1b4), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: departmentSpend(1c3ece6b), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bytes32
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 FF
+                 00
+                 00
+                 01
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 DF
+                 00
+                 00
+                 00
+                 00
+                 00
+(    TX 4    ) Function: addEmployee(63bf0274), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 6B773032D99FB9AAD6FC267651C446FA7F9301AF
+          Arg2 : bytes32
+                 00
+                 00
+                 0D
+                 00
+                 00
+                 00
+                 00
+                 60
+                 00
+                 00
+                 00
+                 00
+                 D9
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 07
+                 00
+(    TX 5    ) Function: payOne(4b54cda4), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 6B773032D99FB9AAD6FC267651C446FA7F9301AF
+(    TX 6    ) Function: INITIAL_BUDGET(cad09b17), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 7 <= ) Function: setFinanceController(107d4505), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 118A2C24808980116E3FB4C00FF48145D23B09E1
+
+[00:00:02:03] [*] Save new seed id-00033_00123: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: employees(d0678947), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: INITIAL_BUDGET(cad09b17), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: addEmployee(63bf0274), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 6B773032D99FB9AAD6FC267651C446FA7F9301AF
+          Arg2 : bytes32
+                 00
+                 00
+                 0D
+                 00
+                 00
+                 00
+                 00
+                 60
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 07
+                 00
+(    TX 4    ) Function: financeController(22fe988d), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: departmentSpend(1c3ece6b), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bytes32
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 01
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+(    TX 6    ) Function: payOne(4b54cda4), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 FB0000007F0000000000000000000000FF810000
+( => TX 7 <= ) Function: name(06fdde03), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 8    ) Function: addEmployee(63bf0274), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 6B773032D99FB9AAD6FC267651C446FA7F9301AF
+          Arg2 : bytes32
+                 00
+                 00
+                 00
+                 00
+                 00
+                 40
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 41
+                 00
+                 A2
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 40
+                 00
+                 00
+                 00
+
+[00:00:02:29] [*] Save new seed id-00034_00149: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: addEmployee(63bf0274), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+          Arg2 : bytes32
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 7F
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+(    TX 2    ) Function: removeEmployee(d108177a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+(    TX 3    ) Function: isEmployed(8456b05d), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 33B808A5AE24C410E873735CA2D5EF3931D3E09F
+(    TX 4    ) Function: isEmployed(8456b05d), From: NormalUser3, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+Fuzzing timeout expired.
+[00:01:00:00] ===== Statistics =====
+[00:01:00:00] Total Executions: 546414
+[00:01:00:00] Deployment failures: 0
+[00:01:00:00] Test Cases: 35
+[00:01:00:00] Covered Edges: 211
+[00:01:00:00] Covered Instructions: 3865
+[00:01:00:00] Covered Def-Use Chains: 27954
+[00:01:00:00] Found Bugs:
+[00:01:00:00]   Assertion Failure: 0
+[00:01:00:00]   Arbitrary Write: 0
+[00:01:00:00]   Block state Dependency: 0
+[00:01:00:00]   Control Hijack: 0
+[00:01:00:00]   Ether Leak: 0
+[00:01:00:00]   Integer Bug: 0
+[00:01:00:00]   Mishandled Exception: 0
+[00:01:00:00]   Multiple Send: 0
+[00:01:00:00]   Reentrancy: 0
+[00:01:00:00]   Suicidal Contract: 0
+[00:01:00:00]   Transaction Origin Use: 0
+[00:01:00:00]   Freezing Ether: 0
+[00:01:00:00]   Requirement Violation: 0
+[00:01:00:00] Done, clean up and exit...

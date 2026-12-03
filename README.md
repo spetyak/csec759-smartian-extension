@@ -81,20 +81,20 @@ docker run hello-world
 
 Using an Ubuntu 20.04 VM with at least 16 GB of storage and Docker 20.10.3 installed, copy the SmartianArtifactChanges.patch file from the environment/ directory of this zip to the base directory of the Smartian-Artifact repo. Once copied there, apply changes to be up to speed with my experiments using:
 ```
-git apply --check SmartianArtifactChanges.patch
-git apply SmartianArtifactChanges.patch
+git apply --check final_smartian_artifact_changes.patch
+git apply final_smartian_artifact_changes.patch
 ```
 
-This will apply the changes made to the Smartian-Artifact repository that were used as part of this evaluation effort. This should include all alterations to experiment scripts and Docker image generation, as well as the inclusion of the B4 benchmark files and directory used to run the control and variant experiments.
+This will apply the changes made to the Smartian-Artifact repository that were used as part of this evaluation effort. This should include all alterations to experiment scripts and Docker image generation, as well as the inclusion of updated benchmark files and scripts.
 
 Additionally, changes were made to the actual Smartian tool logic from the base Smartian repo. Those changes can be applied in the base directory of a clone of that repo at commit badd4ff.
 ```
-git apply --check SmartianToolChanges.patch
-git apply SmartianToolChanges.patch
+git apply --check final_smartian_tool_changes.patch
+git apply final_smartian_tool_changes.patch
 ```
 
 
-Once completed, confirm B1 and B8 contracts are in the benchmarks/ directory:
+Once completed, confirm B1 and B7 contracts are in the benchmarks/ directory:
 ```
 ls benchmarks/
 ```
@@ -125,7 +125,7 @@ No output will be actively printed to the console as it is being redirected to t
 
 Upon completion the script will echo an exit status of 0 and supply the name of the run output directory.
 
-The test.sh script calls test_dfa_impact.sh to perform the testing. Currently test_dfa_impact.sh is configured to run on the B1 benchmark (the larger regression test). To run on the depth-dependent contracts change all occurences of "B1" in the code of the test_dfa_impact.sh script to "B8" and then execute ./test.sh after saving the changes. 
+The test.sh script calls test_dfa_impact.sh to perform the testing. Currently test_dfa_impact.sh is configured to run on the B1 benchmark (the larger regression test). To run on the depth-dependent contracts change all occurences of "B1" in the code of the test_dfa_impact.sh script to "B7" and then execute ./test.sh after saving the changes. 
 
 
 
@@ -165,7 +165,7 @@ python scripts/plot_b1_cve.py final_test_<date+time>/run1/output/result-dfa-impa
 
 ## Runtime Estimate
 
-The test.sh script takes about 58 hours to complete both the baseline and extended fuzzing modes for the B1 benchmark's 58 contracts. For the B8 benchmark (the depth-focused contracts) execution for both modes takes about 10 hours.
+The test.sh script takes about 58 hours to complete both the baseline and extended fuzzing modes for the B1 benchmark's 58 contracts. For the B7 benchmark (the depth-focused contracts) execution for both modes takes about 10 hours.
 
 
 

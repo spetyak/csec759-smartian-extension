@@ -1,0 +1,1529 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/test/tools/Smartian/EVMAnalysis/src/EVMAnalysis.fsproj": {}
+  },
+  "projects": {
+    "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj": {
+      "version": "0.4.0",
+      "restore": {
+        "projectUniqueName": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj",
+        "projectName": "B2R2.BinIR",
+        "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj",
+        "packagesPath": "/home/test/.nuget/packages/",
+        "outputPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/test/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/share/dotnet/sdk/8.0.425/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FParsec": {
+              "target": "Package",
+              "version": "[1.1.1, )",
+              "generatePathProperty": true
+            },
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[8.0.403, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj": {
+      "version": "0.4.0",
+      "restore": {
+        "projectUniqueName": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj",
+        "projectName": "B2R2.Core",
+        "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj",
+        "packagesPath": "/home/test/.nuget/packages/",
+        "outputPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/test/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/share/dotnet/sdk/8.0.425/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[8.0.403, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinFile/B2R2.FrontEnd.BinFile.fsproj": {
+      "version": "0.4.0",
+      "restore": {
+        "projectUniqueName": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinFile/B2R2.FrontEnd.BinFile.fsproj",
+        "projectName": "B2R2.FrontEnd.BinFile",
+        "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinFile/B2R2.FrontEnd.BinFile.fsproj",
+        "packagesPath": "/home/test/.nuget/packages/",
+        "outputPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinFile/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/test/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/share/dotnet/sdk/8.0.425/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/ARM32/B2R2.FrontEnd.BinLifter.ARM32.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/ARM32/B2R2.FrontEnd.BinLifter.ARM32.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/ARM64/B2R2.FrontEnd.BinLifter.ARM64.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/ARM64/B2R2.FrontEnd.BinLifter.ARM64.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/EVM/B2R2.FrontEnd.BinLifter.EVM.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/EVM/B2R2.FrontEnd.BinLifter.EVM.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Intel/B2R2.FrontEnd.BinLifter.Intel.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Intel/B2R2.FrontEnd.BinLifter.Intel.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/MIPS/B2R2.FrontEnd.BinLifter.MIPS.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/MIPS/B2R2.FrontEnd.BinLifter.MIPS.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/TMS320C6000/B2R2.FrontEnd.BinLifter.TMS320C6000.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/TMS320C6000/B2R2.FrontEnd.BinLifter.TMS320C6000.fsproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[8.0.403, )",
+              "generatePathProperty": true
+            },
+            "System.Reflection.Metadata": {
+              "target": "Package",
+              "version": "[5.0.0, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinInterface/B2R2.FrontEnd.BinInterface.fsproj": {
+      "version": "0.4.0",
+      "restore": {
+        "projectUniqueName": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinInterface/B2R2.FrontEnd.BinInterface.fsproj",
+        "projectName": "B2R2.FrontEnd.BinInterface",
+        "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinInterface/B2R2.FrontEnd.BinInterface.fsproj",
+        "packagesPath": "/home/test/.nuget/packages/",
+        "outputPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinInterface/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/test/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/share/dotnet/sdk/8.0.425/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinFile/B2R2.FrontEnd.BinFile.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinFile/B2R2.FrontEnd.BinFile.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/ARM32/B2R2.FrontEnd.BinLifter.ARM32.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/ARM32/B2R2.FrontEnd.BinLifter.ARM32.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/ARM64/B2R2.FrontEnd.BinLifter.ARM64.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/ARM64/B2R2.FrontEnd.BinLifter.ARM64.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/CIL/B2R2.FrontEnd.BinLifter.CIL.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/CIL/B2R2.FrontEnd.BinLifter.CIL.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/EVM/B2R2.FrontEnd.BinLifter.EVM.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/EVM/B2R2.FrontEnd.BinLifter.EVM.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Intel/B2R2.FrontEnd.BinLifter.Intel.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Intel/B2R2.FrontEnd.BinLifter.Intel.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/MIPS/B2R2.FrontEnd.BinLifter.MIPS.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/MIPS/B2R2.FrontEnd.BinLifter.MIPS.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Optimizer/B2R2.FrontEnd.BinLifter.Optimizer.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Optimizer/B2R2.FrontEnd.BinLifter.Optimizer.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/TMS320C6000/B2R2.FrontEnd.BinLifter.TMS320C6000.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/TMS320C6000/B2R2.FrontEnd.BinLifter.TMS320C6000.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/ConcEval/B2R2.MiddleEnd.ConcEval.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/ConcEval/B2R2.MiddleEnd.ConcEval.fsproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[8.0.403, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/ARM32/B2R2.FrontEnd.BinLifter.ARM32.fsproj": {
+      "version": "0.4.0",
+      "restore": {
+        "projectUniqueName": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/ARM32/B2R2.FrontEnd.BinLifter.ARM32.fsproj",
+        "projectName": "B2R2.FrontEnd.BinLifter.ARM32",
+        "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/ARM32/B2R2.FrontEnd.BinLifter.ARM32.fsproj",
+        "packagesPath": "/home/test/.nuget/packages/",
+        "outputPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/ARM32/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/test/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/share/dotnet/sdk/8.0.425/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[8.0.403, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/ARM64/B2R2.FrontEnd.BinLifter.ARM64.fsproj": {
+      "version": "0.4.0",
+      "restore": {
+        "projectUniqueName": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/ARM64/B2R2.FrontEnd.BinLifter.ARM64.fsproj",
+        "projectName": "B2R2.FrontEnd.BinLifter.ARM64",
+        "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/ARM64/B2R2.FrontEnd.BinLifter.ARM64.fsproj",
+        "packagesPath": "/home/test/.nuget/packages/",
+        "outputPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/ARM64/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/test/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/share/dotnet/sdk/8.0.425/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[8.0.403, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/CIL/B2R2.FrontEnd.BinLifter.CIL.fsproj": {
+      "version": "0.4.0",
+      "restore": {
+        "projectUniqueName": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/CIL/B2R2.FrontEnd.BinLifter.CIL.fsproj",
+        "projectName": "B2R2.FrontEnd.BinLifter.CIL",
+        "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/CIL/B2R2.FrontEnd.BinLifter.CIL.fsproj",
+        "packagesPath": "/home/test/.nuget/packages/",
+        "outputPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/CIL/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/test/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/share/dotnet/sdk/8.0.425/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[8.0.403, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj": {
+      "version": "0.4.0",
+      "restore": {
+        "projectUniqueName": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj",
+        "projectName": "B2R2.FrontEnd.BinLifter.Core",
+        "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj",
+        "packagesPath": "/home/test/.nuget/packages/",
+        "outputPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/test/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/share/dotnet/sdk/8.0.425/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[8.0.403, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/EVM/B2R2.FrontEnd.BinLifter.EVM.fsproj": {
+      "version": "0.4.0",
+      "restore": {
+        "projectUniqueName": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/EVM/B2R2.FrontEnd.BinLifter.EVM.fsproj",
+        "projectName": "B2R2.FrontEnd.BinLifter.EVM",
+        "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/EVM/B2R2.FrontEnd.BinLifter.EVM.fsproj",
+        "packagesPath": "/home/test/.nuget/packages/",
+        "outputPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/EVM/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/test/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/share/dotnet/sdk/8.0.425/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[8.0.403, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Intel/B2R2.FrontEnd.BinLifter.Intel.fsproj": {
+      "version": "0.4.0",
+      "restore": {
+        "projectUniqueName": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Intel/B2R2.FrontEnd.BinLifter.Intel.fsproj",
+        "projectName": "B2R2.FrontEnd.BinLifter.Intel",
+        "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Intel/B2R2.FrontEnd.BinLifter.Intel.fsproj",
+        "packagesPath": "/home/test/.nuget/packages/",
+        "outputPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Intel/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/test/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/share/dotnet/sdk/8.0.425/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[8.0.403, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/MIPS/B2R2.FrontEnd.BinLifter.MIPS.fsproj": {
+      "version": "0.4.0",
+      "restore": {
+        "projectUniqueName": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/MIPS/B2R2.FrontEnd.BinLifter.MIPS.fsproj",
+        "projectName": "B2R2.FrontEnd.BinLifter.MIPS",
+        "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/MIPS/B2R2.FrontEnd.BinLifter.MIPS.fsproj",
+        "packagesPath": "/home/test/.nuget/packages/",
+        "outputPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/MIPS/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/test/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/share/dotnet/sdk/8.0.425/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[8.0.403, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Optimizer/B2R2.FrontEnd.BinLifter.Optimizer.fsproj": {
+      "version": "0.4.0",
+      "restore": {
+        "projectUniqueName": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Optimizer/B2R2.FrontEnd.BinLifter.Optimizer.fsproj",
+        "projectName": "B2R2.FrontEnd.BinLifter.Optimizer",
+        "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Optimizer/B2R2.FrontEnd.BinLifter.Optimizer.fsproj",
+        "packagesPath": "/home/test/.nuget/packages/",
+        "outputPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Optimizer/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/test/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/share/dotnet/sdk/8.0.425/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[8.0.403, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/TMS320C6000/B2R2.FrontEnd.BinLifter.TMS320C6000.fsproj": {
+      "version": "0.4.0",
+      "restore": {
+        "projectUniqueName": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/TMS320C6000/B2R2.FrontEnd.BinLifter.TMS320C6000.fsproj",
+        "projectName": "B2R2.FrontEnd.BinLifter.TMS320C6000",
+        "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/TMS320C6000/B2R2.FrontEnd.BinLifter.TMS320C6000.fsproj",
+        "packagesPath": "/home/test/.nuget/packages/",
+        "outputPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/TMS320C6000/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/test/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/share/dotnet/sdk/8.0.425/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[8.0.403, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinEssence/B2R2.MiddleEnd.BinEssence.fsproj": {
+      "version": "0.4.0",
+      "restore": {
+        "projectUniqueName": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinEssence/B2R2.MiddleEnd.BinEssence.fsproj",
+        "projectName": "B2R2.MiddleEnd.BinEssence",
+        "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinEssence/B2R2.MiddleEnd.BinEssence.fsproj",
+        "packagesPath": "/home/test/.nuget/packages/",
+        "outputPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinEssence/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/test/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/share/dotnet/sdk/8.0.425/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinFile/B2R2.FrontEnd.BinFile.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinFile/B2R2.FrontEnd.BinFile.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinInterface/B2R2.FrontEnd.BinInterface.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinInterface/B2R2.FrontEnd.BinInterface.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Optimizer/B2R2.FrontEnd.BinLifter.Optimizer.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Optimizer/B2R2.FrontEnd.BinLifter.Optimizer.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinGraph/B2R2.MiddleEnd.BinGraph.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinGraph/B2R2.MiddleEnd.BinGraph.fsproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[8.0.403, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinGraph/B2R2.MiddleEnd.BinGraph.fsproj": {
+      "version": "0.4.0",
+      "restore": {
+        "projectUniqueName": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinGraph/B2R2.MiddleEnd.BinGraph.fsproj",
+        "projectName": "B2R2.MiddleEnd.BinGraph",
+        "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinGraph/B2R2.MiddleEnd.BinGraph.fsproj",
+        "packagesPath": "/home/test/.nuget/packages/",
+        "outputPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinGraph/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/test/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/share/dotnet/sdk/8.0.425/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinInterface/B2R2.FrontEnd.BinInterface.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinInterface/B2R2.FrontEnd.BinInterface.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/ARM32/B2R2.FrontEnd.BinLifter.ARM32.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/ARM32/B2R2.FrontEnd.BinLifter.ARM32.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/ARM64/B2R2.FrontEnd.BinLifter.ARM64.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/ARM64/B2R2.FrontEnd.BinLifter.ARM64.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Core/B2R2.FrontEnd.BinLifter.Core.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Intel/B2R2.FrontEnd.BinLifter.Intel.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Intel/B2R2.FrontEnd.BinLifter.Intel.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/MIPS/B2R2.FrontEnd.BinLifter.MIPS.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/MIPS/B2R2.FrontEnd.BinLifter.MIPS.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Optimizer/B2R2.FrontEnd.BinLifter.Optimizer.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinLifter/Optimizer/B2R2.FrontEnd.BinLifter.Optimizer.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/ConcEval/B2R2.MiddleEnd.ConcEval.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/ConcEval/B2R2.MiddleEnd.ConcEval.fsproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[8.0.403, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/ConcEval/B2R2.MiddleEnd.ConcEval.fsproj": {
+      "version": "0.4.0",
+      "restore": {
+        "projectUniqueName": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/ConcEval/B2R2.MiddleEnd.ConcEval.fsproj",
+        "projectName": "B2R2.MiddleEnd.ConcEval",
+        "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/ConcEval/B2R2.MiddleEnd.ConcEval.fsproj",
+        "packagesPath": "/home/test/.nuget/packages/",
+        "outputPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/ConcEval/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/test/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/share/dotnet/sdk/8.0.425/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/BinIR/B2R2.BinIR.fsproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[8.0.403, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/DataFlow/B2R2.MiddleEnd.DataFlow.fsproj": {
+      "version": "0.4.0",
+      "restore": {
+        "projectUniqueName": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/DataFlow/B2R2.MiddleEnd.DataFlow.fsproj",
+        "projectName": "B2R2.MiddleEnd.DataFlow",
+        "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/DataFlow/B2R2.MiddleEnd.DataFlow.fsproj",
+        "packagesPath": "/home/test/.nuget/packages/",
+        "outputPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/DataFlow/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/test/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/share/dotnet/sdk/8.0.425/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinEssence/B2R2.MiddleEnd.BinEssence.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinEssence/B2R2.MiddleEnd.BinEssence.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinGraph/B2R2.MiddleEnd.BinGraph.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinGraph/B2R2.MiddleEnd.BinGraph.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/Lens/B2R2.MiddleEnd.Lens.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/Lens/B2R2.MiddleEnd.Lens.fsproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[8.0.403, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/Lens/B2R2.MiddleEnd.Lens.fsproj": {
+      "version": "0.4.0",
+      "restore": {
+        "projectUniqueName": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/Lens/B2R2.MiddleEnd.Lens.fsproj",
+        "projectName": "B2R2.MiddleEnd.Lens",
+        "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/Lens/B2R2.MiddleEnd.Lens.fsproj",
+        "packagesPath": "/home/test/.nuget/packages/",
+        "outputPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/Lens/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/test/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/share/dotnet/sdk/8.0.425/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinEssence/B2R2.MiddleEnd.BinEssence.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinEssence/B2R2.MiddleEnd.BinEssence.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinGraph/B2R2.MiddleEnd.BinGraph.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinGraph/B2R2.MiddleEnd.BinGraph.fsproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[8.0.403, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/Reclaimer/B2R2.MiddleEnd.Reclaimer.fsproj": {
+      "version": "0.4.0",
+      "restore": {
+        "projectUniqueName": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/Reclaimer/B2R2.MiddleEnd.Reclaimer.fsproj",
+        "projectName": "B2R2.MiddleEnd.Reclaimer",
+        "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/Reclaimer/B2R2.MiddleEnd.Reclaimer.fsproj",
+        "packagesPath": "/home/test/.nuget/packages/",
+        "outputPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/Reclaimer/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/test/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/share/dotnet/sdk/8.0.425/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinInterface/B2R2.FrontEnd.BinInterface.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinInterface/B2R2.FrontEnd.BinInterface.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinGraph/B2R2.MiddleEnd.BinGraph.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinGraph/B2R2.MiddleEnd.BinGraph.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/DataFlow/B2R2.MiddleEnd.DataFlow.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/DataFlow/B2R2.MiddleEnd.DataFlow.fsproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[8.0.403, )",
+              "generatePathProperty": true
+            },
+            "FSharp.Data": {
+              "target": "Package",
+              "version": "[4.0.1, )",
+              "generatePathProperty": true
+            },
+            "SHA3Core": {
+              "target": "Package",
+              "version": "[1.0.1, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/test/tools/Smartian/EVMAnalysis/src/EVMAnalysis.fsproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/test/tools/Smartian/EVMAnalysis/src/EVMAnalysis.fsproj",
+        "projectName": "EVMAnalysis",
+        "projectPath": "/home/test/tools/Smartian/EVMAnalysis/src/EVMAnalysis.fsproj",
+        "packagesPath": "/home/test/.nuget/packages/",
+        "outputPath": "/home/test/tools/Smartian/EVMAnalysis/src/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/test/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/share/dotnet/sdk/8.0.425/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/Core/B2R2.Core.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinInterface/B2R2.FrontEnd.BinInterface.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/FrontEnd/BinInterface/B2R2.FrontEnd.BinInterface.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinEssence/B2R2.MiddleEnd.BinEssence.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinEssence/B2R2.MiddleEnd.BinEssence.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinGraph/B2R2.MiddleEnd.BinGraph.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/BinGraph/B2R2.MiddleEnd.BinGraph.fsproj"
+              },
+              "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/Reclaimer/B2R2.MiddleEnd.Reclaimer.fsproj": {
+                "projectPath": "/home/test/tools/Smartian/EVMAnalysis/B2R2/src/MiddleEnd/Reclaimer/B2R2.MiddleEnd.Reclaimer.fsproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[8.0.403, )",
+              "generatePathProperty": true
+            },
+            "FSharp.Data": {
+              "target": "Package",
+              "version": "[4.0.1, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

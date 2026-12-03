@@ -1,0 +1,21 @@
+[*] Executing command 'nproc'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-10706 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-11446 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B8/sol/2018-10706.sol /home/test/benchmarks/B8/bin/2018-10706.bin /home/test/benchmarks/B8/abi/2018-10706.abi Token ''' in container 2018-10706
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B8/sol/2018-11446.sol /home/test/benchmarks/B8/bin/2018-11446.bin /home/test/benchmarks/B8/abi/2018-11446.abi GRX ''' in container 2018-11446
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B8/bin/2018-10706.bin /home/test/benchmarks/B8/abi/2018-10706.abi Token 1' in container 2018-10706
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B8/bin/2018-11446.bin /home/test/benchmarks/B8/abi/2018-11446.abi GRX 1' in container 2018-11446
+[*] Executing command 'docker cp 2018-10706:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B8-smartian-1/2018-10706'
+[*] Executing command 'docker cp 2018-11446:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B8-smartian-1/2018-11446'
+[*] Executing command 'docker kill 2018-10706'
+[*] Executing command 'docker kill 2018-11446'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-13625 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-13836 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B8/sol/2018-13625.sol /home/test/benchmarks/B8/bin/2018-13625.bin /home/test/benchmarks/B8/abi/2018-13625.abi Krown ''' in container 2018-13625
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B8/sol/2018-13836.sol /home/test/benchmarks/B8/bin/2018-13836.bin /home/test/benchmarks/B8/abi/2018-13836.abi RocketCoin ''' in container 2018-13836
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B8/bin/2018-13625.bin /home/test/benchmarks/B8/abi/2018-13625.abi Krown 1' in container 2018-13625
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B8/bin/2018-13836.bin /home/test/benchmarks/B8/abi/2018-13836.abi RocketCoin 1' in container 2018-13836
+[*] Executing command 'docker cp 2018-13625:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B8-smartian-1/2018-13625'
+[*] Executing command 'docker cp 2018-13836:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B8-smartian-1/2018-13836'
+[*] Executing command 'docker kill 2018-13625'
+[*] Executing command 'docker kill 2018-13836'

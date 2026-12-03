@@ -1,0 +1,1330 @@
+[00:00:00:00] Fuzz target : /home/test/benchmarks/B7/bin/SubscriptionBilling.bin
+[00:00:00:00] Fuzzing starts at 07:07:56
+[00:00:00:00] Time limit : 3600 s
+[*] EVM Code Copy Analysis started.
+[*] EVM Trampoline Analysis started.
+[*] All done in 0.616024 sec.
+[DEBUG] Analyzing constructor @ 0
+Found sload(<0x0, { }, { }>) @ 0x1c
+Found sstore(<0x0, { }, { }>, <T, { }, { CALLER, var_0 }>) @ 0x51
+Found sload(<0x1, { }, { }>) @ 0x5d
+Found sstore(<0x1, { }, { }>, <T, { }, { CALLER, var_1 }>) @ 0x92
+Found sstore(<0x2, { }, { }>, <0x0DF8475800, { }, { }>) @ 0x9e
+Found sload(<T, { Sha(*, 0x0A) + 0x4 }, { }>) @ 0x107
+Found sload(<T, { Sha(*, 0x0A) }, { }>) @ 0x219
+Found sstore(<T, { Sha(*, 0x0A) }, { }>, <T, { }, { map_10 }>) @ 0x231
+Found sstore(<T, { Sha(*, 0x0A) + 0x1 }, { }>, <T, { }, { }>) @ 0x23c
+Found sstore(<T, { Sha(*, 0x0A) + 0x2 }, { }>, <0x0, { }, { }>) @ 0x246
+Found sstore(<T, { Sha(*, 0x0A) + 0x3 }, { }>, <0x0, { }, { }>) @ 0x250
+Found sload(<T, { Sha(*, 0x0A) + 0x4 }, { }>) @ 0x261
+Found sstore(<T, { Sha(*, 0x0A) + 0x4 }, { }>, <T, { }, { map_10.off_4 }>) @ 0x26f
+Found sload(<T, { Sha(*, 0x0A) + 0x4 }, { }>) @ 0x281
+Found sstore(<T, { Sha(*, 0x0A) + 0x4 }, { }>, <T, { }, { map_10.off_4 }>) @ 0x28f
+Found sload(<0x09, { }, { }>) @ 0x29c
+Found sstore(<0x09, { }, { }>, <T, { }, { var_9 }>) @ 0x2a0
+Found sload(<T, { Sha(0x09) }, { var_9 }>) @ 0x2c2
+Found sstore(<T, { Sha(0x09) }, { var_9 }>, <T, { }, { CALLER, arr_9 }>) @ 0x2f7
+Found sload(<0x7, { }, { }>) @ 0x2ff
+Found sstore(<0x7, { }, { }>, <T, { }, { var_7 }>) @ 0x30a
+Found sload(<T, { Sha(*, 0x0C) }, { }>) @ 0x334
+Found sstore(<T, { Sha(*, 0x0C) }, { }>, <T, { }, { map_12 }>) @ 0x33f
+Found codecopy(<0x0, { }, { }>, _, _), arg# = 0
+constructor: Def = { arr_9, map_10, map_10.off_1, map_10.off_2, map_10.off_3, map_10.off_4, map_12, var_0, var_1, var_2, var_7, var_9 }, Use = { arr_9, map_10, map_10.off_4, map_12, var_0, var_1, var_7, var_9 }
+  Constants applied to storage values: set [1]
+Constructor tainted: { arr_9, var_0, var_1 }
+[DEBUG] Analyzing creditRemaining(006e81fc) @ 1a5
+Found sload(<0x2, { }, { }>) @ 0x9d9
+creditRemaining(006e81fc): Def = {  }, Use = { var_2 }
+[DEBUG] Analyzing billingPaused(10eb0397) @ 1d0
+Found sload(<0x08, { }, { }>) @ 0x9e4
+billingPaused(10eb0397): Def = {  }, Use = { var_8 }
+[DEBUG] Analyzing invoiceOf(18ca79c2) @ 1ff
+Found sload(<T, { Sha(*, 0x0B) }, { }>) @ 0xa33
+invoiceOf(18ca79c2): Def = {  }, Use = { map_11 }
+[DEBUG] Analyzing planSeats(1cfa1cb2) @ 256
+Found sload(<T, { Sha(*, 0x0C) }, { }>) @ 0xa4f
+planSeats(1cfa1cb2): Def = {  }, Use = { map_12 }
+[DEBUG] Analyzing SPONSOR_CREDIT(1dc11838) @ 29a
+SPONSOR_CREDIT(1dc11838): Def = {  }, Use = {  }
+[DEBUG] Analyzing revenueRecognised(30492d4f) @ 2c5
+Found sload(<0x6, { }, { }>) @ 0xa5e
+revenueRecognised(30492d4f): Def = {  }, Use = { var_6 }
+[DEBUG] Analyzing decimals(313ce567) @ 2f0
+decimals(313ce567): Def = {  }, Use = {  }
+[DEBUG] Analyzing cycleCount(316fda0f) @ 321
+Found sload(<0x4, { }, { }>) @ 0xa69
+cycleCount(316fda0f): Def = {  }, Use = { var_4 }
+[DEBUG] Analyzing creditLine(47195e13) @ 34c
+Found sload(<0x2, { }, { }>) @ 0xa6f
+creditLine(47195e13): Def = {  }, Use = { var_2 }
+[DEBUG] Analyzing pauseBilling(4a2de231) @ 377
+Found sload(<0x0, { }, { }>) @ 0xa77
+Found sload(<0x08, { }, { }>) @ 0xb41
+Found sstore(<0x08, { }, { }>, <T, { }, { var_8 }>) @ 0xb4f
+pauseBilling(4a2de231): (onlyOwner) Def = { var_8 }, Use = { var_0, var_8 }
+[DEBUG] Analyzing subscribers(5745ae28) @ 3a6
+Found sload(<T, { Sha(*, 0x0A) }, { }>) @ 0xbaa
+Found sload(<T, { Sha(*, 0x0A) + 0x1 }, { }>) @ 0xbba
+Found sload(<T, { Sha(*, 0x0A) + 0x2 }, { }>) @ 0xbc0
+Found sload(<T, { Sha(*, 0x0A) + 0x3 }, { }>) @ 0xbc6
+Found sload(<T, { Sha(*, 0x0A) + 0x4 }, { }>) @ 0xbcf
+Found sload(<T, { Sha(*, 0x0A) + 0x4 }, { }>) @ 0xbe2
+subscribers(5745ae28): Def = {  }, Use = { map_10, map_10.off_1, map_10.off_2, map_10.off_3, map_10.off_4 }
+[DEBUG] Analyzing setSponsor(59753fb1) @ 436
+Found sload(<0x1, { }, { }>) @ 0xbf7
+Found sload(<0x1, { }, { }>) @ 0xd66
+Found sstore(<0x1, { }, { }>, <T, { }, { var_1 }>) @ 0xd9b
+setSponsor(59753fb1): (onlyOwner) Def = { var_1 }, Use = { var_1 }
+[DEBUG] Analyzing settleInvoice(5b94446c) @ 479
+Found sload(<T, { Sha(*, 0x0B) }, { }>) @ 0xe58
+Found sload(<T, { Sha(*, 0x0B) }, { }>) @ 0xf13
+Found sstore(<T, { Sha(*, 0x0B) }, { }>, <T, { }, { map_11 }>) @ 0xf63
+Found sload(<T, { Sha(*, 0x0B) }, { }>) @ 0xfa4
+settleInvoice(5b94446c): Def = { map_11 }, Use = { map_11 }
+[DEBUG] Analyzing SEAT_PRICE(660df536) @ 4ba
+SEAT_PRICE(660df536): Def = {  }, Use = {  }
+[DEBUG] Analyzing seatsRemaining(71b3257f) @ 4e5
+Found sload(<0x2, { }, { }>) @ 0xfbd
+seatsRemaining(71b3257f): Def = {  }, Use = { var_2 }
+[DEBUG] Analyzing unsubscribe(7262561c) @ 510
+Found sload(<0x0, { }, { }>) @ 0xfd1
+Found sload(<T, { Sha(*, 0x0A) + 0x4 }, { }>) @ 0x10d6
+Found sload(<T, { Sha(*, 0x0A) + 0x4 }, { }>) @ 0x11a0
+Found sstore(<T, { Sha(*, 0x0A) + 0x4 }, { }>, <T, { }, { map_10.off_4 }>) @ 0x11ae
+Found sload(<0x7, { }, { }>) @ 0x11b5
+Found sstore(<0x7, { }, { }>, <T, { }, { var_7 }>) @ 0x11c1
+Found sload(<T, { Sha(*, 0x0A) }, { }>) @ 0x120c
+Found sload(<T, { Sha(*, 0x0C) }, { }>) @ 0x1239
+Found sstore(<T, { Sha(*, 0x0C) }, { }>, <T, { }, { map_12 }>) @ 0x1245
+unsubscribe(7262561c): (onlyOwner) Def = { map_10.off_4, map_12, var_7 }, Use = { map_10, map_10.off_4, map_12, var_0, var_7 }
+  Constants applied to storage values: set [1]
+[DEBUG] Analyzing sponsor(77c93662) @ 553
+Found sload(<0x1, { }, { }>) @ 0x1292
+sponsor(77c93662): Def = {  }, Use = { var_1 }
+[DEBUG] Analyzing subscriberList(83c2eaba) @ 5aa
+Found sload(<0x09, { }, { }>) @ 0x12b7
+Found sload(<T, { Sha(0x09) }, { }>) @ 0x12d0
+subscriberList(83c2eaba): Def = {  }, Use = { arr_9, var_9 }
+[DEBUG] Analyzing BILLING_BATCH(89e6bee4) @ 617
+BILLING_BATCH(89e6bee4): Def = {  }, Use = {  }
+[DEBUG] Analyzing cyclesRemaining(8dda779b) @ 642
+Found sload(<0x2, { }, { }>) @ 0x1302
+cyclesRemaining(8dda779b): Def = {  }, Use = { var_2 }
+[DEBUG] Analyzing isActive(9f8a13d7) @ 66d
+Found sload(<T, { Sha(*, 0x0A) + 0x4 }, { }>) @ 0x1359
+Found sload(<T, { Sha(*, 0x0A) + 0x4 }, { }>) @ 0x13b0
+isActive(9f8a13d7): Def = {  }, Use = { map_10.off_4 }
+[DEBUG] Analyzing serviceName(9fdc7bc4) @ 6c8
+serviceName(9fdc7bc4): Def = {  }, Use = {  }
+[DEBUG] Analyzing invoicesIssued(b00d9d1f) @ 758
+Found sload(<0x5, { }, { }>) @ 0x13ff
+invoicesIssued(b00d9d1f): Def = {  }, Use = { var_5 }
+[DEBUG] Analyzing GRACE_PERIOD(c1a287e2) @ 783
+GRACE_PERIOD(c1a287e2): Def = {  }, Use = {  }
+[DEBUG] Analyzing suspend(c8422a6b) @ 7ae
+Found sload(<0x0, { }, { }>) @ 0x140e
+Found sload(<T, { Sha(*, 0x0A) + 0x4 }, { }>) @ 0x1513
+Found sload(<T, { Sha(*, 0x0A) + 0x4 }, { }>) @ 0x15dc
+Found sstore(<T, { Sha(*, 0x0A) + 0x4 }, { }>, <T, { }, { map_10.off_4 }>) @ 0x15ea
+suspend(c8422a6b): (onlyOwner) Def = { map_10.off_4 }, Use = { map_10.off_4, var_0 }
+[DEBUG] Analyzing chargeDueSubscribers(c9b010ec) @ 7fd
+Found sload(<0x0, { }, { }>) @ 0x15f9
+Found sload(<0x08, { }, { }>) @ 0x16be
+Found sload(<0x09, { }, { }>) @ 0x1743
+Found sload(<0x4, { }, { }>) @ 0x1a65
+Found sstore(<0x4, { }, { }>, <T, { }, { var_4 }>) @ 0x1a70
+Found sload(<0x4, { }, { }>) @ 0x1a74
+Found sload(<0x2, { }, { }>) @ 0x1a9a
+Found sload(<0x2, { }, { }>) @ 0x1ab9
+Found sload(<0x09, { }, { }>) @ 0x17cd
+Found sload(<0x3, { }, { }>) @ 0x17d2
+Found sload(<0x09, { }, { }>) @ 0x17de
+Found sload(<T, { Sha(0x09) }, { var_3, var_9 }>) @ 0x17f6
+Found sload(<0x2, { }, { }>) @ 0x1821
+Found sstore(<0x2, { }, { }>, <T, { }, { var_2 }>) @ 0x1828
+Found sload(<T, { Sha(*, 0x0B) }, { }>) @ 0x1871
+[LoopStore] chargeDueSubscribers(c9b010ec) updates a state variable inside a loop (block @ 17e8)
+Found sstore(<T, { Sha(*, 0x0B) }, { }>, <T, { }, { map_11 }>) @ 0x18c1
+Found sload(<T, { Sha(*, 0x0A) + 0x3 }, { }>) @ 0x190d
+[LoopStore] chargeDueSubscribers(c9b010ec) updates a state variable inside a loop (block @ 187f)
+Found sstore(<T, { Sha(*, 0x0A) + 0x3 }, { }>, <T, { }, { map_10.off_3 }>) @ 0x1960
+Found sload(<T, { Sha(*, 0x0A) + 0x2 }, { }>) @ 0x19a7
+Found sstore(<T, { Sha(*, 0x0A) + 0x2 }, { }>, <T, { }, { map_10.off_2 }>) @ 0x19b2
+Found sload(<0x6, { }, { }>) @ 0x19be
+[LoopStore] chargeDueSubscribers(c9b010ec) updates a state variable inside a loop (block @ 191b)
+Found sstore(<0x6, { }, { }>, <T, { }, { var_6 }>) @ 0x19d1
+Found sload(<0x5, { }, { }>) @ 0x19d8
+Found sstore(<0x5, { }, { }>, <T, { }, { var_5 }>) @ 0x19e3
+Found sload(<0x3, { }, { }>) @ 0x19ea
+Found sstore(<0x3, { }, { }>, <T, { }, { var_3 }>) @ 0x19f5
+Found sload(<0x4, { }, { }>) @ 0x1a36
+[LoopStore] chargeDueSubscribers(c9b010ec) updates a state variable inside a loop (block @ 19cc)
+chargeDueSubscribers(c9b010ec): (onlyOwner) (loopStore) Def = { map_10.off_2, map_10.off_3, map_11, var_2, var_3, var_4, var_5, var_6 }, Use = { arr_9, map_10.off_2, map_10.off_3, map_11, var_0, var_2, var_3, var_4, var_5, var_6, var_8, var_9 }
+  Constants applied to storage values: set [1; 50000000]
+[DEBUG] Analyzing topUpCredit(d3e28771) @ 828
+Found sload(<0x1, { }, { }>) @ 0x1ac6
+Found sload(<0x2, { }, { }>) @ 0x1c04
+Found sstore(<0x2, { }, { }>, <T, { }, { var_2 }>) @ 0x1c17
+Found sload(<0x2, { }, { }>) @ 0x1c3d
+topUpCredit(d3e28771): (onlyOwner) Def = { var_2 }, Use = { var_1, var_2 }
+[DEBUG] Analyzing subscribe(dce69665) @ 855
+Found sload(<0x0, { }, { }>) @ 0x1c61
+Found sload(<T, { Sha(*, 0x0A) + 0x4 }, { }>) @ 0x1f7e
+Found sload(<T, { Sha(*, 0x0A) }, { }>) @ 0x208e
+Found sstore(<T, { Sha(*, 0x0A) }, { }>, <_, { }, { map_10 }>) @ 0x20a5
+Found sstore(<T, { Sha(*, 0x0A) + 0x1 }, { }>, <_, { }, { }>) @ 0x20b0
+Found sstore(<T, { Sha(*, 0x0A) + 0x2 }, { }>, <_, { }, { }>) @ 0x20ba
+Found sstore(<T, { Sha(*, 0x0A) + 0x3 }, { }>, <_, { }, { }>) @ 0x20c4
+Found sload(<T, { Sha(*, 0x0A) + 0x4 }, { }>) @ 0x20d5
+Found sstore(<T, { Sha(*, 0x0A) + 0x4 }, { }>, <T, { }, { map_10.off_4 }>) @ 0x20e3
+Found sload(<T, { Sha(*, 0x0A) + 0x4 }, { }>) @ 0x20f5
+Found sstore(<T, { Sha(*, 0x0A) + 0x4 }, { }>, <T, { }, { map_10.off_4 }>) @ 0x2103
+Found sload(<0x09, { }, { }>) @ 0x2110
+Found sstore(<0x09, { }, { }>, <T, { }, { var_9 }>) @ 0x2114
+Found sload(<T, { Sha(0x09) }, { var_9 }>) @ 0x2136
+Found sstore(<T, { Sha(0x09) }, { var_9 }>, <T, { }, { arr_9 }>) @ 0x216b
+Found sload(<0x7, { }, { }>) @ 0x2173
+Found sstore(<0x7, { }, { }>, <T, { }, { var_7 }>) @ 0x217e
+Found sload(<T, { Sha(*, 0x0C) }, { }>) @ 0x21a7
+Found sstore(<T, { Sha(*, 0x0C) }, { }>, <T, { }, { map_12 }>) @ 0x21b2
+subscribe(dce69665): (onlyOwner) Def = { arr_9, map_10, map_10.off_1, map_10.off_2, map_10.off_3, map_10.off_4, map_12, var_7, var_9 }, Use = { arr_9, map_10, map_10.off_4, map_12, var_0, var_7, var_9 }
+  Constants applied to storage values: set [1]
+[DEBUG] Analyzing billingCursor(e430d0b7) @ 8a5
+Found sload(<0x3, { }, { }>) @ 0x1dd6
+billingCursor(e430d0b7): Def = {  }, Use = { var_3 }
+[DEBUG] Analyzing billingRobot(eadd94e7) @ 8d0
+Found sload(<0x0, { }, { }>) @ 0x1dde
+billingRobot(eadd94e7): Def = {  }, Use = { var_0 }
+[DEBUG] Analyzing subscriberCount(ef352bbe) @ 927
+Found sload(<0x7, { }, { }>) @ 0x1e01
+subscriberCount(ef352bbe): Def = {  }, Use = { var_7 }
+[DEBUG] Analyzing listLength(fb6f049f) @ 952
+Found sload(<0x09, { }, { }>) @ 0x1e0a
+listLength(fb6f049f): Def = {  }, Use = { var_9 }
+[DEBUG] Analyzing outstandingInvoice(fbe6cbb7) @ 97d
+Found sload(<T, { Sha(*, 0x0B) }, { }>) @ 0x1e26
+outstandingInvoice(fbe6cbb7): Def = {  }, Use = { map_11 }
+[LoopDepth] chargeDueSubscribers(c9b010ec): initial = 60000000000, delta = 50000000, 1201 iterations
+Pruning out ["chargeDueSubscribers(c9b010ec)"]
+Pruning out ["settleInvoice(5b94446c)"]
+Pruning out ["topUpCredit(d3e28771)"]
+Pruning out ["subscribe(dce69665)"]
+Pruning out ["suspend(c8422a6b)"]
+(47 candidate sequences)
+["unsubscribe(7262561c)"; "unsubscribe(7262561c)"]
+["unsubscribe(7262561c)"; "suspend(c8422a6b)"]
+["unsubscribe(7262561c)"; "subscribers(5745ae28)"]
+["unsubscribe(7262561c)"; "subscriberCount(ef352bbe)"]
+["unsubscribe(7262561c)"; "subscribe(dce69665)"; "unsubscribe(7262561c)"]
+["unsubscribe(7262561c)"; "subscribe(dce69665)"; "suspend(c8422a6b)";
+ "unsubscribe(7262561c)"]
+["unsubscribe(7262561c)"; "subscribe(dce69665)"; "suspend(c8422a6b)";
+ "suspend(c8422a6b)"]
+["unsubscribe(7262561c)"; "subscribe(dce69665)"; "suspend(c8422a6b)";
+ "subscribers(5745ae28)"]
+["unsubscribe(7262561c)"; "subscribe(dce69665)"; "suspend(c8422a6b)";
+ "subscribe(dce69665)"]
+["unsubscribe(7262561c)"; "subscribe(dce69665)"; "suspend(c8422a6b)";
+ "isActive(9f8a13d7)"]
+["unsubscribe(7262561c)"; "subscribe(dce69665)"; "subscribers(5745ae28)"]
+["unsubscribe(7262561c)"; "subscribe(dce69665)"; "subscriberList(83c2eaba)"]
+["unsubscribe(7262561c)"; "subscribe(dce69665)"; "subscriberCount(ef352bbe)"]
+["unsubscribe(7262561c)"; "subscribe(dce69665)"; "subscribe(dce69665)"]
+["unsubscribe(7262561c)"; "subscribe(dce69665)"; "planSeats(1cfa1cb2)"]
+["unsubscribe(7262561c)"; "subscribe(dce69665)"; "listLength(fb6f049f)"]
+["unsubscribe(7262561c)"; "subscribe(dce69665)"; "isActive(9f8a13d7)"]
+["unsubscribe(7262561c)"; "subscribe(dce69665)";
+ "chargeDueSubscribers(c9b010ec)"]
+["unsubscribe(7262561c)"; "planSeats(1cfa1cb2)"]
+["unsubscribe(7262561c)"; "isActive(9f8a13d7)"]
+["setSponsor(59753fb1)"; "topUpCredit(d3e28771)"]
+["setSponsor(59753fb1)"; "sponsor(77c93662)"]
+["setSponsor(59753fb1)"; "setSponsor(59753fb1)"]
+["pauseBilling(4a2de231)"; "pauseBilling(4a2de231)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "topUpCredit(d3e28771)"; "topUpCredit(d3e28771)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "topUpCredit(d3e28771)"; "seatsRemaining(71b3257f)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "topUpCredit(d3e28771)"; "cyclesRemaining(8dda779b)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "topUpCredit(d3e28771)"; "creditRemaining(006e81fc)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "topUpCredit(d3e28771)"; "creditLine(47195e13)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "topUpCredit(d3e28771)"; "chargeDueSubscribers(c9b010ec)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "subscribers(5745ae28)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "settleInvoice(5b94446c)"; "settleInvoice(5b94446c)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "settleInvoice(5b94446c)"; "outstandingInvoice(fbe6cbb7)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "settleInvoice(5b94446c)"; "invoiceOf(18ca79c2)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "settleInvoice(5b94446c)"; "chargeDueSubscribers(c9b010ec)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "seatsRemaining(71b3257f)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "revenueRecognised(30492d4f)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "outstandingInvoice(fbe6cbb7)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "invoicesIssued(b00d9d1f)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "invoiceOf(18ca79c2)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "cyclesRemaining(8dda779b)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "cycleCount(316fda0f)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "creditRemaining(006e81fc)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "creditLine(47195e13)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "chargeDueSubscribers(c9b010ec)"]
+["pauseBilling(4a2de231)"; "chargeDueSubscribers(c9b010ec)";
+ "billingCursor(e430d0b7)"]
+["pauseBilling(4a2de231)"; "billingPaused(10eb0397)"]
+[00:00:00:01] Loop with state update found in chargeDueSubscribers(c9b010ec)
+[00:00:00:01]   1201 iterations needed: 128-element array x 10 calls
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Start main fuzzing phase
+[00:00:00:01] Tx#1 found BlockstateDependencyManticore at 1a6
+[00:00:00:01] [*] Save bug seed id-00000-BD_mant_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:01] [*] Save new seed id-00000_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:01] [*] Save new seed id-00001_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: suspend(c8422a6b), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : bool
+                 00
+
+[00:00:00:01] [*] Save new seed id-00002_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: subscribers(5745ae28), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00003_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: subscriberCount(ef352bbe), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00004_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: subscribe(dce69665), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint8
+                 00
+(    TX 3    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00005_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: subscribe(dce69665), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint8
+                 00
+(    TX 3    ) Function: suspend(c8422a6b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : bool
+                 00
+(    TX 4    ) Function: isActive(9f8a13d7), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00006_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: unsubscribe(7262561c), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00007_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: BILLING_BATCH(89e6bee4), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00008_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: creditRemaining(006e81fc), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00009_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unsubscribe(7262561c), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24812EDBA056B7C654A50E8201B63AD4F624FD00
+(    TX 2    ) Function: invoiceOf(18ca79c2), From: NormalUser3, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00010_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: pauseBilling(4a2de231), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 74
+
+[00:00:00:03] [*] Save new seed id-00011_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 118A2C24808934116E6AB4C00FF48145D23B09E1
+(    TX 2    ) Function: cyclesRemaining(8dda779b), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: billingCursor(e430d0b7), From: NormalUser3, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: creditRemaining(006e81fc), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00012_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000043000000000000
+(    TX 2    ) Function: planSeats(1cfa1cb2), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint8
+                 00
+(    TX 3    ) Function: GRACE_PERIOD(c1a287e2), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] Tx#1 found AssertionFailure at 12c0
+[00:00:00:03] [*] Save bug seed id-00001-AF_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: subscriberList(83c2eaba), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 7FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF8EFFFFFFFFFFFFFF
+
+[00:00:00:03] [*] Save new seed id-00013_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: subscriberList(83c2eaba), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 7FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF8EFFFFFFFFFFFFFF
+
+[00:00:00:03] [*] Save new seed id-00014_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 00000000000000000000000000002B0000000000
+(    TX 2    ) Function: pauseBilling(4a2de231), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 3    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00015_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: cycleCount(316fda0f), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: unsubscribe(7262561c), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E2601B619D4D624FDDA
+(    TX 3    ) Function: SPONSOR_CREDIT(1dc11838), From: NormalUser2, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 4 <= ) Function: topUpCredit(d3e28771), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: cycleCount(316fda0f), From: NormalUser3, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: listLength(fb6f049f), From: NormalUser1, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 7    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0001000000008100000D00000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00016_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000000000000000000000000000E400000000
+(    TX 2    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 118A2C24808934116E6AB4C00FF48145D23B09E1
+(    TX 3    ) Function: subscriberList(83c2eaba), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000007F00000000000000000000000000000000000000
+(    TX 4    ) Function: decimals(313ce567), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00017_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: billingRobot(eadd94e7), From: NormalUser1, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: unsubscribe(7262561c), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 3    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 226CC61B3EAC93CC2CC9D6CB8D61856670D50FAD
+
+[00:00:00:03] [*] Save new seed id-00018_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000410000000000
+(    TX 2    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 3    ) Function: invoicesIssued(b00d9d1f), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00019_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: SEAT_PRICE(660df536), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 2 <= ) Function: decimals(313ce567), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00020_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: seatsRemaining(71b3257f), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: suspend(c8422a6b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000001D000000000000000000000000000000
+          Arg2 : bool
+                 00
+
+[00:00:00:03] [*] Save new seed id-00021_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unsubscribe(7262561c), From: NormalUser1, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C674A50E8201B619D4F624FDDA
+(    TX 2    ) Function: outstandingInvoice(fbe6cbb7), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 226CC61B3EAC93CC2CC9D6CB8D61856670D50FAD
+(    TX 3    ) Function: revenueRecognised(30492d4f), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: BILLING_BATCH(89e6bee4), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00022_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: unsubscribe(7262561c), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 33B808A5AE24C410E8739B5CA2D5EF5B31D3E09F
+(    TX 2    ) Function: sponsor(77c93662), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00023_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: chargeDueSubscribers(c9b010ec), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 00000000000000000000000000000000000000FF
+
+[00:00:00:03] [*] Save new seed id-00024_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 020000009900000000000000FE00000000000000
+(    TX 2    ) Function: creditLine(47195e13), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: BILLING_BATCH(89e6bee4), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: subscriberCount(ef352bbe), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: serviceName(9fdc7bc4), From: NormalUser3, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00025_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 2    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+( => TX 3 <= ) Function: isActive(9f8a13d7), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 4    ) Function: setSponsor(59753fb1), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00026_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: billingPaused(10eb0397), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 2 <= ) Function: seatsRemaining(71b3257f), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: creditLine(47195e13), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00027_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: topUpCredit(d3e28771), From: NormalUser1, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 7FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF40FF
+(    TX 2    ) Function: sponsor(77c93662), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00028_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: creditLine(47195e13), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0042000000000000000000000000814100000000
+(    TX 3    ) Function: SPONSOR_CREDIT(1dc11838), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: setSponsor(59753fb1), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 ED00000000000000000000000000007F00EC0000
+( => TX 5 <= ) Function: unsubscribe(7262561c), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00029_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: billingRobot(eadd94e7), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: isActive(9f8a13d7), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000002000000000000000
+( => TX 3 <= ) Function: settleInvoice(5b94446c), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000040000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: GRACE_PERIOD(c1a287e2), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: invoicesIssued(b00d9d1f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00030_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: chargeDueSubscribers(c9b010ec), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: subscribe(dce69665), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 226CC61B3EAC93CC2CC9D6CB8D61856670D50FAD
+          Arg2 : uint8
+                 E1
+(    TX 3    ) Function: setSponsor(59753fb1), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00031_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+(    TX 2    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 6B773032D99FB9AAD6FC267651C446FA7F9301AF
+(    TX 3    ) Function: billingCursor(e430d0b7), From: NormalUser1, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: billingRobot(eadd94e7), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00032_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 226CC61B3EAC93CC34C9D6BD8D41856670D50FF8
+(    TX 2    ) Function: suspend(c8422a6b), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000F700000000000000000000000000050000
+          Arg2 : bool
+                 88
+(    TX 3    ) Function: settleInvoice(5b94446c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 40000000003F000000000000C800000000000000000000000000000000000001
+( => TX 4 <= ) Function: pauseBilling(4a2de231), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 41
+(    TX 5    ) Function: suspend(c8422a6b), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000800000000E6D1FD000000
+          Arg2 : bool
+                 00
+
+[00:00:00:04] [*] Save new seed id-00033_00004: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: suspend(c8422a6b), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 007FB80000000000000000004000000000AB0000
+          Arg2 : bool
+                 80
+(    TX 2    ) Function: subscriberList(83c2eaba), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000200000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: setSponsor(59753fb1), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 4    ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000010000000000000000
+(    TX 5    ) Function: SEAT_PRICE(660df536), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:04] [*] Save new seed id-00034_00004: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: subscriberList(83c2eaba), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:04] [*] Save new seed id-00035_00004: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000020000000000000000000000000000000300
+(    TX 2    ) Function: settleInvoice(5b94446c), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: SPONSOR_CREDIT(1dc11838), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: suspend(c8422a6b), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000004100000000
+          Arg2 : bool
+                 D3
+
+[00:00:00:05] [*] Save new seed id-00036_00005: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: creditRemaining(006e81fc), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: subscribe(dce69665), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint8
+                 80
+(    TX 3    ) Function: unsubscribe(7262561c), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 33B808A5AEFFC410E8739B5CA2D5EF398193E09F
+( => TX 4 <= ) Function: topUpCredit(d3e28771), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 8000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:05] Tx#2 found BlockstateDependencyManticore at 201b
+[00:00:00:05] [*] Save bug seed id-00002-BD_mant_00005: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: revenueRecognised(30492d4f), From: NormalUser3, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 2 <= ) Function: subscribe(dce69665), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000064000000
+          Arg2 : uint8
+                 00
+
+[00:00:00:05] [*] Save new seed id-00037_00005: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: revenueRecognised(30492d4f), From: NormalUser3, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 2 <= ) Function: subscribe(dce69665), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000064000000
+          Arg2 : uint8
+                 00
+
+[00:00:00:06] Tx#2 found AssertionFailure at 2014
+[00:00:00:06] [*] Save bug seed id-00003-AF_00006: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 226C461B3EAC93CC2CC9D6CB8D61856670D50FAD
+(    TX 2    ) Function: subscribe(dce69665), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000E000000000000000000008000000000000
+          Arg2 : uint8
+                 3F
+
+[00:00:00:06] [*] Save new seed id-00038_00006: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 226C461B3EAC93CC2CC9D6CB8D61856670D50FAD
+(    TX 2    ) Function: subscribe(dce69665), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000E000000000000000000008000000000000
+          Arg2 : uint8
+                 3F
+
+[00:00:00:07] [*] Save new seed id-00039_00007: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: subscribers(5745ae28), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0010000040000000000000000000000000000000
+(    TX 2    ) Function: subscribe(dce69665), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+          Arg2 : uint8
+                 81
+( => TX 3 <= ) Function: unsubscribe(7262561c), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 118A4124804134116E4AB4C00FF47F45D23B09E1
+(    TX 4    ) Function: subscriberCount(ef352bbe), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:07] [*] Save new seed id-00040_00007: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: subscribe(dce69665), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : uint8
+                 00
+( => TX 2 <= ) Function: unsubscribe(7262561c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 FF00000000000000000000E24100000000000000
+(    TX 3    ) Function: setSponsor(59753fb1), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 4    ) Function: suspend(c8422a6b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+          Arg2 : bool
+                 00
+
+[00:00:00:13] [*] Save new seed id-00041_00013: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: pauseBilling(4a2de231), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 2    ) Function: chargeDueSubscribers(c9b010ec), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: topUpCredit(d3e28771), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: topUpCredit(d3e28771), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:14] [*] Save new seed id-00042_00014: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: unsubscribe(7262561c), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 018A2C24808934116E6AB4C00FF48145D23A09E1
+(    TX 2    ) Function: suspend(c8422a6b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 6B773032D99FB9AAD6FC267651C446FA7F9301AF
+          Arg2 : bool
+                 00
+( => TX 3 <= ) Function: serviceName(9fdc7bc4), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: sponsor(77c93662), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: isActive(9f8a13d7), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 24CD2EDBA056B7C654A50E8201B619D4F624FDDA
+
+[00:00:00:14] [*] Save new seed id-00043_00014: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: invoicesIssued(b00d9d1f), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: subscribers(5745ae28), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000005800
+(    TX 3    ) Function: subscribe(dce69665), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 33B808A5AE24C410E8739B5CA2D5EF3931D3E09F
+          Arg2 : uint8
+                 A7
+(    TX 4    ) Function: chargeDueSubscribers(c9b010ec), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: GRACE_PERIOD(c1a287e2), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:17] Tx#1 found IntegerBugSFuzz at 1eb4
+[00:00:00:17] Tx#1 found IntegerBugMythril at 1eb4
+[00:00:00:17] [*] Save bug seed id-00004-IB_myth-IB_sfuzz_00017: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: topUpCredit(d3e28771), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+
+[00:00:00:17] [*] Save new seed id-00044_00017: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: topUpCredit(d3e28771), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+
+[00:00:00:27] [*] Save new seed id-00045_00027: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: pauseBilling(4a2de231), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 02
+(    TX 2    ) Function: chargeDueSubscribers(c9b010ec), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: settleInvoice(5b94446c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000001
+(    TX 4    ) Function: revenueRecognised(30492d4f), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: settleInvoice(5b94446c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+Fuzzing timeout expired.
+[00:01:00:00] ===== Statistics =====
+[00:01:00:00] Total Executions: 1237695
+[00:01:00:00] Deployment failures: 0
+[00:01:00:00] Test Cases: 46
+[00:01:00:00] Covered Edges: 244
+[00:01:00:00] Covered Instructions: 4232
+[00:01:00:00] Covered Def-Use Chains: 65831
+[00:01:00:00] Found Bugs:
+[00:01:00:00]   Assertion Failure: 2
+[00:01:00:00]   Arbitrary Write: 0
+[00:01:00:00]   Block state Dependency: 0
+[00:01:00:00]   Control Hijack: 0
+[00:01:00:00]   Ether Leak: 0
+[00:01:00:00]   Integer Bug: 0
+[00:01:00:00]   Mishandled Exception: 0
+[00:01:00:00]   Multiple Send: 0
+[00:01:00:00]   Reentrancy: 0
+[00:01:00:00]   Suicidal Contract: 0
+[00:01:00:00]   Transaction Origin Use: 0
+[00:01:00:00]   Freezing Ether: 0
+[00:01:00:00]   Requirement Violation: 0
+[00:01:00:00] Done, clean up and exit...

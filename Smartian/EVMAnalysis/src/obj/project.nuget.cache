@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "AIXCeKIatSg=",
+  "success": true,
+  "projectFilePath": "/home/test/tools/Smartian/EVMAnalysis/src/EVMAnalysis.fsproj",
+  "expectedPackageFiles": [
+    "/home/test/.nuget/packages/fparsec/1.1.1/fparsec.1.1.1.nupkg.sha512",
+    "/home/test/.nuget/packages/fsharp.core/8.0.403/fsharp.core.8.0.403.nupkg.sha512",
+    "/home/test/.nuget/packages/fsharp.data/4.0.1/fsharp.data.4.0.1.nupkg.sha512",
+    "/home/test/.nuget/packages/sha3core/1.0.1/sha3core.1.0.1.nupkg.sha512",
+    "/home/test/.nuget/packages/system.reflection.metadata/5.0.0/system.reflection.metadata.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

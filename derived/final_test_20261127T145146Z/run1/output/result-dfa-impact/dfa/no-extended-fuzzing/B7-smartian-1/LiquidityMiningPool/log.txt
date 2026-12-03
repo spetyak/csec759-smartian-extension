@@ -1,0 +1,1871 @@
+[00:00:00:00] Fuzz target : /home/test/benchmarks/B7/bin/LiquidityMiningPool.bin
+[00:00:00:00] Fuzzing starts at 06:03:53
+[00:00:00:00] Time limit : 3600 s
+[*] EVM Code Copy Analysis started.
+[*] EVM Trampoline Analysis started.
+[*] All done in 0.763758 sec.
+[DEBUG] Analyzing constructor @ 0
+Found sload(<0x0, { }, { }>) @ 0x1b
+Found sstore(<0x0, { }, { }>, <T, { }, { CALLER, var_0 }>) @ 0x50
+Found sload(<0x6, { }, { }>) @ 0xab
+Found sstore(<0x6, { }, { }>, <T, { }, { var_6 }>) @ 0xaf
+Found sstore(<T, { Sha(0x6) }, { var_6 }>, <0x534F4C2D45544800000000000000000000000000000000000000000000000000, { }, { }>) @ 0xe0
+Found sstore(<T, { Sha(0x6) + 0x1 }, { var_6 }>, <0x3E8, { }, { }>) @ 0xea
+Found sstore(<T, { Sha(0x6) + 0x2 }, { var_6 }>, <0x0, { }, { }>) @ 0xf4
+Found sstore(<T, { Sha(0x6) + 0x3 }, { var_6 }>, <T, { }, { }>) @ 0xfe
+Found sload(<T, { Sha(0x6) + 0x4 }, { var_6 }>) @ 0x10f
+Found sstore(<T, { Sha(0x6) + 0x4 }, { var_6 }>, <T, { }, { arr_6.off_4 }>) @ 0x11d
+Found sstore(<0x1, { }, { }>, <0x1, { }, { }>) @ 0x127
+Found sstore(<T, { Sha(*, 0x7) }, { }>, <0x54B40B1F852BDA000000, { }, { }>) @ 0x149
+Found codecopy(<0x0, { }, { }>, _, _), arg# = 0
+constructor: Def = { arr_6, arr_6.off_1, arr_6.off_2, arr_6.off_3, arr_6.off_4, map_7, var_0, var_1, var_6 }, Use = { arr_6.off_4, var_0, var_6 }
+  Constants stored into state variables: set [1]
+  Constants applied to storage values: set [1; 2; 3; 4; 5]
+Constructor tainted: { var_0 }
+[DEBUG] Analyzing setBlocked(000af2a1) @ 19a
+Found sload(<0x0, { }, { }>) @ 0x9f1
+Found sload(<T, { Sha(*, 0x0B) }, { }>) @ 0xaf8
+Found sstore(<T, { Sha(*, 0x0B) }, { }>, <T, { }, { map_11 }>) @ 0xb06
+setBlocked(000af2a1): (onlyOwner) Def = { map_11 }, Use = { map_11, var_0 }
+[DEBUG] Analyzing GENESIS_EMISSION(05d67b73) @ 1e9
+GENESIS_EMISSION(05d67b73): Def = {  }, Use = {  }
+[DEBUG] Analyzing name(06fdde03) @ 214
+name(06fdde03): Def = {  }, Use = {  }
+[DEBUG] Analyzing budgetOf(1e5ef1f8) @ 2a4
+Found sload(<T, { Sha(*, 0x7) }, { }>) @ 0xb68
+budgetOf(1e5ef1f8): Def = {  }, Use = { map_7 }
+[DEBUG] Analyzing REWARD_PER_STAKER(1ed28607) @ 2e5
+REWARD_PER_STAKER(1ed28607): Def = {  }, Use = {  }
+[DEBUG] Analyzing decimals(313ce567) @ 310
+decimals(313ce567): Def = {  }, Use = {  }
+[DEBUG] Analyzing stakeOf(31c85986) @ 341
+Found sload(<T, { Sha(... (Sha(*, 0x08)) ...) + ? }, { }>) @ 0xba3
+stakeOf(31c85986): Def = {  }, Use = { map_8 }
+[DEBUG] Analyzing harvestCount(34c1d46c) @ 3a2
+Found sload(<0x2, { }, { }>) @ 0xba9
+harvestCount(34c1d46c): Def = {  }, Use = { var_2 }
+[DEBUG] Analyzing closePool(37de615f) @ 3cd
+Found sload(<0x0, { }, { }>) @ 0xbb1
+Found sload(<0x6, { }, { }>) @ 0xc74
+Found sload(<0x6, { }, { }>) @ 0xcf3
+Found sload(<T, { Sha(0x6) + 0x4 }, { }>) @ 0xd16
+Found sstore(<T, { Sha(0x6) + 0x4 }, { }>, <T, { }, { arr_6.off_4 }>) @ 0xd24
+closePool(37de615f): (onlyOwner) Def = { arr_6.off_4 }, Use = { arr_6.off_4, var_0, var_6 }
+[DEBUG] Analyzing claim(4e71d92d) @ 3fa
+Found sload(<T, { Sha(*, 0x09) }, { }>) @ 0xd6b
+Found sstore(<T, { Sha(*, 0x09) }, { }>, <0x0, { }, { }>) @ 0xe29
+Found sload(<T, { Sha(*, 0x0A) }, { }>) @ 0xe6e
+Found sstore(<T, { Sha(*, 0x0A) }, { }>, <T, { }, { map_10, map_9 }>) @ 0xebe
+claim(4e71d92d): Def = { map_10, map_9 }, Use = { map_10, map_9 }
+[DEBUG] Analyzing harvestOwn(56031de6) @ 425
+Found sload(<0x5, { }, { }>) @ 0xece
+Found sload(<0x6, { }, { }>) @ 0xf51
+Found sload(<T, { Sha(... (Sha(*, 0x08)) ...) + ? }, { }>) @ 0x101c
+Found sload(<T, { Sha(*, 0x7) }, { }>) @ 0x10af
+Found sload(<T, { Sha(*, 0x7) }, { }>) @ 0x1146
+Found sstore(<T, { Sha(*, 0x7) }, { }>, <T, { }, { map_7 }>) @ 0x116a
+Found sload(<T, { Sha(*, 0x09) }, { }>) @ 0x11b8
+Found sstore(<T, { Sha(*, 0x09) }, { }>, <T, { }, { map_9 }>) @ 0x1208
+Found sload(<0x3, { }, { }>) @ 0x1219
+Found sstore(<0x3, { }, { }>, <T, { }, { var_3 }>) @ 0x122c
+Found sload(<T, { Sha(*, 0x09) }, { }>) @ 0x12c5
+harvestOwn(56031de6): Def = { map_7, map_9, var_3 }, Use = { map_7, map_8, map_9, var_3, var_5, var_6 }
+  Constants applied to storage values: set [500000000000000000000]
+[DEBUG] Analyzing governance(5aa6e675) @ 466
+Found sload(<0x0, { }, { }>) @ 0x12d1
+governance(5aa6e675): Def = {  }, Use = { var_0 }
+[DEBUG] Analyzing emissionBudget(60a8113f) @ 4bd
+Found sload(<T, { Sha(*, 0x7) }, { }>) @ 0x1306
+emissionBudget(60a8113f): Def = {  }, Use = { map_7 }
+[DEBUG] Analyzing emergencyStop(63a599a4) @ 4fe
+Found sload(<0x5, { }, { }>) @ 0x130f
+emergencyStop(63a599a4): Def = {  }, Use = { var_5 }
+[DEBUG] Analyzing stakedBy(7a99422b) @ 52d
+Found sload(<T, { Sha(... (Sha(*, 0x08)) ...) + ? }, { }>) @ 0x136f
+stakedBy(7a99422b): Def = {  }, Use = { map_8 }
+[DEBUG] Analyzing stake(7b0472f0) @ 58e
+Found sload(<0x5, { }, { }>) @ 0x137d
+Found sload(<0x6, { }, { }>) @ 0x1400
+Found sload(<0x6, { }, { }>) @ 0x147d
+Found sload(<T, { Sha(0x6) + 0x4 }, { }>) @ 0x149c
+Found sload(<T, { Sha(*, 0x0B) }, { }>) @ 0x15dd
+Found sload(<T, { Sha(... (Sha(*, 0x08)) ...) + ? }, { }>) @ 0x16b1
+Found sstore(<T, { Sha(... (Sha(*, 0x08)) ...) + ? }, { }>, <T, { }, { map_8 }>) @ 0x1712
+Found sload(<0x6, { }, { }>) @ 0x171c
+Found sload(<T, { Sha(0x6) + 0x2 }, { }>) @ 0x1738
+Found sload(<0x6, { }, { }>) @ 0x174b
+Found sstore(<T, { Sha(0x6) + 0x2 }, { }>, <T, { }, { arr_6.off_2 }>) @ 0x1769
+Found sload(<0x4, { }, { }>) @ 0x1771
+Found sstore(<0x4, { }, { }>, <T, { }, { var_4 }>) @ 0x1784
+stake(7b0472f0): Def = { arr_6.off_2, map_8, var_4 }, Use = { arr_6.off_2, arr_6.off_4, map_11, map_8, var_4, var_5, var_6 }
+[DEBUG] Analyzing topUpBudget(86d2970a) @ 5c5
+Found sload(<0x0, { }, { }>) @ 0x17dd
+Found sload(<0x6, { }, { }>) @ 0x18a0
+Found sload(<T, { Sha(*, 0x7) }, { }>) @ 0x19a8
+Found sstore(<T, { Sha(*, 0x7) }, { }>, <T, { }, { map_7 }>) @ 0x19cc
+Found sload(<T, { Sha(*, 0x7) }, { }>) @ 0x1a04
+topUpBudget(86d2970a): (onlyOwner) Def = { map_7 }, Use = { map_7, var_0, var_6 }
+[DEBUG] Analyzing addPool(902abf67) @ 5fc
+Found sload(<0x0, { }, { }>) @ 0x1a29
+Found sload(<0x6, { }, { }>) @ 0x1b98
+Found sstore(<0x6, { }, { }>, <T, { }, { var_6 }>) @ 0x1b9c
+Found sstore(<T, { Sha(0x6) }, { var_6 }>, <_, { }, { }>) @ 0x1bcd
+Found sstore(<T, { Sha(0x6) + 0x1 }, { var_6 }>, <_, { }, { }>) @ 0x1bd7
+Found sstore(<T, { Sha(0x6) + 0x2 }, { var_6 }>, <_, { }, { }>) @ 0x1be1
+Found sstore(<T, { Sha(0x6) + 0x3 }, { var_6 }>, <_, { }, { }>) @ 0x1beb
+Found sload(<T, { Sha(0x6) + 0x4 }, { var_6 }>) @ 0x1bfc
+Found sstore(<T, { Sha(0x6) + 0x4 }, { var_6 }>, <T, { }, { arr_6.off_4 }>) @ 0x1c0a
+Found sload(<0x1, { }, { }>) @ 0x1c16
+Found sstore(<T, { Sha(*, 0x7) }, { }>, <T, { }, { }>) @ 0x1c27
+Found sload(<0x1, { }, { }>) @ 0x1c2b
+Found sload(<0x1, { }, { }>) @ 0x1c78
+Found sstore(<0x1, { }, { }>, <T, { }, { var_1 }>) @ 0x1c83
+addPool(902abf67): (onlyOwner) Def = { arr_6, arr_6.off_1, arr_6.off_2, arr_6.off_3, arr_6.off_4, map_7, var_1, var_6 }, Use = { arr_6.off_4, var_0, var_1, var_6 }
+  Constants applied to storage values: set [1; 2; 3; 4; 5]
+[DEBUG] Analyzing unstake(9e2c8a5b) @ 641
+Found sload(<0x5, { }, { }>) @ 0x1c8f
+Found sload(<0x6, { }, { }>) @ 0x1d12
+Found sload(<T, { Sha(... (Sha(*, 0x08)) ...) + ? }, { }>) @ 0x1ddb
+Found sload(<T, { Sha(... (Sha(*, 0x08)) ...) + ? }, { }>) @ 0x1ea7
+Found sstore(<T, { Sha(... (Sha(*, 0x08)) ...) + ? }, { }>, <T, { }, { map_8 }>) @ 0x1f08
+Found sload(<0x6, { }, { }>) @ 0x1f12
+Found sload(<T, { Sha(0x6) + 0x2 }, { }>) @ 0x1f2e
+Found sload(<0x6, { }, { }>) @ 0x1f41
+Found sstore(<T, { Sha(0x6) + 0x2 }, { }>, <T, { }, { arr_6.off_2 }>) @ 0x1f5f
+Found sload(<0x4, { }, { }>) @ 0x1f67
+Found sstore(<0x4, { }, { }>, <T, { }, { var_4 }>) @ 0x1f7a
+unstake(9e2c8a5b): Def = { arr_6.off_2, map_8, var_4 }, Use = { arr_6.off_2, map_8, var_4, var_5, var_6 }
+[DEBUG] Analyzing pools(ac4afa38) @ 678
+Found sload(<0x6, { }, { }>) @ 0x1fd3
+Found sload(<T, { Sha(0x6) }, { }>) @ 0x1ff6
+Found sload(<T, { Sha(0x6) + 0x1 }, { }>) @ 0x1ffc
+Found sload(<T, { Sha(0x6) + 0x2 }, { }>) @ 0x2002
+Found sload(<T, { Sha(0x6) + 0x3 }, { }>) @ 0x2008
+Found sload(<T, { Sha(0x6) + 0x4 }, { }>) @ 0x2011
+pools(ac4afa38): Def = {  }, Use = { arr_6, arr_6.off_1, arr_6.off_2, arr_6.off_3, arr_6.off_4, var_6 }
+[DEBUG] Analyzing GENESIS_POOL(baa13c29) @ 6e1
+GENESIS_POOL(baa13c29): Def = {  }, Use = {  }
+[DEBUG] Analyzing stop(c15a483f) @ 70c
+Found sload(<0x0, { }, { }>) @ 0x202a
+Found sload(<0x5, { }, { }>) @ 0x20f4
+Found sstore(<0x5, { }, { }>, <T, { }, { var_5 }>) @ 0x2102
+stop(c15a483f): (onlyOwner) Def = { var_5 }, Use = { var_0, var_5 }
+[DEBUG] Analyzing MIN_STAKE(cb1c2b5c) @ 73b
+MIN_STAKE(cb1c2b5c): Def = {  }, Use = {  }
+[DEBUG] Analyzing harvestFor(d710951a) @ 766
+Found sload(<0x0, { }, { }>) @ 0x2157
+Found sload(<0x5, { }, { }>) @ 0x221c
+Found sload(<0x6, { }, { }>) @ 0x24a7
+Found sstore(<T, { Sha(0x6) + 0x3 }, { }>, <T, { }, { }>) @ 0x24c5
+Found sload(<T, { Sha(*, 0x7) }, { }>) @ 0x24da
+Found sload(<T, { Sha(*, 0x7) }, { }>) @ 0x235e
+Found sstore(<T, { Sha(*, 0x7) }, { }>, <T, { }, { map_7 }>) @ 0x2365
+Found sload(<T, { Sha(*, 0x09) }, { }>) @ 0x23b3
+[LoopStore] harvestFor(d710951a) updates a state variable inside a loop (block @ 2330)
+Found sstore(<T, { Sha(*, 0x09) }, { }>, <T, { }, { map_9 }>) @ 0x2403
+Found sload(<0x3, { }, { }>) @ 0x2414
+[LoopStore] harvestFor(d710951a) updates a state variable inside a loop (block @ 23c1)
+Found sstore(<0x3, { }, { }>, <T, { }, { var_3 }>) @ 0x2427
+Found sload(<0x2, { }, { }>) @ 0x242e
+Found sstore(<0x2, { }, { }>, <T, { }, { var_2 }>) @ 0x2439
+[LoopStore] harvestFor(d710951a) updates a state variable inside a loop (block @ 2422)
+harvestFor(d710951a): (onlyOwner) (loopStore) Def = { arr_6.off_3, map_7, map_9, var_2, var_3 }, Use = { map_7, map_9, var_0, var_2, var_3, var_5, var_6 }
+  Constants applied to storage values: set [1; 500000000000000000000]
+[DEBUG] Analyzing harvestsRemaining(d722cee7) @ 7e0
+Found sload(<T, { Sha(*, 0x7) }, { }>) @ 0x2503
+harvestsRemaining(d722cee7): Def = {  }, Use = { map_7 }
+[DEBUG] Analyzing totalEmitted(df0244b1) @ 80b
+Found sload(<0x3, { }, { }>) @ 0x2515
+totalEmitted(df0244b1): Def = {  }, Use = { var_3 }
+[DEBUG] Analyzing blocklist(e5c7160b) @ 836
+Found sload(<T, { Sha(*, 0x0B) }, { }>) @ 0x252b
+blocklist(e5c7160b): Def = {  }, Use = { map_11 }
+[DEBUG] Analyzing totalValueLocked(ec18154e) @ 891
+Found sload(<0x4, { }, { }>) @ 0x253b
+totalValueLocked(ec18154e): Def = {  }, Use = { var_4 }
+[DEBUG] Analyzing pendingReward(f40f0f52) @ 8bc
+Found sload(<T, { Sha(*, 0x09) }, { }>) @ 0x2553
+pendingReward(f40f0f52): Def = {  }, Use = { map_9 }
+[DEBUG] Analyzing pendingOf(f44136a1) @ 913
+Found sload(<T, { Sha(*, 0x09) }, { }>) @ 0x2598
+pendingOf(f44136a1): Def = {  }, Use = { map_9 }
+[DEBUG] Analyzing poolCount(f525cb68) @ 96a
+Found sload(<0x1, { }, { }>) @ 0x25a2
+poolCount(f525cb68): Def = {  }, Use = { var_1 }
+[DEBUG] Analyzing harvestedTotal(f8ffa7a8) @ 995
+Found sload(<T, { Sha(*, 0x0A) }, { }>) @ 0x25ba
+harvestedTotal(f8ffa7a8): Def = {  }, Use = { map_10 }
+[LoopDepth] harvestFor(d710951a): initial = 37682073103749778122022999456146872441148128420935490117995195671233091862528, delta = 500000000000000000000, 16384 iterations (capped)
+Pruning out ["stake(7b0472f0)"]
+Pruning out ["harvestOwn(56031de6)"]
+Pruning out ["unstake(9e2c8a5b)"]
+Pruning out ["claim(4e71d92d)"]
+Pruning out ["harvestFor(d710951a)"]
+Pruning out ["topUpBudget(86d2970a)"]
+Pruning out ["addPool(902abf67)"]
+(66 candidate sequences)
+["stop(c15a483f)"; "unstake(9e2c8a5b)"]
+["stop(c15a483f)"; "stop(c15a483f)"]
+["stop(c15a483f)"; "stake(7b0472f0)"]
+["stop(c15a483f)"; "harvestOwn(56031de6)"]
+["stop(c15a483f)"; "harvestFor(d710951a)"]
+["stop(c15a483f)"; "emergencyStop(63a599a4)"]
+["closePool(37de615f)"; "stake(7b0472f0)"]
+["closePool(37de615f)"; "pools(ac4afa38)"]
+["closePool(37de615f)"; "closePool(37de615f)"]
+["closePool(37de615f)"; "addPool(902abf67)"; "unstake(9e2c8a5b)"]
+["closePool(37de615f)"; "addPool(902abf67)"; "topUpBudget(86d2970a)"]
+["closePool(37de615f)"; "addPool(902abf67)"; "stake(7b0472f0)"]
+["closePool(37de615f)"; "addPool(902abf67)"; "pools(ac4afa38)"]
+["closePool(37de615f)"; "addPool(902abf67)"; "poolCount(f525cb68)"]
+["closePool(37de615f)"; "addPool(902abf67)"; "harvestsRemaining(d722cee7)"]
+["closePool(37de615f)"; "addPool(902abf67)"; "harvestOwn(56031de6)"]
+["closePool(37de615f)"; "addPool(902abf67)"; "harvestFor(d710951a)"]
+["closePool(37de615f)"; "addPool(902abf67)"; "emissionBudget(60a8113f)"]
+["closePool(37de615f)"; "addPool(902abf67)"; "closePool(37de615f)"]
+["closePool(37de615f)"; "addPool(902abf67)"; "budgetOf(1e5ef1f8)"]
+["closePool(37de615f)"; "addPool(902abf67)"; "addPool(902abf67)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "unstake(9e2c8a5b)";
+ "unstake(9e2c8a5b)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "unstake(9e2c8a5b)";
+ "totalValueLocked(ec18154e)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "unstake(9e2c8a5b)";
+ "stakedBy(7a99422b)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "unstake(9e2c8a5b)";
+ "stakeOf(31c85986)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "unstake(9e2c8a5b)";
+ "stake(7b0472f0)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "unstake(9e2c8a5b)";
+ "pools(ac4afa38)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "unstake(9e2c8a5b)";
+ "harvestOwn(56031de6)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "totalValueLocked(ec18154e)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "stakedBy(7a99422b)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "stakeOf(31c85986)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "stake(7b0472f0)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "pools(ac4afa38)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "totalEmitted(df0244b1)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "topUpBudget(86d2970a)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "pendingReward(f40f0f52)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "pendingOf(f44136a1)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "harvestsRemaining(d722cee7)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "harvestOwn(56031de6)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "harvestFor(d710951a)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "emissionBudget(60a8113f)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "pendingReward(f40f0f52)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "pendingOf(f44136a1)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "harvestedTotal(f8ffa7a8)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "harvestOwn(56031de6)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "harvestFor(d710951a)"; "totalEmitted(df0244b1)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "harvestFor(d710951a)"; "topUpBudget(86d2970a)";
+ "topUpBudget(86d2970a)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "harvestFor(d710951a)"; "topUpBudget(86d2970a)";
+ "harvestsRemaining(d722cee7)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "harvestFor(d710951a)"; "topUpBudget(86d2970a)";
+ "harvestOwn(56031de6)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "harvestFor(d710951a)"; "topUpBudget(86d2970a)";
+ "harvestFor(d710951a)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "harvestFor(d710951a)"; "topUpBudget(86d2970a)";
+ "emissionBudget(60a8113f)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "harvestFor(d710951a)"; "topUpBudget(86d2970a)";
+ "budgetOf(1e5ef1f8)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "harvestFor(d710951a)"; "pools(ac4afa38)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "harvestFor(d710951a)"; "pendingReward(f40f0f52)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "harvestFor(d710951a)"; "pendingOf(f44136a1)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "harvestFor(d710951a)"; "harvestsRemaining(d722cee7)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "harvestFor(d710951a)"; "harvestOwn(56031de6)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "harvestFor(d710951a)"; "harvestFor(d710951a)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "harvestFor(d710951a)"; "harvestCount(34c1d46c)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "harvestFor(d710951a)"; "emissionBudget(60a8113f)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "harvestFor(d710951a)"; "claim(4e71d92d)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "harvestFor(d710951a)"; "budgetOf(1e5ef1f8)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "claim(4e71d92d)"; "claim(4e71d92d)"]
+["setBlocked(000af2a1)"; "stake(7b0472f0)"; "harvestOwn(56031de6)";
+ "budgetOf(1e5ef1f8)"]
+["setBlocked(000af2a1)"; "setBlocked(000af2a1)"]
+["setBlocked(000af2a1)"; "blocklist(e5c7160b)"]
+[00:00:00:01] Loop with state update found in harvestFor(d710951a)
+[00:00:00:01]   16384 iterations needed: 128-element array x 128 calls
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 3
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 5
+[00:00:00:01] Final funcSpecs length: 5
+[00:00:00:01] Final funcSpecs length: 5
+[00:00:00:01] Final funcSpecs length: 5
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 7
+[00:00:00:01] Final funcSpecs length: 7
+[00:00:00:01] Final funcSpecs length: 7
+[00:00:00:01] Final funcSpecs length: 7
+[00:00:00:01] Final funcSpecs length: 7
+[00:00:00:01] Final funcSpecs length: 7
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 6
+[00:00:00:01] Final funcSpecs length: 5
+[00:00:00:01] Final funcSpecs length: 4
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Final funcSpecs length: 2
+[00:00:00:01] Start main fuzzing phase
+[00:00:00:01] Tx#1 found BlockstateDependencyManticore at 99
+[00:00:00:01] [*] Save bug seed id-00000-BD_mant_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 2    ) Function: unstake(9e2c8a5b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:01] [*] Save new seed id-00000_00001: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 2    ) Function: unstake(9e2c8a5b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00001_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 2    ) Function: stake(7b0472f0), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00002_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 2    ) Function: harvestOwn(56031de6), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00003_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 2    ) Function: harvestFor(d710951a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address[]
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00004_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 2    ) Function: emergencyStop(63a599a4), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00005_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: closePool(37de615f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: stake(7b0472f0), From: NormalUser3, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00006_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: closePool(37de615f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: pools(ac4afa38), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00007_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: closePool(37de615f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: addPool(902abf67), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bytes32
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg3 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: unstake(9e2c8a5b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00008_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 41
+(    TX 2    ) Function: unstake(9e2c8a5b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: MIN_STAKE(cb1c2b5c), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00009_00002: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 2    ) Function: GENESIS_EMISSION(05d67b73), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: unstake(9e2c8a5b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:02] Tx#3 found BlockstateDependencyManticore at 24a1
+[00:00:00:02] [*] Save bug seed id-00001-BD_mant_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: stop(c15a483f), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 41
+(    TX 2    ) Function: unstake(9e2c8a5b), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000008000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: harvestFor(d710951a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address[]
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+
+[00:00:00:02] [*] Save new seed id-00010_00002: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: stop(c15a483f), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 41
+(    TX 2    ) Function: unstake(9e2c8a5b), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000008000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: harvestFor(d710951a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address[]
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00011_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 DA
+(    TX 2    ) Function: unstake(9e2c8a5b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000010004700000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000001C0000000000000000000000007F
+(    TX 3    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 4    ) Function: stakeOf(31c85986), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : address
+                 0000000000000000000800000000410000000000
+(    TX 5    ) Function: harvestFor(d710951a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address[]
+                 0000000000000000000000000000000000000000
+                 118A2C24808934116E6AB4C00FF48145D23B09E1
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+(    TX 6    ) Function: pendingReward(f40f0f52), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+(    TX 7    ) Function: stakeOf(31c85986), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000004003400000000000000000000000000000000000000080000
+          Arg2 : address
+                 00000000000000000000000000F1000000000000
+
+[00:00:00:03] [*] Save new seed id-00012_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: decimals(313ce567), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+
+[00:00:00:03] [*] Save new seed id-00013_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 2    ) Function: unstake(9e2c8a5b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 3 <= ) Function: poolCount(f525cb68), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00014_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: name(06fdde03), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: unstake(9e2c8a5b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 000000000000000000000000000000F600000000000000000000000000000000
+          Arg2 : uint256
+                 8000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00015_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 2    ) Function: setBlocked(000af2a1), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000087
+          Arg2 : bool
+                 00
+
+[00:00:00:03] [*] Save new seed id-00016_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: emissionBudget(60a8113f), From: NormalUser3, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000800000E7000000000000F200000000000000
+
+[00:00:00:03] [*] Save new seed id-00017_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: totalValueLocked(ec18154e), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: harvestOwn(56031de6), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: harvestedTotal(f8ffa7a8), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00018_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+( => TX 2 <= ) Function: poolCount(f525cb68), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: unstake(9e2c8a5b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000008000000000000000000000000
+(    TX 4    ) Function: claim(4e71d92d), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00019_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: stop(c15a483f), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 EF
+(    TX 2    ) Function: unstake(9e2c8a5b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000015000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00020_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: stop(c15a483f), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 2    ) Function: unstake(9e2c8a5b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00021_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: harvestsRemaining(d722cee7), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 77
+
+[00:00:00:03] [*] Save new seed id-00022_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: harvestOwn(56031de6), From: NormalUser1, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000004003F00000000000000
+(    TX 2    ) Function: unstake(9e2c8a5b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 97000000000080000000000000000000000000000000000000EC000000000000
+          Arg2 : uint256
+                 00000000007B00FFFA000000000000040000000060000000000000003F000000
+(    TX 3    ) Function: pendingReward(f40f0f52), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000004100000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00023_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: pendingOf(f44136a1), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 6B773032D99FB900D6FC267651C446FA7F9301AF
+
+[00:00:00:03] Tx#2 found AssertionFailure at 1fdc
+[00:00:00:03] [*] Save bug seed id-00002-AF_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: GENESIS_EMISSION(05d67b73), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 2 <= ) Function: pools(ac4afa38), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000800000000000000000000000000000000000000000000000
+(    TX 3    ) Function: budgetOf(1e5ef1f8), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: unstake(9e2c8a5b), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 8000000000000000000000000000000000000000000000000000000000000001
+          Arg2 : uint256
+                 000000000000000000000000000000000000000000000000000000ED00000000
+
+[00:00:00:03] [*] Save new seed id-00024_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: GENESIS_EMISSION(05d67b73), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 2 <= ) Function: pools(ac4afa38), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000800000000000000000000000000000000000000000000000
+(    TX 3    ) Function: budgetOf(1e5ef1f8), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: unstake(9e2c8a5b), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 8000000000000000000000000000000000000000000000000000000000000001
+          Arg2 : uint256
+                 000000000000000000000000000000000000000000000000000000ED00000000
+
+[00:00:00:03] Tx#5 found BlockstateDependencyManticore at 1b86
+[00:00:00:03] [*] Save bug seed id-00003-BD_mant_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: totalValueLocked(ec18154e), From: NormalUser3, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 3    ) Function: pools(ac4afa38), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000800000000000000000000000000000
+(    TX 4    ) Function: stakeOf(31c85986), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : address
+                 00FC000000000000000000000000000000000000
+( => TX 5 <= ) Function: addPool(902abf67), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bytes32
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 7F
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 FF
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+          Arg2 : uint256
+                 3FFF00FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+          Arg3 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00025_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: totalValueLocked(ec18154e), From: NormalUser3, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 3    ) Function: pools(ac4afa38), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000800000000000000000000000000000
+(    TX 4    ) Function: stakeOf(31c85986), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : address
+                 00FC000000000000000000000000000000000000
+( => TX 5 <= ) Function: addPool(902abf67), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bytes32
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 7F
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 FF
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+          Arg2 : uint256
+                 3FFF00FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+          Arg3 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00026_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: GENESIS_POOL(baa13c29), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: budgetOf(1e5ef1f8), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: GENESIS_POOL(baa13c29), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 4 <= ) Function: totalValueLocked(ec18154e), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: harvestFor(d710951a), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address[]
+                 0000000000000000800000000000000000000004
+                 33B808E58024C410E8739B5CA2D5EF393100E09F
+                 0000000000000000000000000000000000000000
+                 0000200000000000000000000000000000000000
+(    TX 6    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 3E
+(    TX 7    ) Function: addPool(902abf67), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bytes32
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg3 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00027_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: blocklist(e5c7160b), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000F90000000000000000000000000000
+(    TX 2    ) Function: stakedBy(7a99422b), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000001
+          Arg2 : address
+                 0000000000000000000200000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00028_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: closePool(37de615f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEFFFFFFFFFFFFF
+(    TX 2    ) Function: setBlocked(000af2a1), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 33B808A5AE24C410E8739B5CA2D5EF3931D3809F
+          Arg2 : bool
+                 17
+
+[00:00:00:03] [*] Save new seed id-00029_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 01
+(    TX 2    ) Function: REWARD_PER_STAKER(1ed28607), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 3 <= ) Function: harvestCount(34c1d46c), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: harvestFor(d710951a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address[]
+                 0000000000000000000000000000000000000000
+                 0000000400000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+(    TX 5    ) Function: unstake(9e2c8a5b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 000000000000000000000000000000007F000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00030_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 0E
+(    TX 2    ) Function: closePool(37de615f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 00000000020000000000000000000000FF000000000000000000000041000000
+(    TX 3    ) Function: pendingOf(f44136a1), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000008000000000
+(    TX 4    ) Function: topUpBudget(86d2970a), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 00000000003F0000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00031_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: harvestOwn(56031de6), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: pendingOf(f44136a1), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 000000000A000000000000000000000000000000
+(    TX 3    ) Function: unstake(9e2c8a5b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0020000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000029000000000000000000ED0000000000000000000000000000000000
+(    TX 4    ) Function: governance(5aa6e675), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00032_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+(    TX 2    ) Function: topUpBudget(86d2970a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 3 <= ) Function: stop(c15a483f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 80
+
+[00:00:00:03] [*] Save new seed id-00033_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stake(7b0472f0), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: MIN_STAKE(cb1c2b5c), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 84
+(    TX 4    ) Function: governance(5aa6e675), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00034_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+( => TX 2 <= ) Function: stop(c15a483f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 15
+(    TX 3    ) Function: totalEmitted(df0244b1), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: stake(7b0472f0), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00035_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: setBlocked(000af2a1), From: NormalUser2, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 226CC61B3EAC93CC2CC9D6CB8D61856640D50FAD
+          Arg2 : bool
+                 E5
+(    TX 2    ) Function: stop(c15a483f), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 01
+( => TX 3 <= ) Function: addPool(902abf67), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bytes32
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+          Arg2 : uint256
+                 00000000000000000000000000F8000000000000000000000000000000000000
+          Arg3 : uint256
+                 4000000000000000000000000000000000000085000000000F08000000000000
+(    TX 4    ) Function: harvestCount(34c1d46c), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:03] [*] Save new seed id-00036_00003: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: topUpBudget(86d2970a), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 2    ) Function: stop(c15a483f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 00
+
+[00:00:00:03] [*] Save new seed id-00037_00003: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stake(7b0472f0), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 3FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+          Arg2 : uint256
+                 000000000000000000000000000000000000EE00000000000000000000000000
+(    TX 2    ) Function: unstake(9e2c8a5b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 00000002000000E500000000E800000000000000000000000000000064000000
+          Arg2 : uint256
+                 4000000010000000000000000000000000000000000000000000000000000001
+(    TX 3    ) Function: topUpBudget(86d2970a), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 00000000000000000E400000000000004000000000020000000000C600000000
+          Arg2 : uint256
+                 A300000000000000000000000000001000000000000000000000000000000001
+( => TX 4 <= ) Function: poolCount(f525cb68), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: unstake(9e2c8a5b), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000080000
+
+[00:00:00:04] [*] Save new seed id-00038_00004: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: stakeOf(31c85986), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : address
+                 000000000A000000000000000000000000000000
+(    TX 2    ) Function: budgetOf(1e5ef1f8), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF02FFFFFFFFFFFFFFFFFF
+(    TX 3    ) Function: addPool(902abf67), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bytes32
+                 00
+                 00
+                 08
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 46
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+          Arg2 : uint256
+                 000000000000000000000000000000DF00000000000000000700000000000000
+          Arg3 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:05] [*] Save new seed id-00039_00005: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stop(c15a483f), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 20
+(    TX 2    ) Function: name(06fdde03), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: setBlocked(000af2a1), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : bool
+                 00
+( => TX 4 <= ) Function: closePool(37de615f), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:05] [*] Save new seed id-00040_00005: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stake(7b0472f0), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 00000000FC0000000000000000000000007F0000040000800000000000000000
+(    TX 2    ) Function: decimals(313ce567), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:06] [*] Save new seed id-00041_00006: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: harvestFor(d710951a), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address[]
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000000000000000000
+                 0000000000000000000000000700000000000000
+(    TX 2    ) Function: emergencyStop(63a599a4), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: harvestFor(d710951a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address[]
+                 0000000000000000000000000000000000000000
+                 0000003F00000000000000000000000000000000
+                 0000000000000000810000000000000000110000
+                 0000000000000000000000000000000000000000
+(    TX 4    ) Function: unstake(9e2c8a5b), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 3FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+          Arg2 : uint256
+                 7FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFB5FFFFFFFFFFFFFFFFFFFFFFFF
+(    TX 5    ) Function: harvestsRemaining(d722cee7), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: stop(c15a483f), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bool
+                 40
+(    TX 7    ) Function: totalValueLocked(ec18154e), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:09] [*] Save new seed id-00042_00009: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: harvestOwn(56031de6), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000610000000000000000
+(    TX 2    ) Function: poolCount(f525cb68), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: closePool(37de615f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 3FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+(    TX 4    ) Function: emissionBudget(60a8113f), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: topUpBudget(86d2970a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 000000000000000000000000000000000000000000FC00000000000000000000
+( => TX 6 <= ) Function: decimals(313ce567), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 7    ) Function: closePool(37de615f), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 4000000000000000000000000000000000000000000000000000000000000001
+(    TX 8    ) Function: poolCount(f525cb68), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 9    ) Function: budgetOf(1e5ef1f8), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000063000000000000000000000044000000000000000081000000
+(    TX 10    ) Function: emergencyStop(63a599a4), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 11    ) Function: emissionBudget(60a8113f), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:20] Tx#3 found IntegerBugSFuzz at 25c3
+[00:00:00:20] Tx#3 found IntegerBugMythril at 25c3
+[00:00:00:20] [*] Save bug seed id-00004-IB_myth-IB_sfuzz_00020: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stake(7b0472f0), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 000000000000000000650000000000000000000000000000003F000000000000
+( => TX 2 <= ) Function: stake(7b0472f0), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 00000000000000000000000000000000000000009A0000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: topUpBudget(86d2970a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+
+[00:00:00:20] [*] Save new seed id-00043_00020: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: stake(7b0472f0), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 000000000000000000650000000000000000000000000000003F000000000000
+( => TX 2 <= ) Function: stake(7b0472f0), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 00000000000000000000000000000000000000009A0000000000000000000000
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 3    ) Function: topUpBudget(86d2970a), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+
+[00:00:00:22] [*] Save new seed id-00044_00022: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+( => TX 1 <= ) Function: setBlocked(000af2a1), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 226CC61B3EAC93CC2CC9D6CB8D61856670D50FAD
+          Arg2 : bool
+                 00
+(    TX 2    ) Function: stake(7b0472f0), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 000000000000000000000000000000000000F100000000000000000000000000
+          Arg2 : uint256
+                 4000000000000000000000000000000000000000000000000000000000000001
+(    TX 3    ) Function: stake(7b0472f0), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 000000000000000000000000000000000000A400000000000000000000000000
+(    TX 4    ) Function: budgetOf(1e5ef1f8), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000200000000400000000000000000000000
+(    TX 5    ) Function: addPool(902abf67), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : bytes32
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+                 00
+          Arg2 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg3 : uint256
+                 4000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:23] [*] Save new seed id-00045_00023: 
+( => TX 0 <= ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: setBlocked(000af2a1), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : bool
+                 00
+(    TX 2    ) Function: stakeOf(31c85986), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : address
+                 0000000000000000000000000000000000000000
+(    TX 3    ) Function: stake(7b0472f0), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 0000001000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: harvestOwn(56031de6), From: NormalUser2, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: governance(5aa6e675), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 6    ) Function: totalEmitted(df0244b1), From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+[00:00:00:26] [*] Save new seed id-00046_00026: 
+(    TX 0    ) Function: constructor, From: TargetOwner, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 1    ) Function: setBlocked(000af2a1), From: TargetOwner, UseAgent: true
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : address
+                 0000000000000000000000000000000000000000
+          Arg2 : bool
+                 00
+( => TX 2 <= ) Function: stake(7b0472f0), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg2 : uint256
+                 3FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+(    TX 3    ) Function: harvestOwn(56031de6), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 4    ) Function: claim(4e71d92d), From: NormalUser1, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+(    TX 5    ) Function: harvestOwn(56031de6), From: NormalUser3, UseAgent: false
+          Value : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+          Arg1 : uint256
+                 0000000000000000000000000000000000000000000000000000000000000000
+
+Fuzzing timeout expired.
+[00:01:00:00] ===== Statistics =====
+[00:01:00:00] Total Executions: 1072351
+[00:01:00:00] Deployment failures: 0
+[00:01:00:00] Test Cases: 47
+[00:01:00:00] Covered Edges: 256
+[00:01:00:00] Covered Instructions: 4883
+[00:01:00:00] Covered Def-Use Chains: 243
+[00:01:00:00] Found Bugs:
+[00:01:00:00]   Assertion Failure: 1
+[00:01:00:00]   Arbitrary Write: 0
+[00:01:00:00]   Block state Dependency: 0
+[00:01:00:00]   Control Hijack: 0
+[00:01:00:00]   Ether Leak: 0
+[00:01:00:00]   Integer Bug: 0
+[00:01:00:00]   Mishandled Exception: 0
+[00:01:00:00]   Multiple Send: 0
+[00:01:00:00]   Reentrancy: 0
+[00:01:00:00]   Suicidal Contract: 0
+[00:01:00:00]   Transaction Origin Use: 0
+[00:01:00:00]   Freezing Ether: 0
+[00:01:00:00]   Requirement Violation: 0
+[00:01:00:00] Done, clean up and exit...

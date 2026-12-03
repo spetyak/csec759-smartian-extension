@@ -1,0 +1,16 @@
+/home/test/tools/Smartian/build/EVMAnalysis
+/home/test/tools/Smartian/build/EVMAnalysis.deps.json
+/home/test/tools/Smartian/build/EVMAnalysis.runtimeconfig.json
+/home/test/tools/Smartian/build/EVMAnalysis.dll
+/home/test/tools/Smartian/build/EVMAnalysis.pdb
+/home/test/tools/Smartian/EVMAnalysis/src/obj/Release/net8.0/EVMAnalysis.fsproj.AssemblyReference.cache
+/home/test/tools/Smartian/EVMAnalysis/src/obj/Release/net8.0/EVMAnalysis.AssemblyInfoInputs.cache
+/home/test/tools/Smartian/EVMAnalysis/src/obj/Release/net8.0/EVMAnalysis.AssemblyInfo.fs
+/home/test/tools/Smartian/EVMAnalysis/src/obj/Release/net8.0/EVMAnalysis.fsproj.CoreCompileInputs.cache
+/home/test/tools/Smartian/EVMAnalysis/src/obj/Release/net8.0/EVMAnalysis.sourcelink.json
+/home/test/tools/Smartian/EVMAnalysis/src/obj/Release/net8.0/EVMAnaly.AD137745.Up2Date
+/home/test/tools/Smartian/EVMAnalysis/src/obj/Release/net8.0/EVMAnalysis.dll
+/home/test/tools/Smartian/EVMAnalysis/src/obj/Release/net8.0/refint/EVMAnalysis.dll
+/home/test/tools/Smartian/EVMAnalysis/src/obj/Release/net8.0/EVMAnalysis.pdb
+/home/test/tools/Smartian/EVMAnalysis/src/obj/Release/net8.0/EVMAnalysis.genruntimeconfig.cache
+/home/test/tools/Smartian/EVMAnalysis/src/obj/Release/net8.0/ref/EVMAnalysis.dll

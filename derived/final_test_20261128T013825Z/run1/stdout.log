@@ -1,0 +1,291 @@
+[*] Executing command 'nproc'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-10299 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-10376 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-10299.sol /home/test/benchmarks/B1/bin/2018-10299.bin /home/test/benchmarks/B1/abi/2018-10299.abi BecToken '--useextendedfuzzing'' in container 2018-10299
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-10376.sol /home/test/benchmarks/B1/bin/2018-10376.bin /home/test/benchmarks/B1/abi/2018-10376.abi SMT '--useextendedfuzzing'' in container 2018-10376
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-10299.bin /home/test/benchmarks/B1/abi/2018-10299.abi BecToken 1' in container 2018-10299
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-10376.bin /home/test/benchmarks/B1/abi/2018-10376.abi SMT 1' in container 2018-10376
+[*] Executing command 'docker cp 2018-10299:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-10299'
+[*] Executing command 'docker cp 2018-10376:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-10376'
+[*] Executing command 'docker kill 2018-10299'
+[*] Executing command 'docker kill 2018-10376'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-10468 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-10706 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-10468.sol /home/test/benchmarks/B1/bin/2018-10468.bin /home/test/benchmarks/B1/abi/2018-10468.abi UselessEthereumToken '--useextendedfuzzing'' in container 2018-10468
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-10706.sol /home/test/benchmarks/B1/bin/2018-10706.bin /home/test/benchmarks/B1/abi/2018-10706.abi Token '--useextendedfuzzing'' in container 2018-10706
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-10468.bin /home/test/benchmarks/B1/abi/2018-10468.abi UselessEthereumToken 1' in container 2018-10468
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-10706.bin /home/test/benchmarks/B1/abi/2018-10706.abi Token 1' in container 2018-10706
+[*] Executing command 'docker cp 2018-10468:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-10468'
+[*] Executing command 'docker cp 2018-10706:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-10706'
+[*] Executing command 'docker kill 2018-10468'
+[*] Executing command 'docker kill 2018-10706'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-11239 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-11411 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-11239.sol /home/test/benchmarks/B1/bin/2018-11239.bin /home/test/benchmarks/B1/abi/2018-11239.abi Hexagon '--useextendedfuzzing'' in container 2018-11239
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-11411.sol /home/test/benchmarks/B1/bin/2018-11411.bin /home/test/benchmarks/B1/abi/2018-11411.abi DimonCoin '--useextendedfuzzing'' in container 2018-11411
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-11239.bin /home/test/benchmarks/B1/abi/2018-11239.abi Hexagon 1' in container 2018-11239
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-11411.bin /home/test/benchmarks/B1/abi/2018-11411.abi DimonCoin 1' in container 2018-11411
+[*] Executing command 'docker cp 2018-11239:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-11239'
+[*] Executing command 'docker cp 2018-11411:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-11411'
+[*] Executing command 'docker kill 2018-11239'
+[*] Executing command 'docker kill 2018-11411'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-11429 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-11446 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-11429.sol /home/test/benchmarks/B1/bin/2018-11429.bin /home/test/benchmarks/B1/abi/2018-11429.abi ATL '--useextendedfuzzing'' in container 2018-11429
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-11446.sol /home/test/benchmarks/B1/bin/2018-11446.bin /home/test/benchmarks/B1/abi/2018-11446.abi GRX '--useextendedfuzzing'' in container 2018-11446
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-11429.bin /home/test/benchmarks/B1/abi/2018-11429.abi ATL 1' in container 2018-11429
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-11446.bin /home/test/benchmarks/B1/abi/2018-11446.abi GRX 1' in container 2018-11446
+[*] Executing command 'docker cp 2018-11429:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-11429'
+[*] Executing command 'docker cp 2018-11446:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-11446'
+[*] Executing command 'docker kill 2018-11429'
+[*] Executing command 'docker kill 2018-11446'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-11561 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-11687 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-11561.sol /home/test/benchmarks/B1/bin/2018-11561.bin /home/test/benchmarks/B1/abi/2018-11561.abi ERC20Token '--useextendedfuzzing'' in container 2018-11561
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-11687.sol /home/test/benchmarks/B1/bin/2018-11687.bin /home/test/benchmarks/B1/abi/2018-11687.abi BitcoinRed '--useextendedfuzzing'' in container 2018-11687
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-11561.bin /home/test/benchmarks/B1/abi/2018-11561.abi ERC20Token 1' in container 2018-11561
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-11687.bin /home/test/benchmarks/B1/abi/2018-11687.abi BitcoinRed 1' in container 2018-11687
+[*] Executing command 'docker cp 2018-11561:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-11561'
+[*] Executing command 'docker cp 2018-11687:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-11687'
+[*] Executing command 'docker kill 2018-11561'
+[*] Executing command 'docker kill 2018-11687'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-12070 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-12230 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-12070.sol /home/test/benchmarks/B1/bin/2018-12070.bin /home/test/benchmarks/B1/abi/2018-12070.abi SEC '--useextendedfuzzing'' in container 2018-12070
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-12230.sol /home/test/benchmarks/B1/bin/2018-12230.bin /home/test/benchmarks/B1/abi/2018-12230.abi RemiCoin '--useextendedfuzzing'' in container 2018-12230
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-12070.bin /home/test/benchmarks/B1/abi/2018-12070.abi SEC 1' in container 2018-12070
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-12230.bin /home/test/benchmarks/B1/abi/2018-12230.abi RemiCoin 1' in container 2018-12230
+[*] Executing command 'docker cp 2018-12070:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-12070'
+[*] Executing command 'docker cp 2018-12230:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-12230'
+[*] Executing command 'docker kill 2018-12070'
+[*] Executing command 'docker kill 2018-12230'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-13126 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-13127 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13126.sol /home/test/benchmarks/B1/bin/2018-13126.bin /home/test/benchmarks/B1/abi/2018-13126.abi SpendToken '--useextendedfuzzing'' in container 2018-13126
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13127.sol /home/test/benchmarks/B1/bin/2018-13127.bin /home/test/benchmarks/B1/abi/2018-13127.abi DSPXToken '--useextendedfuzzing'' in container 2018-13127
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13126.bin /home/test/benchmarks/B1/abi/2018-13126.abi SpendToken 1' in container 2018-13126
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13127.bin /home/test/benchmarks/B1/abi/2018-13127.abi DSPXToken 1' in container 2018-13127
+[*] Executing command 'docker cp 2018-13126:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13126'
+[*] Executing command 'docker cp 2018-13127:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13127'
+[*] Executing command 'docker kill 2018-13126'
+[*] Executing command 'docker kill 2018-13127'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-13128 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-13129 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13128.sol /home/test/benchmarks/B1/bin/2018-13128.bin /home/test/benchmarks/B1/abi/2018-13128.abi ETY '--useextendedfuzzing'' in container 2018-13128
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13129.sol /home/test/benchmarks/B1/bin/2018-13129.bin /home/test/benchmarks/B1/abi/2018-13129.abi SPXToken '--useextendedfuzzing'' in container 2018-13129
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13128.bin /home/test/benchmarks/B1/abi/2018-13128.abi ETY 1' in container 2018-13128
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13129.bin /home/test/benchmarks/B1/abi/2018-13129.abi SPXToken 1' in container 2018-13129
+[*] Executing command 'docker cp 2018-13128:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13128'
+[*] Executing command 'docker cp 2018-13129:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13129'
+[*] Executing command 'docker kill 2018-13128'
+[*] Executing command 'docker kill 2018-13129'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-13131 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-13132 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13131.sol /home/test/benchmarks/B1/bin/2018-13131.bin /home/test/benchmarks/B1/abi/2018-13131.abi DSPXToken '--useextendedfuzzing'' in container 2018-13131
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13132.sol /home/test/benchmarks/B1/bin/2018-13132.bin /home/test/benchmarks/B1/abi/2018-13132.abi SPXToken '--useextendedfuzzing'' in container 2018-13132
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13131.bin /home/test/benchmarks/B1/abi/2018-13131.abi DSPXToken 1' in container 2018-13131
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13132.bin /home/test/benchmarks/B1/abi/2018-13132.abi SPXToken 1' in container 2018-13132
+[*] Executing command 'docker cp 2018-13131:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13131'
+[*] Executing command 'docker cp 2018-13132:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13132'
+[*] Executing command 'docker kill 2018-13131'
+[*] Executing command 'docker kill 2018-13132'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-13144 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-13189 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13144.sol /home/test/benchmarks/B1/bin/2018-13144.bin /home/test/benchmarks/B1/abi/2018-13144.abi HumanStandardToken '--useextendedfuzzing'' in container 2018-13144
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13189.sol /home/test/benchmarks/B1/bin/2018-13189.bin /home/test/benchmarks/B1/abi/2018-13189.abi UNLB '--useextendedfuzzing'' in container 2018-13189
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13144.bin /home/test/benchmarks/B1/abi/2018-13144.abi HumanStandardToken 1' in container 2018-13144
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13189.bin /home/test/benchmarks/B1/abi/2018-13189.abi UNLB 1' in container 2018-13189
+[*] Executing command 'docker cp 2018-13144:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13144'
+[*] Executing command 'docker cp 2018-13189:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13189'
+[*] Executing command 'docker kill 2018-13144'
+[*] Executing command 'docker kill 2018-13189'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-13202 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-13208 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13202.sol /home/test/benchmarks/B1/bin/2018-13202.bin /home/test/benchmarks/B1/abi/2018-13202.abi MyBoToken '--useextendedfuzzing'' in container 2018-13202
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13208.sol /home/test/benchmarks/B1/bin/2018-13208.bin /home/test/benchmarks/B1/abi/2018-13208.abi MoneyTreeToken '--useextendedfuzzing'' in container 2018-13208
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13202.bin /home/test/benchmarks/B1/abi/2018-13202.abi MyBoToken 1' in container 2018-13202
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13208.bin /home/test/benchmarks/B1/abi/2018-13208.abi MoneyTreeToken 1' in container 2018-13208
+[*] Executing command 'docker cp 2018-13202:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13202'
+[*] Executing command 'docker cp 2018-13208:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13208'
+[*] Executing command 'docker kill 2018-13202'
+[*] Executing command 'docker kill 2018-13208'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-13220 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-13221 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13220.sol /home/test/benchmarks/B1/bin/2018-13220.bin /home/test/benchmarks/B1/abi/2018-13220.abi MAVCash '--useextendedfuzzing'' in container 2018-13220
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13221.sol /home/test/benchmarks/B1/bin/2018-13221.bin /home/test/benchmarks/B1/abi/2018-13221.abi ExtremeToken '--useextendedfuzzing'' in container 2018-13221
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13220.bin /home/test/benchmarks/B1/abi/2018-13220.abi MAVCash 1' in container 2018-13220
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13221.bin /home/test/benchmarks/B1/abi/2018-13221.abi ExtremeToken 1' in container 2018-13221
+[*] Executing command 'docker cp 2018-13220:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13220'
+[*] Executing command 'docker cp 2018-13221:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13221'
+[*] Executing command 'docker kill 2018-13220'
+[*] Executing command 'docker kill 2018-13221'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-13225 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-13227 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13225.sol /home/test/benchmarks/B1/bin/2018-13225.bin /home/test/benchmarks/B1/abi/2018-13225.abi MyYLCToken '--useextendedfuzzing'' in container 2018-13225
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13227.sol /home/test/benchmarks/B1/bin/2018-13227.bin /home/test/benchmarks/B1/abi/2018-13227.abi MoneyChainNetToken '--useextendedfuzzing'' in container 2018-13227
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13225.bin /home/test/benchmarks/B1/abi/2018-13225.abi MyYLCToken 1' in container 2018-13225
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13227.bin /home/test/benchmarks/B1/abi/2018-13227.abi MoneyChainNetToken 1' in container 2018-13227
+[*] Executing command 'docker cp 2018-13225:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13225'
+[*] Executing command 'docker cp 2018-13227:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13227'
+[*] Executing command 'docker kill 2018-13225'
+[*] Executing command 'docker kill 2018-13227'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-13228 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-13230 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13228.sol /home/test/benchmarks/B1/bin/2018-13228.bin /home/test/benchmarks/B1/abi/2018-13228.abi Crowdnext '--useextendedfuzzing'' in container 2018-13228
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13230.sol /home/test/benchmarks/B1/bin/2018-13230.bin /home/test/benchmarks/B1/abi/2018-13230.abi DestiNeedToken '--useextendedfuzzing'' in container 2018-13230
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13228.bin /home/test/benchmarks/B1/abi/2018-13228.abi Crowdnext 1' in container 2018-13228
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13230.bin /home/test/benchmarks/B1/abi/2018-13230.abi DestiNeedToken 1' in container 2018-13230
+[*] Executing command 'docker cp 2018-13228:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13228'
+[*] Executing command 'docker cp 2018-13230:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13230'
+[*] Executing command 'docker kill 2018-13228'
+[*] Executing command 'docker kill 2018-13230'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-13325 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-13327 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13325.sol /home/test/benchmarks/B1/bin/2018-13325.bin /home/test/benchmarks/B1/abi/2018-13325.abi GrowToken '--useextendedfuzzing'' in container 2018-13325
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13327.sol /home/test/benchmarks/B1/bin/2018-13327.bin /home/test/benchmarks/B1/abi/2018-13327.abi ChuCunLingAIGO '--useextendedfuzzing'' in container 2018-13327
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13325.bin /home/test/benchmarks/B1/abi/2018-13325.abi GrowToken 1' in container 2018-13325
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13327.bin /home/test/benchmarks/B1/abi/2018-13327.abi ChuCunLingAIGO 1' in container 2018-13327
+[*] Executing command 'docker cp 2018-13325:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13325'
+[*] Executing command 'docker cp 2018-13327:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13327'
+[*] Executing command 'docker kill 2018-13325'
+[*] Executing command 'docker kill 2018-13327'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-13493 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-13533 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13493.sol /home/test/benchmarks/B1/bin/2018-13493.bin /home/test/benchmarks/B1/abi/2018-13493.abi DaddyToken '--useextendedfuzzing'' in container 2018-13493
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13533.sol /home/test/benchmarks/B1/bin/2018-13533.bin /home/test/benchmarks/B1/abi/2018-13533.abi ALUXToken '--useextendedfuzzing'' in container 2018-13533
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13493.bin /home/test/benchmarks/B1/abi/2018-13493.abi DaddyToken 1' in container 2018-13493
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13533.bin /home/test/benchmarks/B1/abi/2018-13533.abi ALUXToken 1' in container 2018-13533
+[*] Executing command 'docker cp 2018-13493:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13493'
+[*] Executing command 'docker cp 2018-13533:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13533'
+[*] Executing command 'docker kill 2018-13493'
+[*] Executing command 'docker kill 2018-13533'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-13625 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-13670 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13625.sol /home/test/benchmarks/B1/bin/2018-13625.bin /home/test/benchmarks/B1/abi/2018-13625.abi Krown '--useextendedfuzzing'' in container 2018-13625
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13670.sol /home/test/benchmarks/B1/bin/2018-13670.bin /home/test/benchmarks/B1/abi/2018-13670.abi GFCB '--useextendedfuzzing'' in container 2018-13670
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13625.bin /home/test/benchmarks/B1/abi/2018-13625.abi Krown 1' in container 2018-13625
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13670.bin /home/test/benchmarks/B1/abi/2018-13670.abi GFCB 1' in container 2018-13670
+[*] Executing command 'docker cp 2018-13625:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13625'
+[*] Executing command 'docker cp 2018-13670:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13670'
+[*] Executing command 'docker kill 2018-13625'
+[*] Executing command 'docker kill 2018-13670'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-13695 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-13698 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13695.sol /home/test/benchmarks/B1/bin/2018-13695.bin /home/test/benchmarks/B1/abi/2018-13695.abi CTest7 '--useextendedfuzzing'' in container 2018-13695
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13698.sol /home/test/benchmarks/B1/bin/2018-13698.bin /home/test/benchmarks/B1/abi/2018-13698.abi Play2LivePromo '--useextendedfuzzing'' in container 2018-13698
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13695.bin /home/test/benchmarks/B1/abi/2018-13695.abi CTest7 1' in container 2018-13695
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13698.bin /home/test/benchmarks/B1/abi/2018-13698.abi Play2LivePromo 1' in container 2018-13698
+[*] Executing command 'docker cp 2018-13695:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13695'
+[*] Executing command 'docker cp 2018-13698:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13698'
+[*] Executing command 'docker kill 2018-13695'
+[*] Executing command 'docker kill 2018-13698'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-13703 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-13722 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13703.sol /home/test/benchmarks/B1/bin/2018-13703.bin /home/test/benchmarks/B1/abi/2018-13703.abi CERB_Coin '--useextendedfuzzing'' in container 2018-13703
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13722.sol /home/test/benchmarks/B1/bin/2018-13722.bin /home/test/benchmarks/B1/abi/2018-13722.abi HYIPToken '--useextendedfuzzing'' in container 2018-13722
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13703.bin /home/test/benchmarks/B1/abi/2018-13703.abi CERB_Coin 1' in container 2018-13703
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13722.bin /home/test/benchmarks/B1/abi/2018-13722.abi HYIPToken 1' in container 2018-13722
+[*] Executing command 'docker cp 2018-13703:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13703'
+[*] Executing command 'docker cp 2018-13722:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13722'
+[*] Executing command 'docker kill 2018-13703'
+[*] Executing command 'docker kill 2018-13722'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-13777 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-13778 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13777.sol /home/test/benchmarks/B1/bin/2018-13777.bin /home/test/benchmarks/B1/abi/2018-13777.abi RRToken '--useextendedfuzzing'' in container 2018-13777
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13778.sol /home/test/benchmarks/B1/bin/2018-13778.bin /home/test/benchmarks/B1/abi/2018-13778.abi CGCToken '--useextendedfuzzing'' in container 2018-13778
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13777.bin /home/test/benchmarks/B1/abi/2018-13777.abi RRToken 1' in container 2018-13777
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13778.bin /home/test/benchmarks/B1/abi/2018-13778.abi CGCToken 1' in container 2018-13778
+[*] Executing command 'docker cp 2018-13777:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13777'
+[*] Executing command 'docker cp 2018-13778:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13778'
+[*] Executing command 'docker kill 2018-13777'
+[*] Executing command 'docker kill 2018-13778'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-13779 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-13782 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13779.sol /home/test/benchmarks/B1/bin/2018-13779.bin /home/test/benchmarks/B1/abi/2018-13779.abi YLCToken '--useextendedfuzzing'' in container 2018-13779
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13782.sol /home/test/benchmarks/B1/bin/2018-13782.bin /home/test/benchmarks/B1/abi/2018-13782.abi EnterCoin '--useextendedfuzzing'' in container 2018-13782
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13779.bin /home/test/benchmarks/B1/abi/2018-13779.abi YLCToken 1' in container 2018-13779
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13782.bin /home/test/benchmarks/B1/abi/2018-13782.abi EnterCoin 1' in container 2018-13782
+[*] Executing command 'docker cp 2018-13779:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13779'
+[*] Executing command 'docker cp 2018-13782:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13782'
+[*] Executing command 'docker kill 2018-13779'
+[*] Executing command 'docker kill 2018-13782'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-13783 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-13836 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13783.sol /home/test/benchmarks/B1/bin/2018-13783.bin /home/test/benchmarks/B1/abi/2018-13783.abi JiucaiToken '--useextendedfuzzing'' in container 2018-13783
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-13836.sol /home/test/benchmarks/B1/bin/2018-13836.bin /home/test/benchmarks/B1/abi/2018-13836.abi RocketCoin '--useextendedfuzzing'' in container 2018-13836
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13783.bin /home/test/benchmarks/B1/abi/2018-13783.abi JiucaiToken 1' in container 2018-13783
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-13836.bin /home/test/benchmarks/B1/abi/2018-13836.abi RocketCoin 1' in container 2018-13836
+[*] Executing command 'docker cp 2018-13783:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13783'
+[*] Executing command 'docker cp 2018-13836:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-13836'
+[*] Executing command 'docker kill 2018-13783'
+[*] Executing command 'docker kill 2018-13836'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-14001 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-14002 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-14001.sol /home/test/benchmarks/B1/bin/2018-14001.bin /home/test/benchmarks/B1/abi/2018-14001.abi Shark '--useextendedfuzzing'' in container 2018-14001
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-14002.sol /home/test/benchmarks/B1/bin/2018-14002.bin /home/test/benchmarks/B1/abi/2018-14002.abi MP3Coin '--useextendedfuzzing'' in container 2018-14002
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-14001.bin /home/test/benchmarks/B1/abi/2018-14001.abi Shark 1' in container 2018-14001
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-14002.bin /home/test/benchmarks/B1/abi/2018-14002.abi MP3Coin 1' in container 2018-14002
+[*] Executing command 'docker cp 2018-14001:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-14001'
+[*] Executing command 'docker cp 2018-14002:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-14002'
+[*] Executing command 'docker kill 2018-14001'
+[*] Executing command 'docker kill 2018-14002'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-14003 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-14004 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-14003.sol /home/test/benchmarks/B1/bin/2018-14003.bin /home/test/benchmarks/B1/abi/2018-14003.abi WMCToken '--useextendedfuzzing'' in container 2018-14003
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-14004.sol /home/test/benchmarks/B1/bin/2018-14004.bin /home/test/benchmarks/B1/abi/2018-14004.abi developer_Crowdsale '--useextendedfuzzing'' in container 2018-14004
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-14003.bin /home/test/benchmarks/B1/abi/2018-14003.abi WMCToken 1' in container 2018-14003
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-14004.bin /home/test/benchmarks/B1/abi/2018-14004.abi developer_Crowdsale 1' in container 2018-14004
+[*] Executing command 'docker cp 2018-14003:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-14003'
+[*] Executing command 'docker cp 2018-14004:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-14004'
+[*] Executing command 'docker kill 2018-14003'
+[*] Executing command 'docker kill 2018-14004'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-14005 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-14006 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-14005.sol /home/test/benchmarks/B1/bin/2018-14005.bin /home/test/benchmarks/B1/abi/2018-14005.abi MalaysianCoin '--useextendedfuzzing'' in container 2018-14005
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-14006.sol /home/test/benchmarks/B1/bin/2018-14006.bin /home/test/benchmarks/B1/abi/2018-14006.abi NGToken '--useextendedfuzzing'' in container 2018-14006
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-14005.bin /home/test/benchmarks/B1/abi/2018-14005.abi MalaysianCoin 1' in container 2018-14005
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-14006.bin /home/test/benchmarks/B1/abi/2018-14006.abi NGToken 1' in container 2018-14006
+[*] Executing command 'docker cp 2018-14005:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-14005'
+[*] Executing command 'docker cp 2018-14006:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-14006'
+[*] Executing command 'docker kill 2018-14005'
+[*] Executing command 'docker kill 2018-14006'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-14063 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-14084 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-14063.sol /home/test/benchmarks/B1/bin/2018-14063.bin /home/test/benchmarks/B1/abi/2018-14063.abi Tracto '--useextendedfuzzing'' in container 2018-14063
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-14084.sol /home/test/benchmarks/B1/bin/2018-14084.bin /home/test/benchmarks/B1/abi/2018-14084.abi MyAdvancedToken '--useextendedfuzzing'' in container 2018-14084
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-14063.bin /home/test/benchmarks/B1/abi/2018-14063.abi Tracto 1' in container 2018-14063
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-14084.bin /home/test/benchmarks/B1/abi/2018-14084.abi MyAdvancedToken 1' in container 2018-14084
+[*] Executing command 'docker cp 2018-14063:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-14063'
+[*] Executing command 'docker cp 2018-14084:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-14084'
+[*] Executing command 'docker kill 2018-14063'
+[*] Executing command 'docker kill 2018-14084'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-14086 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-14087 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-14086.sol /home/test/benchmarks/B1/bin/2018-14086.bin /home/test/benchmarks/B1/abi/2018-14086.abi MyToken '--useextendedfuzzing'' in container 2018-14086
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-14087.sol /home/test/benchmarks/B1/bin/2018-14087.bin /home/test/benchmarks/B1/abi/2018-14087.abi EncryptedToken '--useextendedfuzzing'' in container 2018-14087
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-14086.bin /home/test/benchmarks/B1/abi/2018-14086.abi MyToken 1' in container 2018-14086
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-14087.bin /home/test/benchmarks/B1/abi/2018-14087.abi EncryptedToken 1' in container 2018-14087
+[*] Executing command 'docker cp 2018-14086:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-14086'
+[*] Executing command 'docker cp 2018-14087:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-14087'
+[*] Executing command 'docker kill 2018-14086'
+[*] Executing command 'docker kill 2018-14087'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-14089 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-14576 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-14089.sol /home/test/benchmarks/B1/bin/2018-14089.bin /home/test/benchmarks/B1/abi/2018-14089.abi Virgo_ZodiacToken '--useextendedfuzzing'' in container 2018-14089
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-14576.sol /home/test/benchmarks/B1/bin/2018-14576.bin /home/test/benchmarks/B1/abi/2018-14576.abi SunContractToken '--useextendedfuzzing'' in container 2018-14576
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-14089.bin /home/test/benchmarks/B1/abi/2018-14089.abi Virgo_ZodiacToken 1' in container 2018-14089
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-14576.bin /home/test/benchmarks/B1/abi/2018-14576.abi SunContractToken 1' in container 2018-14576
+[*] Executing command 'docker cp 2018-14089:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-14089'
+[*] Executing command 'docker cp 2018-14576:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-14576'
+[*] Executing command 'docker kill 2018-14089'
+[*] Executing command 'docker kill 2018-14576'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=0 -it -d --name 2018-17050 smartian-artifact'
+[*] Executing command 'docker run -v /home/smartian-user/Smartian:/home/test/tools/Smartian --rm -m=6g --cpuset-cpus=1 -it -d --name 2018-18665 smartian-artifact'
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-17050.sol /home/test/benchmarks/B1/bin/2018-17050.bin /home/test/benchmarks/B1/abi/2018-17050.abi PolyAi '--useextendedfuzzing'' in container 2018-17050
+[*] Executing '/home/test/scripts/run_smartian.sh 3600 /home/test/benchmarks/B1/sol/2018-18665.sol /home/test/benchmarks/B1/bin/2018-18665.bin /home/test/benchmarks/B1/abi/2018-18665.abi NexxusToken '--useextendedfuzzing'' in container 2018-18665
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-17050.bin /home/test/benchmarks/B1/abi/2018-17050.abi PolyAi 1' in container 2018-17050
+[*] Executing '/home/test/scripts/run_replayer.sh smartian /home/test/benchmarks/B1/bin/2018-18665.bin /home/test/benchmarks/B1/abi/2018-18665.abi NexxusToken 1' in container 2018-18665
+[*] Executing command 'docker cp 2018-17050:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-17050'
+[*] Executing command 'docker cp 2018-18665:/home/test/output /home/smartian-user/Smartian-Artifact/scripts/../output/B1-smartian-1/2018-18665'
+[*] Executing command 'docker kill 2018-17050'
+[*] Executing command 'docker kill 2018-18665'

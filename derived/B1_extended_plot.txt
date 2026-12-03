@@ -1,0 +1,77 @@
+Fully found IntegerBug from 2018-10299: [2] sec
+Fully found IntegerBug from 2018-10376: [633] sec
+Fully found IntegerBug from 2018-10468: [909] sec
+Fully found IntegerBug from 2018-10706: [25] sec
+Fully found IntegerBug from 2018-11239: [21] sec
+Fully found IntegerBug from 2018-11411: [15] sec
+Fully found IntegerBug from 2018-11429: [400] sec
+Fully found IntegerBug from 2018-11446: [1301] sec
+Fully found IntegerBug from 2018-11561: [5] sec
+Fully found IntegerBug from 2018-11687: [18] sec
+Fully found IntegerBug from 2018-12070: [99] sec
+Fully found IntegerBug from 2018-12230: [20] sec
+Fully found IntegerBug from 2018-13126: [479] sec
+Fully found IntegerBug from 2018-13127: [1682] sec
+Fully found IntegerBug from 2018-13128: [1612] sec
+Fully found IntegerBug from 2018-13129: [284] sec
+Fully found IntegerBug from 2018-13131: [172] sec
+Fully found IntegerBug from 2018-13132: [894] sec
+Never found IntegerBug from 2018-13144
+Fully found IntegerBug from 2018-13189: [39] sec
+Fully found IntegerBug from 2018-13202: [23] sec
+Fully found IntegerBug from 2018-13208: [46] sec
+Fully found IntegerBug from 2018-13220: [44] sec
+Fully found IntegerBug from 2018-13221: [29] sec
+Fully found IntegerBug from 2018-13225: [46] sec
+Fully found IntegerBug from 2018-13227: [46] sec
+Fully found IntegerBug from 2018-13228: [214] sec
+Fully found IntegerBug from 2018-13230: [40] sec
+Never found IntegerBug from 2018-13325
+Fully found IntegerBug from 2018-13327: [736] sec
+Fully found IntegerBug from 2018-13493: [37] sec
+Fully found IntegerBug from 2018-13533: [8] sec
+Fully found IntegerBug from 2018-13625: [501] sec
+Fully found IntegerBug from 2018-13670: [46] sec
+Never found IntegerBug from 2018-13695
+Fully found IntegerBug from 2018-13698: [5] sec
+Fully found IntegerBug from 2018-13703: [11] sec
+Never found IntegerBug from 2018-13722
+Fully found IntegerBug from 2018-13777: [32] sec
+Fully found IntegerBug from 2018-13778: [20] sec
+Fully found IntegerBug from 2018-13779: [21] sec
+Fully found IntegerBug from 2018-13782: [52] sec
+Fully found IntegerBug from 2018-13783: [14] sec
+Fully found IntegerBug from 2018-13836: [34] sec
+Fully found IntegerBug from 2018-14001: [101] sec
+Fully found IntegerBug from 2018-14002: [31] sec
+Fully found IntegerBug from 2018-14003: [11] sec
+Fully found IntegerBug from 2018-14004: [1420] sec
+Never found IntegerBug from 2018-14005
+Fully found IntegerBug from 2018-14006: [18] sec
+Fully found IntegerBug from 2018-14063: [66] sec
+Fully found IntegerBug from 2018-14084: [521] sec
+Fully found IntegerBug from 2018-14086: [18] sec
+Fully found IntegerBug from 2018-14087: [56] sec
+Fully found IntegerBug from 2018-14089: [50] sec
+Fully found IntegerBug from 2018-14576: [44] sec
+Fully found IntegerBug from 2018-17050: [45] sec
+Fully found IntegerBug from 2018-18665: [14] sec
+===================================
+00m: 0.0
+05m: 41.0
+10m: 45.0
+15m: 48.0
+20m: 49.0
+25m: 51.0
+30m: 53.0
+35m: 53.0
+40m: 53.0
+45m: 53.0
+50m: 53.0
+55m: 53.0
+60m: 53.0
+===================================
+53 bugs were found all the time
+53 bugs were found at least once
+At least 53 bugs were found in each run
+At most 53 bugs were found in each run
